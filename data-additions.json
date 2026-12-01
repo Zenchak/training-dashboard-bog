@@ -302,5 +302,21 @@
     "hrAvg": 131,
     "hrMax": 175,
     "note": "Bici Garmin FIT 25247160089_ACTIVITY.fit: distanza 22,704 km, tempo in movimento 1:00:45, tempo timer 1:05:27, D+ 284 m, FC media 131 / max 175 bpm, 621 kcal totali. Luogo da confermare. Bicicletta confermata: Van Rysel AF Discover. Ginocchio sinistro senza fastidi durante la pedalata."
+  },
+  {
+    "date": "2026-12-01",
+    "type": "Pesi",
+    "km": null,
+    "duration": "1:12:22",
+    "dplus": null,
+    "location": "Palestra da confermare",
+    "kcal": 611,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25258018915",
+    "hrAvg": 121,
+    "hrMax": 163,
+    "note": "Garmin FIT 25258018915_ACTIVITY.fit: allenamento Pesi, 1:12:22, FC media 121 bpm e massima 163 bpm, 611 kcal totali. Esercizi e personal trainer da confermare; non attribuire automaticamente alla sessione con Stefano."
   }
 ]
