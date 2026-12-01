@@ -295,12 +295,12 @@
     "location": "Da confermare",
     "kcal": 621,
     "kcalSource": "Garmin FIT session.total_calories",
-    "equipmentId": null,
-    "equipmentAttribution": "Bicicletta da confermare",
+    "equipmentId": "Van Rysel AF Discover",
+    "equipmentAttribution": "Confermato dall'utente: Van Rysel AF Discover, +22,70 km",
     "garminId": "25247160089",
     "startTime": "16:48",
     "hrAvg": 131,
     "hrMax": 175,
-    "note": "Bici Garmin FIT 25247160089_ACTIVITY.fit: distanza 22,704 km, tempo in movimento 1:00:45, tempo timer 1:05:27, D+ 284 m, FC media 131 / max 175 bpm, 621 kcal totali. Luogo, bicicletta e ginocchio sinistro da confermare."
+    "note": "Bici Garmin FIT 25247160089_ACTIVITY.fit: distanza 22,704 km, tempo in movimento 1:00:45, tempo timer 1:05:27, D+ 284 m, FC media 131 / max 175 bpm, 621 kcal totali. Luogo da confermare. Bicicletta confermata: Van Rysel AF Discover. Ginocchio sinistro senza fastidi durante la pedalata."
   }
 ]
