@@ -318,5 +318,21 @@
     "hrAvg": 121,
     "hrMax": 163,
     "note": "Garmin FIT 25258018915_ACTIVITY.fit: allenamento Pesi, 1:12:22, FC media 121 bpm e massima 163 bpm, 611 kcal totali. Esercizi e personal trainer da confermare; non attribuire automaticamente alla sessione con Stefano."
+  },
+  {
+    "date": "2026-12-02",
+    "type": "Corsa",
+    "km": 12.05,
+    "duration": "1:07:58",
+    "dplus": 239,
+    "location": "Bergamo Malpensata – Colle Aperto – San Vigilio – ritorno",
+    "kcal": 938,
+    "kcalSource": "Garmin FIT",
+    "equipmentId": "run-novablast6",
+    "equipmentAttribution": "Confermato dall'utente: ASICS Novablast 6, +12,05 km",
+    "garminId": "25271176277",
+    "hrAvg": 153,
+    "hrMax": 179,
+    "note": "Corsa collinare verso San Vigilio da Bergamo Malpensata. Garmin FIT 25271176277_ACTIVITY.fit: 12,05 km, 1:07:58, 239 m D+, passo medio 5:38/km, FC media 153/max 179 bpm, 938 kcal. Scarpe ASICS Novablast 6 confermate. Ginocchio sinistro: fastidio preesistente in flessione completa; risposta durante e dopo la corsa ancora da confermare."
   }
 ]
