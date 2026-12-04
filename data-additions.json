@@ -357,7 +357,7 @@
     "km": null,
     "duration": "1:10:31",
     "dplus": null,
-    "location": "Palestra da confermare",
+    "location": "Palestra con Stefano",
     "kcal": 601,
     "kcalSource": "Garmin FIT session.total_calories",
     "equipmentId": null,
@@ -366,6 +366,6 @@
     "startTime": "18:18",
     "hrAvg": 107,
     "hrMax": 168,
-    "note": "Garmin FIT 25292213328_ACTIVITY.fit: Pesi, 1:10:31, 601 kcal totali, FC media 107 / max 168 bpm. Presenza PT Stefano ed esercizi da confermare."
+    "note": "Garmin FIT 25292213328_ACTIVITY.fit: Pesi, 1:10:31, 601 kcal totali, FC media 107 / max 168 bpm. Sessione con personal trainer Stefano confermata dall'utente; esercizi da dettagliare."
   }
 ]
