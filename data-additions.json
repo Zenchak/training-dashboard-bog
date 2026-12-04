@@ -334,5 +334,38 @@
     "hrAvg": 153,
     "hrMax": 179,
     "note": "Corsa collinare verso San Vigilio da Bergamo Malpensata. Garmin FIT 25271176277_ACTIVITY.fit: 12,05 km, 1:07:58, 239 m D+, passo medio 5:38/km, FC media 153/max 179 bpm, 938 kcal. Scarpe ASICS Novablast 6 confermate. Ginocchio sinistro: fastidio preesistente in flessione completa; risposta durante e dopo la corsa ancora da confermare."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "Nuoto",
+    "km": 1.5,
+    "duration": "0:50:19",
+    "dplus": null,
+    "location": "Piscina 25 m",
+    "kcal": 523,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25286351788",
+    "hrAvg": 124,
+    "hrMax": 151,
+    "note": "Nuoto 1500 m (60 vasche), 50:19, FC 124/151, 523 kcal. Sei ripetute 100 m: 2:06, 2:17, 2:14, 2:13, 2:15, 2:34; poi 400 m facili e 200 m defaticamento."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "Pesi",
+    "km": null,
+    "duration": "1:10:31",
+    "dplus": null,
+    "location": "Palestra da confermare",
+    "kcal": 601,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25292213328",
+    "startTime": "18:18",
+    "hrAvg": 107,
+    "hrMax": 168,
+    "note": "Garmin FIT 25292213328_ACTIVITY.fit: Pesi, 1:10:31, 601 kcal totali, FC media 107 / max 168 bpm. Presenza PT Stefano ed esercizi da confermare."
   }
 ]
