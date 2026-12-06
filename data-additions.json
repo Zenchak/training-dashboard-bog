@@ -374,7 +374,7 @@
     "km": 8.51,
     "duration": "4:30:48",
     "dplus": 532,
-    "location": "Valle Aurina / Campo Tures (percorso preciso da confermare)",
+    "location": "Predoi – Stegeralm, Valle Aurina (Alto Adige)",
     "kcal": 746,
     "kcalSource": "Garmin FIT session.total_calories",
     "equipmentId": null,
@@ -383,6 +383,6 @@
     "startTime": "10:54",
     "hrAvg": 99,
     "hrMax": 140,
-    "note": "Escursione Garmin 25311125563: 8,51 km, 532 m D+, 501 m D-, durata totale 4:30:48, tempo in movimento 2:03:00, FC media 99 / max 140 bpm, 746 kcal. Località esatta da confermare."
+    "note": "Escursione Garmin 25311125563: 8,51 km, 532 m D+, 501 m D-, durata totale 4:30:48, tempo in movimento 2:03:00, FC media 99 / max 140 bpm, 746 kcal. Percorso Predoi – Stegeralm confermato dall'utente."
   }
 ]
