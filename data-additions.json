@@ -367,5 +367,22 @@
     "hrAvg": 107,
     "hrMax": 168,
     "note": "Garmin FIT 25292213328_ACTIVITY.fit: Pesi, 1:10:31, 601 kcal totali, FC media 107 / max 168 bpm. Sessione con personal trainer Stefano confermata dall'utente; esercizi da dettagliare."
+  },
+  {
+    "date": "2026-12-06",
+    "type": "Escursionismo",
+    "km": 8.51,
+    "duration": "4:30:48",
+    "dplus": 532,
+    "location": "Valle Aurina / Campo Tures (percorso preciso da confermare)",
+    "kcal": 746,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25311125563",
+    "startTime": "10:54",
+    "hrAvg": 99,
+    "hrMax": 140,
+    "note": "Escursione Garmin 25311125563: 8,51 km, 532 m D+, 501 m D-, durata totale 4:30:48, tempo in movimento 2:03:00, FC media 99 / max 140 bpm, 746 kcal. Località esatta da confermare."
   }
 ]
