@@ -42,7 +42,7 @@ function decryptOne(inputPath, privateKeyPath, outputPath) {
     if (fs.existsSync(patchFile)) {
       const patch = decryptPayload(patchFile, privateKey);
       for (const entry of patch.payrollUpdates || []) {
-        if (entry.month === 'Ottobre 2026') {
+        if (entry.month === 'Ottobre 2026' || entry.month === 'Novembre 2026') {
           parsed.current = { ...(parsed.current || {}), ferieHours: entry.ferieHours, rolHours: entry.rolHours };
           parsed.monthly2026 = Array.isArray(parsed.monthly2026) ? parsed.monthly2026 : [];
           const record = {
@@ -54,7 +54,7 @@ function decryptOne(inputPath, privateKeyPath, outputPath) {
             extra: entry.net - entry.ordinaryNet,
             note: entry.note
           };
-          const idx = parsed.monthly2026.findIndex(x => String(x.month).toLowerCase().includes('ott'));
+          const idx = parsed.monthly2026.findIndex(x => String(x.month).toLowerCase().includes(entry.month === 'Ottobre 2026' ? 'ott' : 'nov'));
           if (idx >= 0) parsed.monthly2026[idx] = { ...parsed.monthly2026[idx], ...record };
           else parsed.monthly2026.push(record);
           parsed.updatedAt = entry.updatedAt;
