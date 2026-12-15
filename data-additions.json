@@ -425,7 +425,7 @@
     "km": null,
     "duration": "1:24:09",
     "dplus": null,
-    "location": "Palestra da confermare",
+    "location": "Palestra con Stefano",
     "kcal": 666,
     "kcalSource": "Garmin FIT session.total_calories",
     "equipmentId": null,
@@ -434,6 +434,6 @@
     "startTime": "18:08",
     "hrAvg": 119,
     "hrMax": 165,
-    "note": "Garmin FIT 25406265656_ACTIVITY.fit: Pesi, 1:24:09 (timer 5049,424 s), 666 kcal totali, FC media 119/max 165 bpm. Inizio 18:08:56 CET. Presenza del personal trainer Stefano da confermare; non scalare lezioni dal pacchetto finché non confermata."
+    "note": "Garmin FIT 25406265656_ACTIVITY.fit: Pesi, 1:24:09 (timer 5049,424 s), 666 kcal totali, FC media 119/max 165 bpm. Inizio 18:08:56 CET. Sessione con personal trainer Stefano confermata dall'utente. Quarta lezione registrata (24/11, 01/12, 04/12, 15/12); 16 residue se il pacchetto complessivo è di 20 lezioni, ancora da verificare."
   }
 ]
