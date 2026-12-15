@@ -401,5 +401,22 @@
     "hrAvg": 144,
     "hrMax": 177,
     "note": "Garmin FIT 25317089782: corsa 7,02 km, tempo totale 48:09, movimento 41:09, D+ 144 m, FC media 144 / max 177 bpm, 551 kcal. Scarpe ASICS Novablast 6. Percorso Brunico – Gais confermato dall'utente."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "Nuoto",
+    "km": 2,
+    "duration": "0:56:21",
+    "dplus": null,
+    "location": "Piscina 25 m",
+    "kcal": 722,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25405022902",
+    "startTime": "16:28",
+    "hrAvg": 140,
+    "hrMax": 167,
+    "note": "Garmin FIT 25405022902_ACTIVITY.fit: nuoto in piscina 2000 m, 80 vasche da 25 m, durata 56:21, FC media 140/max 167 bpm, 722 kcal totali. Partenza 16:28 CET; passo complessivo 2:49/100 m incluse pause."
   }
 ]
