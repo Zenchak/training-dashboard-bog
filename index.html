@@ -1468,7 +1468,7 @@ const NAV_ICON_PATHS=[
 document.querySelectorAll(".hub-side-links .side-icon").forEach((el,i)=>{
  el.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+NAV_ICON_PATHS[i]+'</svg>';
 });
-const COLORS={Bici:"#FF6B17",Corsa:"#8137F6",Nuoto:"#079AF0",Trekking:"#93623F",Camminata:"#93623F",Trail:"#00AB68",Triathlon:"#7255D8"};
+const COLORS={Bici:"#FF6B17",Corsa:"#8137F6",Nuoto:"#079AF0",Trekking:"#93623F",Camminata:"#93623F",Trail:"#00AB68",Triathlon:"#7255D8",Pesi:"#DB4A50",Palestra:"#DB4A50",Forza:"#DB4A50"};
 const ICONS={Bici:"Bici",Corsa:"Corsa",Nuoto:"Nuoto",Trekking:"Trekking",Camminata:"Camminata",Trail:"Trail",Triathlon:"Triathlon"};
 /* Icone SVG leggere, senza dipendenze esterne: colori e tratto come il rendering chiaro */
 const SPORT_SVG={
@@ -1493,12 +1493,16 @@ const SPORT_ICON_FILES={
   "Trail running":"trail_running_verde.svg",
   Trekking:"camminata_marrone.svg",
   Camminata:"camminata_marrone.svg",
-  Palestra:"palestra_rosso.svg"
+  Palestra:"palestra_rosso.svg",
+  Pesi:"palestra_rosso.svg",
+  Forza:"palestra_rosso.svg",
+  "Allenamento di forza":"palestra_rosso.svg"
 };
 const SPORT_MEDIA_SLOTS={
   Corsa:'sport-running', Bici:'sport-bike', Nuoto:'sport-swim',
   Trail:'sport-trail', 'Trail running':'sport-trail',
-  Trekking:'sport-walk', Camminata:'sport-walk', Palestra:'sport-gym'
+  Trekking:'sport-walk', Camminata:'sport-walk', Palestra:'sport-gym',
+  Pesi:'sport-gym', Forza:'sport-gym', 'Allenamento di forza':'sport-gym'
 };
 function sportIcon(type){
   const slot=SPORT_MEDIA_SLOTS[type];
@@ -1568,10 +1572,14 @@ function mobileDate(s){const d=new Date(s+"T12:00:00");return `${String(d.getDat
 function displayType(a){return a.type==="Triathlon"&&a.format?`Triathlon ${a.format}`:a.type}
 function fh(v){const h=Math.floor(v),m=Math.round((v-h)*60);return `${h}h ${String(m).padStart(2,"0")}m`}
 function metric(a){
+  // Pesi e altre sessioni di forza non hanno un passo al chilometro.
+  if(["Pesi","Palestra","Forza","Allenamento di forza"].includes(a.type)) return "Allenamento di forza";
   if(a.type==="Triathlon") return "—";
-  if(a.type==="Bici") return `${n(a.km/hrs(a.duration),1)} km/h`;
-  if(a.type==="Nuoto"){const p=sec(a.duration)/(a.km*10),m=Math.floor(p/60),s=Math.round(p%60);return `${m}:${String(s).padStart(2,"0")}/100m`}
-  const p=sec(a.duration)/a.km,m=Math.floor(p/60),s=Math.round(p%60);return `${m}:${String(s).padStart(2,"0")}/km`
+  const km=Number(a.km),seconds=sec(a.duration||"0:00:00");
+  if(!Number.isFinite(km)||km<=0||!Number.isFinite(seconds)||seconds<=0) return "—";
+  if(a.type==="Bici") return `${n(km/(seconds/3600),1)} km/h`;
+  if(a.type==="Nuoto"){const p=seconds/(km*10),m=Math.floor(p/60),v=Math.round(p%60);return `${m}:${String(v).padStart(2,"0")}/100m`}
+  const p=seconds/km,m=Math.floor(p/60),v=Math.round(p%60);return `${m}:${String(v).padStart(2,"0")}/km`;
 }
 function weightForDate(date){
   if(!W.length) return 80;
@@ -1659,8 +1667,10 @@ function renderRecent(){
  target.innerHTML=recent.map(a=>{
   const icon=sportIcon(a.type),date=dt(a.date);
   const duration=a.duration||"—";
-  const pace=a.metric||"";
-  return '<div class="recent-row"><div class="recent-icon" style="color:'+(COLORS[a.type]||"#168fff")+'">'+icon+'</div><div><div class="recent-name" style="color:'+(COLORS[a.type]||COLORS.Corsa)+'">'+(a.location||a.type)+' · '+a.type+'</div><div class="recent-meta">'+date+' · '+n(a.km,2)+' km</div></div><div class="recent-right">'+duration+'<small>'+pace+'</small></div></div>';
+  const pace=a.metric||"—";
+  const distance=Number(a.km);
+  const meta=date+(Number.isFinite(distance)&&distance>0?' · '+n(distance,2)+' km':'');
+  return '<div class="recent-row"><div class="recent-icon" style="color:'+(COLORS[a.type]||"#168fff")+'">'+icon+'</div><div><div class="recent-name" style="color:'+(COLORS[a.type]||COLORS.Corsa)+'">'+(a.location||a.type)+' · '+a.type+'</div><div class="recent-meta">'+meta+'</div></div><div class="recent-right">'+duration+'<small>'+pace+'</small></div></div>';
  }).join("")||'<p>Nessuna attività per l’anno selezionato.</p>';
 }
 let monthlyOverlayKcal=false,monthlyOverlayWeight=false;
