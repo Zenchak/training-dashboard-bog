@@ -418,5 +418,22 @@
     "hrAvg": 140,
     "hrMax": 167,
     "note": "Garmin FIT 25405022902_ACTIVITY.fit: nuoto in piscina 2000 m, 80 vasche da 25 m, durata 56:21, FC media 140/max 167 bpm, 722 kcal totali. Partenza 16:28 CET; passo complessivo 2:49/100 m incluse pause. Allenamento libero, senza programma strutturato (confermato dall'utente)."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "Pesi",
+    "km": null,
+    "duration": "1:24:09",
+    "dplus": null,
+    "location": "Palestra da confermare",
+    "kcal": 666,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25406265656",
+    "startTime": "18:08",
+    "hrAvg": 119,
+    "hrMax": 165,
+    "note": "Garmin FIT 25406265656_ACTIVITY.fit: Pesi, 1:24:09 (timer 5049,424 s), 666 kcal totali, FC media 119/max 165 bpm. Inizio 18:08:56 CET. Presenza del personal trainer Stefano da confermare; non scalare lezioni dal pacchetto finché non confermata."
   }
 ]
