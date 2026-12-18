@@ -452,5 +452,22 @@
     "hrAvg": 151,
     "hrMax": 167,
     "note": "Garmin FIT 25417293012_ACTIVITY.fit: corsa 6,30 km, durata 31:28 (tempo in movimento 31:23), passo medio 5:00/km, D+ 22 m, FC media 151/max 167 bpm, 462 kcal. Partenza 19:25 CET. Scarpe ASICS Novablast 6 confermate; totale progressivo 76,47 km."
+  },
+  {
+    "date": "2026-12-18",
+    "type": "Pesi",
+    "km": null,
+    "duration": "1:28:51",
+    "dplus": null,
+    "location": "Palestra (sede da confermare)",
+    "kcal": 746,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25436123824",
+    "startTime": "17:04",
+    "hrAvg": 121,
+    "hrMax": 164,
+    "note": "Garmin FIT 25436123824_ACTIVITY.fit: Pesi, 1:28:51 (5331,114 s), 746 kcal, FC media 121/max 164 bpm. Inizio 17:04:17 CET, fine 18:33:08 CET. Allenamento con Stefano da confermare."
   }
 ]
