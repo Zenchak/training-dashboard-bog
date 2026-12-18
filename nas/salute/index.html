@@ -54,6 +54,20 @@ h2{font-size:17px;line-height:1.2;margin:0 0 8px;font-weight:820;letter-spacing:
 .assessment-heading{margin-top:10px;padding-top:9px;border-top:1px solid #dfeafb}
 .metric-insight .insight-caution{font-size:9px;color:#8c98ae;margin-top:10px}
 .header-actions .refresh{display:inline-flex;align-items:center;justify-content:center;padding:0;line-height:1;overflow:hidden}.header-actions .refresh .zen-shared-nav-icon{display:block!important;width:27px!important;height:27px!important;max-width:27px!important;max-height:27px!important;margin:0!important;object-fit:contain!important}.header-actions .refresh.home-button{display:flex;align-items:center;justify-content:center}
+
+/* Registro appuntamenti */
+.quick.teal{background:#edf9fa}.quick.teal .qicon{background:#d7f0f3;color:#237d89}.quick.teal b{color:#237d89}
+.quicklinks{grid-template-columns:repeat(5,minmax(0,1fr))}
+.session-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.session-summary[hidden]{display:none}.session-stat{background:#f4f8fd;border:1px solid #e8eef8;padding:12px;border-radius:12px;min-width:0}
+.session-stat strong{display:block;color:var(--ink);font-size:20px;line-height:1.2;font-variant-numeric:tabular-nums}
+.session-stat small{display:block;font-size:11px;color:var(--muted);margin-top:5px}
+.session-list{display:grid;gap:7px}.session-row{display:flex;align-items:center;gap:10px;border:1px solid #e8eef8;border-radius:12px;padding:11px 12px}
+.session-date{flex:1;min-width:0}.session-date strong{font-size:13px}.session-date small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.session-gap{font-size:11px;color:var(--muted);text-align:right}.session-cost{min-width:60px;text-align:right;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}
+.session-row.cancelled{background:#fafbfe}.session-row.cancelled .session-cost{color:#a44955;font-size:11px}
+.session-duration{font-size:10px;color:var(--muted);margin-top:2px}.session-duration:empty{display:none}
+@media(max-width:700px){.quicklinks{grid-template-columns:repeat(6,minmax(0,1fr))}.quicklinks .quick{grid-column:span 2}.quicklinks .quick:nth-last-child(-n+2){grid-column:span 3}.session-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.session-row{gap:7px;padding:10px 8px}.session-gap{max-width:70px}.session-cost{min-width:48px}}
 </style>
 </head>
 <body>
@@ -67,6 +81,7 @@ h2{font-size:17px;line-height:1.2;margin:0 0 8px;font-weight:820;letter-spacing:
 <a class="quick red" href="#health-history"><span class="qicon">🩸</span><strong>Analisi</strong><small>Sangue, urine e altri esami</small><b>›</b></a>
 <a class="quick green" href="#vaccinations"><span class="qicon">💉</span><strong>Vaccinazioni</strong><small>Libretto e scadenze</small><b>›</b></a>
 <a class="quick blue" href="#visits"><span class="qicon">💙</span><strong>Visite</strong><small>Referti e accertamenti</small><b>›</b></a>
+<a class="quick teal" href="#psychology"><span class="qicon" aria-hidden="true">💬</span><strong>Psicologo</strong><small>Sedute e costi</small><b>›</b></a>
 <a class="quick purple" href="https://drive.google.com/drive/folders/1Sv4-vxzEVkiJhcXV4ihb-yi2mWkbPhIN" target="_blank" rel="noopener noreferrer"><span class="qicon">📄</span><strong>Documenti</strong><small>Cartella salute su Drive</small><b>›</b></a>
 </div>
 <div class="layout">
@@ -96,6 +111,14 @@ h2{font-size:17px;line-height:1.2;margin:0 0 8px;font-weight:820;letter-spacing:
 <div class="category">🔎 Dermatologia · dicembre 2020<small><strong>Valutazione:</strong> non erano state rilevate atipie sospette nei nevi e nelle lesioni esaminate. Il referto consigliava controlli ogni 2–3 anni o al bisogno: se non hai fatto visite successive, è opportuno programmare una rivalutazione dermatologica.</small></div>
 <div class="category">📋 Medicina del lavoro · aprile 2024<small><strong>Valutazione:</strong> eri stato giudicato idoneo alla mansione, senza limitazioni riportate nel riepilogo disponibile. La prossima visita è indicata per aprile 2029 nel referto; l'idoneità resta riferita alla mansione e alle condizioni valutate allora.</small></div>
 </div></section>
+<section class="panel full" id="psychology">
+<div class="section-heading"><span class="secicon" aria-hidden="true">💬</span><div><h2>Psicologo</h2><p id="psychology-provider">Storico delle sedute</p></div></div>
+<div id="psychology-status" role="status">Caricamento dello storico…</div>
+<div id="psychology-summary" class="session-summary" hidden></div>
+<div id="psychology-period" class="note"></div>
+<div id="psychology-list" class="session-list" style="margin-top:10px"></div>
+<p id="psychology-note" class="note"></p>
+</section>
 <section class="panel" id="medical-certificates"><h2>Idoneità sportiva</h2><div class="categories"><div class="category">🏊🚴🏃 Triathlon<small>Valido fino al 29/09/2027</small></div><div class="category">🏃 Atletica leggera<small>Valido fino al 28/09/2027</small></div></div></section>
 <section class="panel" id="vaccinations"><h2>Vaccinazioni</h2>
 <div class="categories">
@@ -182,6 +205,55 @@ try{
  if(extras.length){const more=document.createElement('button');more.type='button';more.className='expand-choice';more.textContent='+ Altro';more.setAttribute('aria-expanded','false');more.addEventListener('click',()=>{expanded=!expanded;choiceBox.querySelectorAll('.extra-choice').forEach(b=>b.hidden=!expanded);more.textContent=expanded?'− Meno':'+ Altro';more.setAttribute('aria-expanded',String(expanded))});choiceBox.append(more);extras.forEach(i=>addChoice(i,true))}
  active=order[0]??0;draw();
 }catch(err){chart.textContent='Storico non disponibile: '+err.message}
+})();
+</script>
+<script>
+'use strict';
+(async()=>{
+ const $=id=>document.getElementById(id);
+ const money=v=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(v);
+ const number=v=>new Intl.NumberFormat('it-IT',{maximumFractionDigits:1}).format(v);
+ const stamp=s=>Date.parse(s+'T00:00:00Z');
+ const dayDiff=(a,b)=>Math.round((stamp(b)-stamp(a))/86400000);
+ const dateLabel=s=>new Intl.DateTimeFormat('it-IT',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(stamp(s)));
+ const el=(tag,cls,value)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(value!==undefined)node.textContent=value;return node};
+ try{
+  const response=await fetch('/salute-private/sessions.json',{credentials:'same-origin',cache:'no-store'});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const payload=await response.json();
+  if(!Array.isArray(payload.sessions))throw Error('invalid payload');
+  const records=payload.sessions.filter(r=>r&&/^\d{4}-\d{2}-\d{2}$/.test(r.date)&&Number.isFinite(stamp(r.date))&&['completed','cancelled'].includes(r.status)).sort((a,b)=>(a.date+' '+(a.time||'')).localeCompare(b.date+' '+(b.time||'')));
+  if(!records.length){$('psychology-status').textContent='Nessun appuntamento registrato.';return}
+  const done=records.filter(r=>r.status==='completed'),cancelled=records.length-done.length;
+  const known=done.filter(r=>typeof r.cost==='number'&&Number.isFinite(r.cost)&&r.cost>=0);
+  const costs=known.reduce((sum,r)=>sum+r.cost,0);
+  const gaps=new Map();
+  done.forEach((r,i)=>{if(i)gaps.set(r,dayDiff(done[i-1].date,r.date))});
+  const span=done.length?dayDiff(done[0].date,done.at(-1).date):0;
+  const summary=$('psychology-summary');summary.hidden=false;
+  for(const [value,label] of [[done.length,'Sedute effettuate'],[money(costs),'Costo totale noto'],[cancelled,'Annullate'],[done.length>1?number(span/(done.length-1))+' gg':'—','Intervallo medio']]){
+   const card=el('div','session-stat');card.append(el('strong','',value),el('small','',label));summary.append(card);
+  }
+  $('psychology-status').hidden=true;
+  const providers=[...new Set(records.map(r=>r.provider).filter(Boolean))];if(providers.length)$('psychology-provider').textContent=providers.join(' · ');
+  if(done.length){const localToday=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Rome'});const since=dayDiff(done.at(-1).date,localToday);$('psychology-period').textContent='Dal '+dateLabel(done[0].date)+' al '+dateLabel(done.at(-1).date)+' · '+span+' giorni di percorso'+(since>=0?' · Ultima seduta '+(since===0?'oggi':since===1?'ieri':since+' giorni fa'):'');}
+  const list=$('psychology-list');
+  for(const r of records.slice().reverse()){
+   const row=el('div','session-row'+(r.status==='cancelled'?' cancelled':''));
+   const main=el('div','session-date');main.append(el('strong','',dateLabel(r.date)),el('small','',r.time||'Orario non indicato'));
+   if(typeof r.durationMinutes==='number'&&r.durationMinutes>0)main.append(el('div','session-duration',number(r.durationMinutes)+' min'));
+   const gap=el('div','session-gap',r.status==='cancelled'?'':gaps.has(r)?gaps.get(r)+' gg dalla precedente':'Prima seduta');
+   const cost=el('div','session-cost',r.status==='cancelled'?(typeof r.cost==='number'?'Annullata · '+money(r.cost):'Annullata'):(typeof r.cost==='number'?money(r.cost):'—'));
+   row.append(main,gap,cost);list.append(row);
+  }
+  const timed=done.filter(r=>typeof r.durationMinutes==='number'&&r.durationMinutes>0);
+  const notes=[];
+  if(timed.length===0)notes.push('Durata delle sedute non indicata.');
+  else notes.push('Tempo registrato: '+number(timed.reduce((sum,r)=>sum+r.durationMinutes,0))+' min ('+timed.length+'/'+done.length+' sedute).');
+  if(known.length!==done.length)notes.push('Il totale comprende soltanto i costi noti delle sedute effettuate.');
+  if(cancelled)notes.push('Gli appuntamenti annullati sono esclusi da costi e intervalli delle sedute effettuate.');
+  $('psychology-note').textContent=notes.join(' ');
+ }catch(e){$('psychology-status').textContent='Storico non disponibile. Riprova aggiornando la pagina.';}
 })();
 </script>
 </body></html>

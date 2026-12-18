@@ -83,3 +83,31 @@ if (path.basename(encPath) === 'finance.enc') {
     decryptOne(expensesEnc, keyPath, expensesOut);
   }
 }
+
+// Registro sanitario cifrato: riutilizza la chiave privata già montata sul NAS.
+// Eventuali aggiornamenti possono essere aggiunti come health-sessions-*.enc.
+// Le informazioni in chiaro restano nel volume privato e non nel checkout Git.
+if (path.basename(encPath) === 'finance.enc') {
+  try {
+    const dir = path.dirname(encPath);
+    const files = fs.readdirSync(dir).filter(name => /^health-sessions(?:-[a-zA-Z0-9_-]+)?\.enc$/.test(name)).sort((a,b)=>a===b?0:a==='health-sessions.enc'?-1:b==='health-sessions.enc'?1:a.localeCompare(b));
+    if (files.length) {
+      const key = fs.readFileSync(keyPath, 'utf8');
+      const merged = new Map();
+      for (const file of files) {
+        const payload = decryptPayload(path.join(dir, file), key);
+        if (!Array.isArray(payload.sessions)) throw new Error('Registro non valido');
+        for (const session of payload.sessions) {
+          merged.set([session.date, session.time, session.provider].join('|'), session);
+        }
+      }
+      const target = path.join(path.dirname(outPath), 'health-sessions.json');
+      const tmp = target + '.tmp';
+      fs.writeFileSync(tmp, JSON.stringify({sessions:[...merged.values()]}), {mode:0o644});
+      fs.renameSync(tmp, target);
+      console.log('Registro sanitario privato aggiornato.');
+    }
+  } catch (error) {
+    console.error('Aggiornamento registro sanitario non riuscito:',error.message);
+  }
+}
