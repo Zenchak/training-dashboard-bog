@@ -479,12 +479,12 @@
     "location": "Da confermare",
     "kcal": 928,
     "kcalSource": "Garmin FIT session.total_calories",
-    "equipmentId": null,
-    "equipmentAttribution": "Scarpe da confermare",
+    "equipmentId": "run-novablast6",
+    "equipmentAttribution": "Confermato dall'utente: ASICS Novablast 6",
     "garminId": "25446564625",
     "startTime": "18:14",
     "hrAvg": 131,
     "hrMax": 147,
-    "note": "Garmin FIT 25446564625: corsa 12,31 km, tempo in movimento 1:15:37, elapsed 1:17:15, passo in movimento 6:09/km, D+49 m, FC media 131/max 147 bpm, 928 kcal. Partenza 18:14:39 CET. Scarpe da confermare."
+    "note": "Garmin FIT 25446564625: corsa 12,31 km, tempo in movimento 1:15:37, elapsed 1:17:15, passo in movimento 6:09/km, D+49 m, FC media 131/max 147 bpm, 928 kcal. Partenza 18:14:39 CET. Scarpe ASICS Novablast 6 confermate. Chilometraggio cumulativo: 88,78 km (76,47 + 12,31)."
   }
 ]
