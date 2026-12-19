@@ -469,5 +469,22 @@
     "hrAvg": 121,
     "hrMax": 164,
     "note": "Garmin FIT 25436123824_ACTIVITY.fit: Pesi, 1:28:51 (5331,114 s), 746 kcal, FC media 121/max 164 bpm. Inizio 17:04:17 CET, fine 18:33:08 CET. Allenamento con personal trainer Stefano confermato dall'utente. Quinta lezione registrata; 15 residue solo se il pacchetto è di 20, da verificare."
+  },
+  {
+    "date": "2026-12-19",
+    "type": "Corsa",
+    "km": 12.31,
+    "duration": "1:15:37",
+    "dplus": 49,
+    "location": "Da confermare",
+    "kcal": 928,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Scarpe da confermare",
+    "garminId": "25446564625",
+    "startTime": "18:14",
+    "hrAvg": 131,
+    "hrMax": 147,
+    "note": "Garmin FIT 25446564625: corsa 12,31 km, tempo in movimento 1:15:37, elapsed 1:17:15, passo in movimento 6:09/km, D+49 m, FC media 131/max 147 bpm, 928 kcal. Partenza 18:14:39 CET. Scarpe da confermare."
   }
 ]
