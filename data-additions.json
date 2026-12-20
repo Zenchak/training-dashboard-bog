@@ -486,5 +486,22 @@
     "hrAvg": 131,
     "hrMax": 147,
     "note": "Garmin FIT 25446564625: corsa 12,31 km, tempo in movimento 1:15:37, elapsed 1:17:15, passo in movimento 6:09/km, D+49 m, FC media 131/max 147 bpm, 928 kcal. Partenza 18:14:39 CET. Scarpe ASICS Novablast 6 confermate. Chilometraggio cumulativo: 88,78 km (76,47 + 12,31)."
+  },
+  {
+    "date": "2026-12-20",
+    "type": "Nuoto",
+    "km": 4,
+    "duration": "1:48:08",
+    "dplus": null,
+    "location": "Piscina 25 m (sede da confermare)",
+    "kcal": 1373,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Nessuna attrezzatura attribuita",
+    "garminId": "25452165891",
+    "startTime": "10:42",
+    "hrAvg": 142,
+    "hrMax": 190,
+    "note": "Garmin FIT: piscina 25m, 4000m (160 vasche), elapsed 1:48:07.892, timer 1:47:11.458, 1373 kcal, FC media 142/max 190 (picco da verificare), passo complessivo 2:42/100m. Inizio 10:42:55 CET. Nuoto libero o strutturato da confermare."
   }
 ]
