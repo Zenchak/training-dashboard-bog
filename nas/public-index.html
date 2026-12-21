@@ -367,6 +367,7 @@ body{background:#fff;padding:22px 16px}.wrap{max-width:480px}.hero{background:tr
  .grid .card-icon{width:48px!important;height:48px!important;min-height:48px!important;flex-basis:48px!important}
  .grid .card-icon img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important}
 }
+.card.attrezzature{--card-accent:#237bcb;--icon-bg:#e7f4ff;--wave-a:rgba(38,142,221,.14);--wave-b:rgba(98,205,224,.03)}
 </style>
 <script defer src="/media-client.js"></script>
 </head>
@@ -384,6 +385,7 @@ body{background:#fff;padding:22px 16px}.wrap{max-width:480px}.hero{background:tr
   </div>
   <div class="grid">
 <a class="card training" data-visible-profile="Bogdan" href="/training/"><div class="card-top"><div class="card-icon"><img data-media-slot="home-allenamenti" data-default-src="/assets/home/allenamenti-09da96285aa7.webp" alt="" width="82" height="82" loading="eager" decoding="async"></div></div><div class="title">Allenamenti</div><div class="desc">Diario, statistiche e obiettivi</div></a>
+<a class="card attrezzature" data-visible-profile="Bogdan" href="/attrezzature/"><div class="card-top"><div class="card-icon"><img data-media-slot="home-attrezzature" data-default-src="/assets/home/attrezzature.svg" src="/assets/home/attrezzature.svg" alt="" width="82" height="82" loading="eager" decoding="async"></div></div><div class="title">Attrezzature</div><div class="desc">Acquisti da valutare e confronti</div></a>
 <a class="card gare" data-visible-profile="Bogdan" href="/gare/"><div class="card-top"><div class="card-icon"><img data-media-slot="home-gare" data-default-src="/assets/home/mappa_gare-6ade0780c5a8.webp" alt="" width="82" height="82" loading="eager" decoding="async"></div></div><div class="title">Mappa Gare</div><div class="desc">Calendario, percorsi e risultati</div></a>
 <a class="card casa" data-visible-profile="all" href="/casa/"><div class="card-top"><div class="card-icon"><img data-media-slot="home-casa" data-default-src="/assets/home/ricerca_casa-eea474075f66.webp" alt="" width="82" height="82" loading="eager" decoding="async"></div></div><div class="title">Ricerca Casa</div><div class="desc">Annunci, visite e documenti</div></a>
 <a class="card auto" data-visible-profile="all" href="/auto/"><div class="card-top"><div class="card-icon"><img data-media-slot="home-auto" data-default-src="/assets/home/auto_e_veicoli-9d594a2c8304.webp" alt="" width="82" height="82" loading="eager" decoding="async"></div></div><div class="title">Auto e Veicoli</div><div class="desc">Gestione, scadenze e costi</div></a>
@@ -400,7 +402,7 @@ body{background:#fff;padding:22px 16px}.wrap{max-width:480px}.hero{background:tr
     <h2>👤 Profili personali</h2>
     <p>Il tuo profilo è collegato alla sessione autenticata. Per passare all’altro account devi inserire le sue credenziali.</p>
     <div class="profiles">
-      <button class="profile" type="button" data-profile="Bogdan"><span class="profile-entry"><span class="profile-character" data-character="Bogdan" aria-hidden="true"></span><span>Bogdan<small>Allenamenti, Finanze e Gare · richiede password</small></span></span></button>
+      <button class="profile" type="button" data-profile="Bogdan"><span class="profile-entry"><span class="profile-character" data-character="Bogdan" aria-hidden="true"></span><span>Bogdan<small>Allenamenti, Attrezzature, Finanze e Gare · richiede password</small></span></span></button>
       <button class="profile" type="button" data-profile="Camilla"><span class="profile-entry"><span class="profile-character" data-character="Camilla" aria-hidden="true"></span><span>Camilla<small>Casa, Auto e Viaggi condivisi · richiede password</small></span></span></button>
     </div>
     <button class="close" id="closeProfile" type="button">Chiudi</button>
