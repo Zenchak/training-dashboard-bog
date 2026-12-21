@@ -1,0 +1,69 @@
+name: Verifica catalogo Attrezzature
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'nas/attrezzature/**'
+      - 'nas/public-index.html'
+      - 'nas/nginx.conf'
+      - 'nas/media-manager.html'
+      - 'nas/assets/home/attrezzature.svg'
+      - '.github/workflows/verify-attrezzature.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalogue, page scripts and profile isolation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,re,pathlib
+          p=pathlib.Path
+          root=p("nas/attrezzature")
+          data=json.loads((root/"catalogo.json").read_text())
+          assert data["schemaVersion"]==1
+          categories=data["categories"]
+          assert len(categories)>=4
+          names={c["id"] for c in categories}
+          assert {"scarpe","bici","nuoto","altro"}<=names
+          assert len(names)==len(categories)
+          for c in categories:
+              assert c["label"] and c["fields"]
+              assert len({f["key"] for f in c["fields"]})==len(c["fields"])
+          ids=set()
+          for item in data["items"]:
+              assert item["id"] not in ids
+              ids.add(item["id"])
+              assert item["category"] in names
+              assert item["model"] and item["status"]
+              assert item["priceEur"] is None or isinstance(item["priceEur"],(int,float))
+              assert isinstance(item.get("specs",{}),dict)
+          html=(root/"index.html").read_text()
+          scripts=re.findall(r'<script(?:\s[^>]*)?>([\s\S]*?)</script>',html)
+          p("/tmp/attrezzature-script.js").write_text("\n".join(scripts))
+          home=p("nas/public-index.html").read_text()
+          a=home.index('href="/training/"')
+          b=home.index('href="/attrezzature/"')
+          c=home.index('href="/gare/"')
+          assert a<b<c
+          assert 'class="card attrezzature" data-visible-profile="Bogdan"' in home
+          assert "home-attrezzature" in p("nas/media-manager.html").read_text()
+          nginx=p("nas/nginx.conf").read_text()
+          for location in ("location = /attrezzature/","location ^~ /attrezzature/"):
+              block=nginx[nginx.index(location):].split("}",1)[0]
+              assert "auth_request /_auth_bogdan" in block
+              assert "error_page 403 = @profile_bogdan" in block
+          assert p("nas/assets/home/attrezzature.svg").is_file()
+          print("CATALOGUE_AND_PROFILE_CHECK_OK",len(ids),"products")
+          PY
+          node --check /tmp/attrezzature-script.js
+          echo GEAR_PAGE_SCRIPT_OK
