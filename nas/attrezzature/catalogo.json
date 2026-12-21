@@ -79,7 +79,7 @@
       "label": "Occhialini e nuoto",
       "icon": "🥽",
       "subtitle": "Occhialini, tappanaso e accessori",
-      "criteria": "Ricerca di occhialini affidabili anche come backup e di una clip tappanaso; controllare vestibilità, durata dell'antiappannamento e uso in acque libere.",
+      "criteria": "Priorità: antiappannamento affidabile, visibilità per 90–120 minuti, comfort e tenuta, piscina e acque libere; mantenere un paio di riserva. Tappanaso: stabilità e comfort, ammissibilità in gara da verificare. Prezzi rilevati su schede web, non comprensivi di spedizione salvo indicazione; disponibilità e prezzo finale da confermare.",
       "fields": [
         {
           "key": "tipo",
@@ -195,6 +195,222 @@
       "advantages": [],
       "drawbacks": [],
       "notes": "Da confrontare con la famiglia METASPEED e le scarpe più confortevoli per le lunghe distanze."
+    },
+    {
+      "id": "arena-air-bold-swipe-clear",
+      "category": "nuoto",
+      "brand": "Arena",
+      "model": "Air-Bold Swipe Clear (004714100)",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": 29.39,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.cisalfasport.it/it-it/arena/occhialini-piscina-air-bold-swipe--S5342157.html",
+      "specs": {
+        "tipo": "Occhialini allenamento / triathlon",
+        "lenti": "Trasparenti, panoramiche, UV",
+        "antiappannamento": "Swipe riattivabile; durata 10× dichiarata da Arena, non garanzia di 2 ore",
+        "vestibilita": "Large fit; guarnizioni Air Seals a nido d’ape; cinturino regolabile",
+        "acqueLibere": "Sì, soprattutto con poca luce; da provare all'aperto"
+      },
+      "advantages": [
+        "Anti-fog riattivabile",
+        "Ampio campo visivo",
+        "Prezzo intermedio"
+      ],
+      "drawbacks": [
+        "Calzata più ampia degli Spider; da provare",
+        "Lenti chiare non riducono l'abbagliamento"
+      ],
+      "notes": "Prima scelta per piscina e triathlon. Testare tenuta e visibilità per 90–120 minuti. Prezzo Cisalfa rilevato online; spedizione e giacenza da riconfermare. Fonte tecnica: catalogo Arena 004714."
+    },
+    {
+      "id": "arena-spider-clear",
+      "category": "nuoto",
+      "brand": "Arena",
+      "model": "Spider Clear Black (000024155)",
+      "status": "Acquistata",
+      "priority": "Bassa",
+      "priceEur": 14.39,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.cisalfasport.it/it-it/arena/occhialini-piscina-spider--S5041215%7C155%7CTU.html",
+      "specs": {
+        "tipo": "Occhialini piscina / riserva",
+        "lenti": "Trasparenti, UV",
+        "antiappannamento": "Standard; non Swipe",
+        "vestibilita": "Medium fit; silicone morbido; nasello autoregolante; cinturino singolo",
+        "acqueLibere": "Possibile con poca luce; visibilità e abbagliamento da testare"
+      },
+      "advantages": [
+        "Modello di riferimento",
+        "Conveniente"
+      ],
+      "drawbacks": [
+        "Anti-fog tradizionale",
+        "Meno specifico per acque libere"
+      ],
+      "notes": "Modello attuale di riferimento da conservare come backup se tenuta, cinturino e lenti sono ancora integri. Il prezzo indicato è un'offerta per un paio nuovo, non il prezzo storico."
+    },
+    {
+      "id": "arena-cobra-tri-swipe-mirror",
+      "category": "nuoto",
+      "brand": "Arena",
+      "model": "Cobra Tri Swipe Mirror (002508)",
+      "status": "Da provare",
+      "priority": "Media",
+      "priceEur": 65,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.puffosport.it/collections/occhialini-nuoto/products/occhialini-triathlon-arena-cobra-tri-swipe",
+      "specs": {
+        "tipo": "Occhialini triathlon",
+        "lenti": "Specchiate; UV",
+        "antiappannamento": "Swipe riattivabile; durata 10× dichiarata",
+        "vestibilita": "Small fit; guarnizioni TPE 3D; ponti nasali intercambiabili; doppio cinturino",
+        "acqueLibere": "Sì; più indicati con luce intensa"
+      },
+      "advantages": [
+        "Specifici triathlon",
+        "Anti-fog riattivabile"
+      ],
+      "drawbacks": [
+        "Prezzo più alto",
+        "Lenti specchiate meno versatili in piscina buia"
+      ],
+      "notes": "Alternativa da gara se la tenuta è migliore. Offerta Puffo Sport, spedizione e disponibilità da riconfermare. Fonte tecnica: catalogo Arena 002508."
+    },
+    {
+      "id": "aquasphere-kayenne-photochromatic",
+      "category": "nuoto",
+      "brand": "Aquasphere",
+      "model": "Kayenne fotocromatici (EP3141203LPH)",
+      "status": "Da provare",
+      "priority": "Media",
+      "priceEur": 44.99,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://it.aquasphereswim.com/products/kayenne-swim-goggles",
+      "specs": {
+        "tipo": "Occhialini piscina / acque libere",
+        "lenti": "Fotocromatiche; VLT 27–78%; visione 180°",
+        "antiappannamento": "Trattamento anti-fog da verificare per questa variante; non Swipe",
+        "vestibilita": "Guarnizione Softeril; ponte bimateriale; fibbia Quick-Fit",
+        "acqueLibere": "Sì; luce variabile da nuvoloso a intensa"
+      },
+      "advantages": [
+        "Versatilità di luminosità",
+        "Visione ampia"
+      ],
+      "drawbacks": [
+        "Durata anti-fog non verificata",
+        "Calzata da provare"
+      ],
+      "notes": "Alternativa versatile per allenamenti e gara; prezzo del produttore italiano, disponibilità e spedizione da riconfermare."
+    },
+    {
+      "id": "zoggs-predator-flex-polarized",
+      "category": "nuoto",
+      "brand": "Zoggs",
+      "model": "Predator Flex Polarized (461043)",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 59.95,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.zoggs.com/it_IT/product/predator-flex-polarized-goggles-461043",
+      "specs": {
+        "tipo": "Occhialini acque libere",
+        "lenti": "Polarizzate smoke, UV; visione periferica 180°",
+        "antiappannamento": "Anti-fog standard dichiarato",
+        "vestibilita": "Regular o Small; guarnizione in silicone Advanced Ultra Fit; telaio flessibile",
+        "acqueLibere": "Sì; riduzione dei riflessi con luce media"
+      },
+      "advantages": [
+        "Due calzate",
+        "Riduzione dei riflessi"
+      ],
+      "drawbacks": [
+        "Non Swipe",
+        "Meno indicati in piscina poco illuminata"
+      ],
+      "notes": "Alternativa per luce esterna e comfort. Prezzo del produttore, disponibilità e spedizione da riconfermare."
+    },
+    {
+      "id": "arena-nose-clip-pro-ii",
+      "category": "nuoto",
+      "brand": "Arena",
+      "model": "Nose Clip Pro II (003792)",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": 9.89,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.nuotostore.com/training/998-nose-clip-pro-ii-arena.html",
+      "specs": {
+        "tipo": "Clip tappanaso",
+        "lenti": "Non applicabile",
+        "antiappannamento": "Non applicabile",
+        "vestibilita": "Taglia unica; plastica a memoria di forma, imbottitura; senza ferretto",
+        "acqueLibere": "Da provare; verificare tenuta e regole gara"
+      },
+      "advantages": [
+        "Forma ergonomica",
+        "Imbottitura"
+      ],
+      "drawbacks": [
+        "Tenuta soggettiva",
+        "Può sfilarsi se non calza bene"
+      ],
+      "notes": "Prima opzione tappanaso da provare. Prezzo NuotoStore; disponibilità del colore e spedizione da riconfermare. Ammissibilità IRONMAN 2027 non ancora verificata."
+    },
+    {
+      "id": "speedo-universal-nose-clip",
+      "category": "nuoto",
+      "brand": "Speedo",
+      "model": "Universal Nose Clip Clear",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": 9.9,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.hardloop.it/prodotto/56160-speedo-universal-nose-clip-tappanaso",
+      "specs": {
+        "tipo": "Clip tappanaso",
+        "lenti": "Non applicabile",
+        "antiappannamento": "Non applicabile",
+        "vestibilita": "Plastica a memoria di forma; cuscinetti in silicone; custodia",
+        "acqueLibere": "Da provare; verificare tenuta e regole gara"
+      },
+      "advantages": [
+        "Cuscinetti morbidi",
+        "Custodia inclusa"
+      ],
+      "drawbacks": [
+        "Tenuta soggettiva"
+      ],
+      "notes": "Alternativa diretta ad Arena. Scegliere in base a pressione, stabilità e comfort. Prezzo Hardloop; giacenza e spedizione da riconfermare. Ammissibilità IRONMAN 2027 non ancora verificata."
+    },
+    {
+      "id": "arena-spray-swim-antifog",
+      "category": "nuoto",
+      "brand": "Arena",
+      "model": "Instant Anti-Fog Spray & Swim (000398)",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 10.39,
+      "priceCheckedAt": "2026-12-21",
+      "url": "https://www.cisalfasport.it/it-it/arena/spray-instant-anti-fog-S4054019.html",
+      "specs": {
+        "tipo": "Spray antiappannamento",
+        "lenti": "Per interno lenti; seguire istruzioni",
+        "antiappannamento": "Applicazione senza risciacquo o attesa secondo produttore",
+        "vestibilita": "Non applicabile",
+        "acqueLibere": "Da testare prima di usare in gara"
+      },
+      "advantages": [
+        "Utile per occhialini di riserva",
+        "Circa 150 applicazioni dichiarate"
+      ],
+      "drawbacks": [
+        "Durata reale da provare",
+        "Compatibilità con rivestimenti specifici da verificare"
+      ],
+      "notes": "Da valutare per ripristinare il backup Spider; nessuna garanzia di due ore di efficacia. Non applicare sulle lenti Swipe senza conferma del produttore. Prezzo Cisalfa, giacenza e spedizione da riconfermare."
     }
   ]
 }
