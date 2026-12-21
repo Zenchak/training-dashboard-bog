@@ -42,7 +42,7 @@
       "label": "Bici",
       "icon": "🚴",
       "subtitle": "Strada, triathlon e allenamento",
-      "criteria": "Budget ordinario 2.000 €, fino a 2.300 € solo per occasioni eccezionali. Taglia adatta a 185 cm / cavallo 86 cm; freni a disco idraulici; 2×11 o 2×12; rapporti da salita; prolunghe rimovibili e uso in gare con/senza scia.",
+      "criteria": "Budget ordinario 2.000 €, fino a 2.300 € solo per occasioni eccezionali. Taglia adatta a 185 cm / cavallo 86 cm; freni a disco idraulici; 2×11 o 2×12; rapporti da salita; prolunghe rimovibili e uso in gare con/senza scia. Condizioni strutturali e meccaniche buone; carbonio, peso sotto 8,5 kg, 105/Ultegra o SRAM equivalente, ruote in carbonio, elettronico, misuratore di potenza e possibilità di prova sono desiderabili. Prezzi esposti o storici, non necessariamente finali; nessuna compatibilità prolunghe considerata certa senza evidenza. Classifica provvisoria.",
       "fields": [
         {
           "key": "taglia",
@@ -71,6 +71,26 @@
         {
           "key": "peso",
           "label": "Peso"
+        },
+        {
+          "key": "offerta",
+          "label": "Offerta / venditore"
+        },
+        {
+          "key": "ruote",
+          "label": "Ruote"
+        },
+        {
+          "key": "potenza",
+          "label": "Misuratore potenza"
+        },
+        {
+          "key": "disponibilita",
+          "label": "Disponibilità"
+        },
+        {
+          "key": "totale",
+          "label": "Costo complessivo"
         }
       ]
     },
@@ -411,6 +431,531 @@
         "Compatibilità con rivestimenti specifici da verificare"
       ],
       "notes": "Da valutare per ripristinare il backup Spider; nessuna garanzia di due ore di efficacia. Non applicare sulle lenti Swipe senza conferma del produttore. Prezzo Cisalfa, giacenza e spedizione da riconfermare."
+    },
+    {
+      "id": "giant-tcr-advanced-1-kom-2025-happybike",
+      "category": "bici",
+      "brand": "Giant",
+      "model": "TCR Advanced 1 KOM 2025",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": 1999,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://happybikeonline.it/products/tcr-advanced-1-kom-mars-dust?variant=55946476552523",
+      "specs": {
+        "taglia": "M/L 562/393 o L 581/402 mm (stack/reach)",
+        "telaio": "Carbonio Advanced",
+        "trasmissione": "Shimano 105 Di2 2×12",
+        "freni": "Disco idraulico 160/140",
+        "rapporti": "50/34 × 11–36",
+        "prolunghe": "Contact SL; autorizzazione da verificare",
+        "peso": "8,18 kg (M)",
+        "offerta": "Nuova · Happy Bike · Italia",
+        "ruote": "Giant P-R2 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Carrello presente; variante M/L o L non confermata",
+        "totale": "1.999 € + spedizione eventuale"
+      },
+      "advantages": [
+        "Elettronico",
+        "Rapporti da salita",
+        "Prestazioni all-round"
+      ],
+      "drawbacks": [
+        "Prova e clip-on da verificare"
+      ],
+      "notes": "Priorità 1 provvisoria. Verifica del 20/12; nessun costo finale confermato."
+    },
+    {
+      "id": "cube-attain-c62-race-2027-granbike",
+      "category": "bici",
+      "brand": "Cube",
+      "model": "Attain C:62 Race 2027",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": 1699,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://www.granbike.com/cube-attain-c62-race-carbonncoalchrome/",
+      "specs": {
+        "taglia": "56: 591/385 mm; 58 da confrontare",
+        "telaio": "Carbonio C:62",
+        "trasmissione": "Shimano 105 2×12 meccanico",
+        "freni": "BR-R7170 idraulici 160/160",
+        "rapporti": "50/34 × 11–34",
+        "prolunghe": "Cube Compact Race Bar 31,8/CIS; non confermate",
+        "peso": "8,9 kg dichiarati",
+        "offerta": "Nuova · Granbike · Italia",
+        "ruote": "Newmen Advanced C.38 J carbonio",
+        "potenza": "Non indicato",
+        "disponibilita": "56 prevista 15/03/2027; 58 non determinata",
+        "totale": "1.699 € + eventuale consegna"
+      },
+      "advantages": [
+        "Ruote carbonio",
+        "Geometria meno aggressiva"
+      ],
+      "drawbacks": [
+        "Peso superiore a 8,5 kg",
+        "Tempi disponibilità"
+      ],
+      "notes": "Priorità 2; alternativa Valtellina (non riconfermata): https://cubestorevaltellina.com/products/cube-attain-c-62-race-carbon-n-coalchrome"
+    },
+    {
+      "id": "cannondale-supersix-evo-disc-2018-buycycle-56219",
+      "category": "bici",
+      "brand": "Cannondale",
+      "model": "SuperSix EVO Disc Ultegra Di2 2018",
+      "status": "Da valutare",
+      "priority": "Alta",
+      "priceEur": 1538,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://buycycle.com/it-it/product/supersix-evo-disc-ultegra-di2-2018-56219",
+      "specs": {
+        "taglia": "58; geometria da verificare",
+        "telaio": "Carbonio",
+        "trasmissione": "Ultegra Di2; confermare 2×11",
+        "freni": "Disco Ultegra; codice/idraulica da confermare",
+        "rapporti": "Da verificare",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Usata · Buycycle · Olst, Paesi Bassi",
+        "ruote": "Veltec Speed AL",
+        "potenza": "4iiii sinistro dichiarato",
+        "disponibilita": "Annuncio osservato 20/12; da riconfermare",
+        "totale": "1.500 € + protezione = 1.538 € + spedizione"
+      },
+      "advantages": [
+        "Elettronico",
+        "Power meter"
+      ],
+      "drawbacks": [
+        "Segni di usura",
+        "Controllo strutturale indispensabile"
+      ],
+      "notes": "Priorità 3; revisione recente dichiarata, non ispezionata."
+    },
+    {
+      "id": "radon-r1-105-2026-bike-discount",
+      "category": "bici",
+      "brand": "Radon",
+      "model": "R1 105 2026",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 1299,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://www.bike-discount.de/it/radon-r1-105-20168504",
+      "specs": {
+        "taglia": "56/58 da provare",
+        "telaio": "Alluminio; forcella carbonio",
+        "trasmissione": "105 2×12",
+        "freni": "BR-R7170 idraulici",
+        "rapporti": "50/34 × 11–34",
+        "prolunghe": "LEVELNINE; da verificare",
+        "peso": "Da verificare",
+        "offerta": "Nuova · Bike-Discount · Germania",
+        "ruote": "DT Swiss A1800 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Stock variante non confermato",
+        "totale": "1.299 € IVA DE; IVA IT e spedizione da calcolare"
+      },
+      "advantages": [
+        "Ottimo prezzo",
+        "Rapporti agili"
+      ],
+      "drawbacks": [
+        "Telaio alluminio"
+      ],
+      "notes": "Priorità 4 provvisoria. Prezzo tedesco, non finale."
+    },
+    {
+      "id": "cervelo-caledonia-ultegra-di2-2021-buycycle-74442",
+      "category": "bici",
+      "brand": "Cervélo",
+      "model": "Caledonia Ultegra Di2 Disc 2021",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 2050,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://buycycle.com/it-it/product/caledonia-ultegra-di2-disc-2021-74442",
+      "specs": {
+        "taglia": "58",
+        "telaio": "Carbonio",
+        "trasmissione": "Ultegra Di2; confermare 2×11",
+        "freni": "Disco; idraulica da confermare",
+        "rapporti": "Da verificare",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Usata · Buycycle · Belgio",
+        "ruote": "DT Swiss E1850 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Annuncio osservato 20/12; da riconfermare",
+        "totale": "2.000 € + protezione = 2.050 € + trasporto"
+      },
+      "advantages": [
+        "Endurance sportiva",
+        "Elettronico"
+      ],
+      "drawbacks": [
+        "Budget eccezionale",
+        "Controllo struttura"
+      ],
+      "notes": "Priorità 5; condizioni molto buone dichiarate. Da motivare rispetto a una nuova."
+    },
+    {
+      "id": "canyon-endurace-cf7-outlet-m-50053810",
+      "category": "bici",
+      "brand": "Canyon",
+      "model": "Endurace CF 7 outlet · M",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 2199,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://www.canyon.com/it-it/outlet-biciclette/bici-da-corsa/endurace-cf-7/50053810.html",
+      "specs": {
+        "taglia": "M",
+        "telaio": "Carbonio",
+        "trasmissione": "105 2×12",
+        "freni": "Idraulici su nuova generazione; verificare unità",
+        "rapporti": "50/34 × 11–36 su nuova generazione; verificare unità",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Ricondizionata · Canyon outlet",
+        "ruote": "Newmen G.34 carbonio",
+        "potenza": "Non indicato",
+        "disponibilita": "Catalogo 20/12; unità da riconfermare",
+        "totale": "2.199 € + spedizione/imballo"
+      },
+      "advantages": [
+        "Ruote carbonio",
+        "Endurance"
+      ],
+      "drawbacks": [
+        "Margine budget 101 €",
+        "Cockpit non confermato"
+      ],
+      "notes": "Priorità 6; eccezione non ancora giustificata."
+    },
+    {
+      "id": "canyon-endurace-cf7-outlet-l-50053554",
+      "category": "bici",
+      "brand": "Canyon",
+      "model": "Endurace CF 7 outlet · L",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 2199,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://www.canyon.com/it-it/outlet-biciclette/bici-da-corsa/endurace-cf-7/50053554.html",
+      "specs": {
+        "taglia": "L",
+        "telaio": "Carbonio",
+        "trasmissione": "105 2×12",
+        "freni": "Idraulici su nuova generazione; verificare unità",
+        "rapporti": "50/34 × 11–36 su nuova generazione; verificare unità",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Ricondizionata · Canyon outlet",
+        "ruote": "Newmen G.34 carbonio",
+        "potenza": "Non indicato",
+        "disponibilita": "Catalogo 20/12; unità da riconfermare",
+        "totale": "2.199 € + spedizione/imballo"
+      },
+      "advantages": [
+        "Ruote carbonio",
+        "Endurance"
+      ],
+      "drawbacks": [
+        "Margine budget 101 €",
+        "Cockpit non confermato"
+      ],
+      "notes": "Priorità 6; eccezione non ancora giustificata."
+    },
+    {
+      "id": "van-rysel-ncr-cf-secondhand-105",
+      "category": "bici",
+      "brand": "Van Rysel",
+      "model": "NCR CF Second Hand · 105 12V",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 1599.99,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://www.decathlon.it/tutti-gli-sport/ciclismo/van-rysel-ncr",
+      "specs": {
+        "taglia": "Da verificare",
+        "telaio": "Carbonio",
+        "trasmissione": "105 12v; 2×12 da confermare",
+        "freni": "Da verificare",
+        "rapporti": "Da verificare",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Second Hand · Decathlon",
+        "ruote": "Da verificare",
+        "potenza": "Non indicato",
+        "disponibilita": "Catalogo, taglia/unità non confermate",
+        "totale": "Prezzo esposto + eventuale spedizione"
+      },
+      "advantages": [
+        "Possibile prova in rete Decathlon"
+      ],
+      "drawbacks": [
+        "Scheda singola unità da reperire"
+      ],
+      "notes": "Priorità 7; prezzo catalogo, non offerta con stock verificato."
+    },
+    {
+      "id": "van-rysel-ncr-cf-secondhand-rival-axs",
+      "category": "bici",
+      "brand": "Van Rysel",
+      "model": "NCR CF Second Hand · Rival AXS eTap 12V",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 1999.99,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://www.decathlon.it/tutti-gli-sport/ciclismo/van-rysel-ncr",
+      "specs": {
+        "taglia": "Da verificare",
+        "telaio": "Carbonio",
+        "trasmissione": "Rival AXS elettronico; 2×12 da confermare",
+        "freni": "Da verificare",
+        "rapporti": "Da verificare",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Second Hand · Decathlon",
+        "ruote": "Da verificare",
+        "potenza": "Non indicato",
+        "disponibilita": "Catalogo, taglia/unità non confermate",
+        "totale": "Prezzo esposto + eventuale spedizione"
+      },
+      "advantages": [
+        "Possibile prova in rete Decathlon"
+      ],
+      "drawbacks": [
+        "Scheda singola unità da reperire"
+      ],
+      "notes": "Priorità 7; prezzo catalogo, non offerta con stock verificato."
+    },
+    {
+      "id": "merida-scultura-4000-2025-morotti",
+      "category": "bici",
+      "brand": "Merida",
+      "model": "Scultura 4000 2025",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 2000,
+      "priceCheckedAt": null,
+      "url": "https://www.morottisolociclismo.it/collections/outlet-offerte-sconti/products/merida-scultura-4000",
+      "specs": {
+        "taglia": "S/M/L/XL indicizzate; fit da verificare",
+        "telaio": "CF3 carbonio",
+        "trasmissione": "105 2×12",
+        "freni": "105 idraulici 160 mm",
+        "rapporti": "52/36 × 11–34",
+        "prolunghe": "Merida Expert SL; da verificare",
+        "peso": "Da verificare",
+        "offerta": "Nuova · Morotti · Italia",
+        "ruote": "Merida Expert SL",
+        "potenza": "Non indicato",
+        "disponibilita": "Pagina inaccessibile; solo indice",
+        "totale": "2.000 € indicizzati + eventuali spese"
+      },
+      "advantages": [
+        "Possibilità di prova da verificare"
+      ],
+      "drawbacks": [
+        "Rapporti più duri",
+        "Prezzo non riconfermato"
+      ],
+      "notes": "Priorità 8; dato storico indicizzato, non prezzo verificato direttamente."
+    },
+    {
+      "id": "giant-tcr-advanced-disc-2023-subito-670133061",
+      "category": "bici",
+      "brand": "Giant",
+      "model": "TCR Advanced Disc 2023",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": 1550,
+      "priceCheckedAt": null,
+      "url": "https://www.subito.it/biciclette/bici-da-corsa-giant-tcr-advanced-disk-reggio-emilia-670133061.htm",
+      "specs": {
+        "taglia": "L",
+        "telaio": "Carbonio",
+        "trasmissione": "Ultegra R8000 11v",
+        "freni": "Disco; idraulica da confermare",
+        "rapporti": "50/34 × 11–30",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Usata · Subito · Reggio Emilia",
+        "ruote": "Giant SLR1 carbonio",
+        "potenza": "Non indicato",
+        "disponibilita": "Storico non riconfermato",
+        "totale": "1.550 € + 25 € consegna e possibili commissioni"
+      },
+      "advantages": [
+        "Ruote carbonio"
+      ],
+      "drawbacks": [
+        "Da ispezionare",
+        "Rapporti da valutare"
+      ],
+      "notes": "Priorità 9. Prezzo storico, data puntuale non riconfermata."
+    },
+    {
+      "id": "specialized-tarmac-disc-sport-zyclora-47041",
+      "category": "bici",
+      "brand": "Specialized",
+      "model": "Tarmac Disc Sport",
+      "status": "Da valutare",
+      "priority": "Bassa",
+      "priceEur": 1462,
+      "priceCheckedAt": "2026-12-18",
+      "url": "https://zyclora.it/freno-a-disco/47041-specialized-tarmac-disc-sport-t58-8445881721842.html",
+      "specs": {
+        "taglia": "58",
+        "telaio": "Carbonio",
+        "trasmissione": "105 11v",
+        "freni": "Dischi idraulici",
+        "rapporti": "50/34 × 11–28",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Ricondizionata · Zyclora",
+        "ruote": "DT Swiss R470 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Storico non riconfermato",
+        "totale": "1.462 € + eventuali costi"
+      },
+      "advantages": [
+        "Prezzo storico interessante"
+      ],
+      "drawbacks": [
+        "Cassetta da valutare",
+        "Anno e cockpit ignoti"
+      ],
+      "notes": "Priorità 10a; storico del 18/12."
+    },
+    {
+      "id": "giant-defy-advanced-pro-1-2022-buycycle-90681",
+      "category": "bici",
+      "brand": "Giant",
+      "model": "Defy Advanced Pro 1 2022",
+      "status": "Da valutare",
+      "priority": "Bassa",
+      "priceEur": 1538,
+      "priceCheckedAt": "2026-12-18",
+      "url": "https://buycycle.com/en-bg/product/defy-advanced-pro-1-2022-90681",
+      "specs": {
+        "taglia": "L",
+        "telaio": "Carbonio",
+        "trasmissione": "105 dichiarato; confermare",
+        "freni": "Da verificare",
+        "rapporti": "Da verificare",
+        "prolunghe": "D-Fuse; non confermate",
+        "peso": "Da verificare",
+        "offerta": "Usata · Buycycle",
+        "ruote": "SLR1 carbonio",
+        "potenza": "Non indicato",
+        "disponibilita": "Storico non riconfermato",
+        "totale": "1.538 € con protezione + spese"
+      },
+      "advantages": [
+        "Endurance",
+        "Ruote carbonio"
+      ],
+      "drawbacks": [
+        "Cockpit da verificare"
+      ],
+      "notes": "Priorità 10b; storico del 18/12."
+    },
+    {
+      "id": "mendiz-infinit-f9-zyclora-49282",
+      "category": "bici",
+      "brand": "Mendiz",
+      "model": "Infinit F9",
+      "status": "Da valutare",
+      "priority": "Bassa",
+      "priceEur": 1455,
+      "priceCheckedAt": "2026-12-18",
+      "url": "https://zyclora.it/freno-a-disco/49282-mendiz-infinit-f9-t58-8445881701875.html",
+      "specs": {
+        "taglia": "58",
+        "telaio": "Carbonio",
+        "trasmissione": "Ultegra 11v",
+        "freni": "Tiagra disco; tipo da verificare",
+        "rapporti": "50/34 × 11–34",
+        "prolunghe": "Da verificare",
+        "peso": "Da verificare",
+        "offerta": "Ricondizionata · Zyclora",
+        "ruote": "DT P1800 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Storico non riconfermato",
+        "totale": "1.455 € + costi"
+      },
+      "advantages": [
+        "Rapporti agili"
+      ],
+      "drawbacks": [
+        "Freni e cockpit da confermare"
+      ],
+      "notes": "Priorità 10c; storico del 18/12."
+    },
+    {
+      "id": "giant-tcr-advanced-2-pc-2025-bikeroom-57800826847607",
+      "category": "bici",
+      "brand": "Giant",
+      "model": "TCR Advanced 2 PC 2025",
+      "status": "Scartata",
+      "priority": "Bassa",
+      "priceEur": 1687.7,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://bike-room.com/it/collections/giant-road-bikes-new/products/giant-tcr-advanced-2-pc-2025-shimano-105-2x12sp-giant-p-r2?variant=57800826847607",
+      "specs": {
+        "taglia": "M/L",
+        "telaio": "Carbonio",
+        "trasmissione": "105 2×12",
+        "freni": "Dischi idraulici",
+        "rapporti": "52/36 × 11–34",
+        "prolunghe": "Contact SL; non confermate",
+        "peso": "Da verificare",
+        "offerta": "Nuova · Bikeroom",
+        "ruote": "Giant P-R2 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Esaurita variante M/L il 20/12",
+        "totale": "1.590 € base / 1.687,70 € protezione; storico"
+      },
+      "advantages": [],
+      "drawbacks": [
+        "Esaurita"
+      ],
+      "notes": "Non disponibile. Conservata solo come storico di prezzo."
+    },
+    {
+      "id": "giant-tcr-advanced-1-kom-2025-bikeroom-57638913933687",
+      "category": "bici",
+      "brand": "Giant",
+      "model": "TCR Advanced 1 KOM 2025 · Bikeroom",
+      "status": "Scartata",
+      "priority": "Bassa",
+      "priceEur": 2054.38,
+      "priceCheckedAt": "2026-12-20",
+      "url": "https://bike-room.com/products/giant-tcr-advanced-1-kom-2025-giant-p-r2-shimano-105-di2-2x12sp?variant=57638913933687",
+      "specs": {
+        "taglia": "M/L Mars Dust",
+        "telaio": "Carbonio",
+        "trasmissione": "105 Di2 2×12",
+        "freni": "Dischi idraulici",
+        "rapporti": "50/34 × 11–36",
+        "prolunghe": "Contact SL; non confermate",
+        "peso": "8,18 kg (M)",
+        "offerta": "Nuova · Bikeroom",
+        "ruote": "Giant P-R2 alluminio",
+        "potenza": "Non indicato",
+        "disponibilita": "Venduta variante M/L il 20/12",
+        "totale": "1.946 € base / 2.054,38 € protezione; storico"
+      },
+      "advantages": [],
+      "drawbacks": [
+        "Venduta"
+      ],
+      "notes": "Non disponibile; distinta dall'offerta Happy Bike."
     }
   ]
 }
