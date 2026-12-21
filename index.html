@@ -1667,6 +1667,9 @@ function recentActivityTitle(a){
  const location=String(a.location||"")
   .replace(/\s*\(\s*sede\s+da\s+confermare\s*\)/gi,"")
   .trim();
+ // Etichette sintetiche nella panoramica; dettagli invariati nel diario.
+ if(["Pesi","Palestra","Forza","Allenamento di forza"].includes(activityType))return "Palestra";
+ if(activityType==="Nuoto" && /piscina/i.test(location))return "Nuoto in piscina";
  if(!location||/^(?:da confermare|sede da confermare)$/i.test(location)
    ||location.toLocaleLowerCase("it")===activityType.toLocaleLowerCase("it"))return activityType;
  return location+" · "+activityType;
