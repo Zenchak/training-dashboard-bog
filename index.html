@@ -1337,26 +1337,6 @@ body{background:radial-gradient(ellipse at 35% -5%,#ffffff 0%,#f8fbff 48%,#f3f8f
 <path d="M48 99Q59 110 81 110M104 111Q126 116 148 111" fill="none" stroke="#21aac7" stroke-width="5"/>
 <circle cx="205" cy="97" r="4" fill="#1d4c73"/><circle cx="215" cy="97" r="2.5" fill="#ffd34a"/>
 </svg></span></span></span><span class="gear-card-copy"><span class="equip-kind">ASICS</span><span class="gear-card-heading"><span class="gear-card-name">Noosa Tri 14</span><span class="gear-card-sport-icon" style="color:#8137F6" aria-hidden="true"><svg class="sport-svg" viewBox="0 0 48 48" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="7.5" r="4.2" fill="currentColor" stroke="none"/><path d="M26.7 16.1l-6.5 8.1 7.3 5.3 4.9-9.4-5.7-4z" fill="currentColor" stroke="none"/><path d="M26.2 17.7l-9.1 2.4-4.6 7.6M29.5 17l6.5 6.2 7.1-1.8M26.1 27.2l-9.2 7.4-8.1 8M27.9 29l9.5 4.1 1.5 9" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="equip-km">≈ 592 <small>km</small></span><span class="gear-open-indicator">Stato e manutenzione ↗</span></span></button></div>
-    <div class="equipment-wishlist" id="equipmentWishlist" aria-label="Attrezzatura desiderata">
-      <div class="hub-panel-head wishlist-heading">
-        <div><h3>Attrezzatura desiderata</h3><p>Idee e prossimi acquisti · non ancora in uso</p></div>
-        <span class="wishlist-total">1 desiderio</span>
-      </div>
-      <div class="wishlist-grid">
-        <article class="wishlist-card" data-wishlist-id="hrm600">
-          <div class="wishlist-art">
-            <img data-media-slot="equipment-wish-hrm600" src="https://gagadget.com/media/uploads/hrm600hrscurvepodandstrap.jpg" data-original-src="https://gagadget.com/media/uploads/hrm600hrscurvepodandstrap.jpg" alt="Garmin HRM 600, fascia cardio" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-            <span class="wishlist-art-fallback" style="display:none" aria-hidden="true">♥</span>
-          </div>
-          <div class="wishlist-info">
-            <span class="wishlist-type">Garmin · Fascia cardio</span>
-            <h4>HRM 600</h4>
-            <span class="wishlist-status">Da acquistare</span>
-            <a href="https://www.garmin.com/it-IT/p/1473393/" target="_blank" rel="noopener noreferrer">Scheda prodotto ↗</a>
-          </div>
-        </article>
-      </div>
-    </div>
     </details>
   </section>
   <details id="nutrition" class="nutrition-shell" aria-label="Inventario nutrizione sportiva">
@@ -2733,21 +2713,7 @@ document.getElementById("trainingRefresh")?.addEventListener("click",function(){
   if(['sport-running','sport-bike','sport-swim','sport-trail','sport-walk','sport-gym'].some(slot=>saved[slot]))
     if(typeof renderAll==="function")renderAll();
 });</script>
-<script>
-/* Refresh wishlist thumbnails after profile-scoped icon preferences load. */
-function refreshWishlistMedia(){
-  for(const img of document.querySelectorAll('#equipmentWishlist img[data-media-slot]')){
-    const value=window.ZenchakMedia?.src?.(img.dataset.mediaSlot,img.dataset.originalSrc);
-    if(value&&img.getAttribute('src')!==value){
-      img.style.display='block';
-      if(img.nextElementSibling)img.nextElementSibling.style.display='none';
-      img.src=value;
-    }
-  }
-}
-window.addEventListener("zenchak-media-loaded",refreshWishlistMedia);
-refreshWishlistMedia();
-</script>
+
 
 <script>
 /* La lista è separata dai dati Garmin: per nuovi acquisti basta aggiornare nutrition-inventory.json. */
