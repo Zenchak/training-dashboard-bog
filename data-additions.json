@@ -503,5 +503,22 @@
     "hrAvg": 142,
     "hrMax": 190,
     "note": "Garmin FIT: piscina 25m, 4000m (160 vasche), elapsed 1:48:07.892, timer 1:47:11.458, 1373 kcal, FC media 142/max 190 (picco da verificare), passo complessivo 2:42/100m. Inizio 10:42:55 CET. Nuoto libero, gestito autonomamente, confermato dall'utente."
+  },
+  {
+    "date": "2026-12-21",
+    "type": "Pesi",
+    "km": null,
+    "duration": "1:15:49",
+    "dplus": null,
+    "location": "Palestra con Stefano (sede da confermare)",
+    "kcal": 448,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25464667623",
+    "startTime": "16:54",
+    "hrAvg": 102,
+    "hrMax": 150,
+    "note": "Garmin FIT 25464667623: attività forza/pesi con Stefano (default confermato dall'utente), elapsed e timer 1:15:49, FC media 102/max 150, 448 kcal. Sesta seduta registrata; 14 lezioni residue solo se il pacchetto è di 20, da verificare."
   }
 ]
