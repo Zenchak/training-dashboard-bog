@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f2f8fc">
+<title>Attrezzature · Zenchak Hub</title>
+<style>
+:root{color-scheme:light;--bg:#f1f8fd;--ink:#122344;--muted:#71839e;--line:#dae6f3;--blue:#297bd4;--shadow:0 9px 26px rgba(27,65,112,.07)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(145deg,#f6fbff,#eef5fd 55%,#f8f6ff);color:var(--ink);font:15px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:var(--blue)}
+main{max-width:1220px;margin:0 auto;padding:24px 20px 70px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.logo{height:80px;width:80px;object-fit:contain;filter:drop-shadow(0 6px 9px #7793af33)}
+.headline{min-width:0;flex:1}
+h1{font-size:clamp(25px,3vw,34px);line-height:1.12;margin:0;font-weight:840;letter-spacing:-.03em}
+.subtitle{margin:5px 0 0;color:var(--muted);font-size:13px}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.nav-actions a,.nav-actions button{border:1px solid #e1eaf4;border-radius:20px;padding:10px 12px;min-height:44px;background:white;color:#2e618f;text-decoration:none;font-weight:750;display:inline-flex;align-items:center;gap:7px;box-shadow:0 3px 11px #1f528812}
+.nav-actions img{width:24px;height:24px;object-fit:contain}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:18px;background:linear-gradient(110deg,#fff,#edf7ff);border:1px solid #e2edf8;border-radius:22px;padding:20px 22px;margin-bottom:15px;box-shadow:var(--shadow)}
+.intro strong{font-size:18px}
+.intro p{color:#5d718d;margin:5px 0 0;font-size:13px}
+.small-note{font-size:11px;color:#7789a1}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:15px 0 18px}
+.stat{border-radius:18px;padding:14px 18px;background:#fff;border:1px solid #e2ebf5;box-shadow:0 3px 13px #324b7410}
+.stat strong{font-size:26px;line-height:1.1;display:block;color:#1b65ac;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.tools{border:1px solid #e1eaf3;background:#ffffffec;box-shadow:var(--shadow);border-radius:22px;padding:15px;margin-bottom:17px}
+.filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tabs{display:flex;gap:7px;overflow-x:auto;padding:1px 1px 7px;scrollbar-width:thin}
+.tab{border:1px solid #dfeaf7;border-radius:24px;background:#f7faff;color:#537198;font-size:13px;font-weight:720;padding:9px 13px;white-space:nowrap;transition:background .15s}
+.tab.active{background:#e2f0ff;border-color:#94c5ff;color:#1768ae}
+.search{width:min(360px,100%);flex:1 1 190px}
+.search input{width:100%;border:1px solid #d6e4f2;border-radius:14px;padding:11px 13px;color:var(--ink);background:#fff;outline-offset:3px}
+.toggle{display:flex;align-items:center;gap:6px;color:#526b8b;font-size:12px;font-weight:700;white-space:nowrap}
+.toggle input{accent-color:#1478d2;width:16px;height:16px}
+.action{border:none;background:#227ed4;border-radius:14px;padding:11px 14px;color:#fff;font-size:12px;font-weight:770}
+.action:disabled{background:#c9d8e8;cursor:not-allowed}
+.filter-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;color:#6b819d;font-size:12px}
+.categories{display:grid;gap:18px}
+.category{border-radius:22px;background:#fff;border:1px solid #e0eaf4;box-shadow:var(--shadow);overflow:hidden}
+.category-head{padding:18px 20px 15px;border-bottom:1px solid #ebf1f7}
+.category-title{display:flex;align-items:center;gap:9px}
+.category-title h2{margin:0;font-size:21px;letter-spacing:-.02em}
+.category-title .emoji{font-size:23px}
+.count{color:#2973b7;background:#e8f4ff;padding:3px 9px;font-size:12px;border-radius:30px;font-weight:800}
+.category-head .subtitle{margin:2px 0 0}
+.criteria{margin:12px 0 0;border-left:3px solid #8fc6f2;padding:1px 0 1px 10px;color:#617893;font-size:12px;line-height:1.55}
+.empty{padding:25px;text-align:center;color:#8395ab;font-size:13px}
+.table-scroll{overflow:auto;max-width:100%;scrollbar-width:thin}
+table{width:100%;min-width:980px;border-collapse:separate;border-spacing:0;font-size:12px}
+th,td{text-align:left;vertical-align:top;padding:13px 10px;border-bottom:1px solid #edf2f7;min-width:105px}
+th{background:#f5f9fe;color:#526b8d;font-size:11px;font-weight:800;white-space:nowrap}
+th:first-child,td:first-child{position:sticky;left:0;z-index:2;min-width:175px;max-width:190px;background:#fff;box-shadow:6px 0 10px -11px #1e4279}
+th:first-child{z-index:3;background:#f5f9fe}
+td:last-child{min-width:190px;max-width:270px}
+tbody tr:hover td{background:#f9fcff}
+tbody tr:hover td:first-child{background:#f9fcff}
+.product-name{font-weight:820;color:#152844;font-size:13px;line-height:1.25}
+.brand{font-size:11px;color:#6a829e;margin-bottom:3px}
+.product-summary{max-width:240px;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+.tag{display:inline-block;border-radius:30px;padding:5px 8px;font-size:10px;font-weight:800;white-space:nowrap;background:#ecf3fa;color:#617894}
+.tag.shortlist{background:#e8f5e9;color:#28794a}
+.tag.acquistata{background:#e6f4fd;color:#116a9e}
+.tag.scartata{background:#f7ecee;color:#b2575b}
+.priority{font-size:10px;color:#8694a7}
+.price{font-weight:820;color:#1a4779;font-size:13px;white-space:nowrap}
+.unknown{color:#91a0b2}
+.product-links{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.product-links a,.product-links button{border:0;background:#eaf4ff;color:#2276c1;text-decoration:none;padding:6px 8px;font-size:11px;font-weight:750;border-radius:9px}
+.compare-label{display:flex;align-items:center;gap:5px;font-weight:700;color:#7286a0;font-size:11px;margin-top:8px}
+.compare-label input{accent-color:#257fd1}
+.mobile-cards{display:none}
+.product-card{padding:15px 16px;border-bottom:1px solid #e7eef6}
+.mobile-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.mobile-card-top .price{white-space:nowrap}
+.mobile-card-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.spec{min-width:0;border:1px solid #edf2f8;background:#fafcff;border-radius:12px;padding:8px 10px;overflow-wrap:anywhere}
+.spec dt{font-size:10px;color:#8294a8}
+.spec dd{font-size:12px;font-weight:710;margin:4px 0 0;color:#324862}
+.product-notes{color:#697e96;font-size:12px;margin:11px 0 0}
+.mobile-card-actions{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:11px}
+.mobile-card-actions a,.mobile-card-actions button{background:#e9f4ff;border:0;border-radius:11px;padding:8px 11px;text-decoration:none;color:#2276bd;font-weight:730;font-size:12px}
+dialog{border:none;border-radius:22px;max-width:min(96vw,1000px);width:100%;padding:0;box-shadow:0 25px 80px #173a6259;max-height:88dvh}
+dialog::backdrop{background:#10203988}
+.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px;border-bottom:1px solid #e4edf6}
+.dialog-head h2{font-size:18px;margin:0}
+.dialog-head button{border:0;border-radius:12px;background:#eff5fb;font-size:21px;padding:5px 11px}
+.dialog-body{padding:17px;overflow:auto;max-height:calc(88dvh - 74px)}
+.compare-table{min-width:650px}
+.compare-table th:first-child,.compare-table td:first-child{position:sticky;left:0;min-width:125px;background:#fff}
+.compare-table th:not(:first-child),.compare-table td:not(:first-child){min-width:200px;max-width:260px;white-space:normal}
+.footer-note{padding:20px 6px;text-align:center;color:#8395ab;font-size:11px}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#1c375b;color:white;padding:11px 15px;border-radius:13px;box-shadow:0 12px 30px #1d41645c;display:none;max-width:90vw;text-align:center;font-size:12px;z-index:99}
+@media(max-width:700px){main{padding:14px 12px 45px}.top{gap:9px}.logo{width:59px;height:59px}.nav-actions a,.nav-actions button{min-height:39px;padding:8px}.nav-actions .word{display:none}h1{font-size:26px}.subtitle{font-size:12px}.intro{padding:13px 15px}.intro strong{font-size:15px}.intro p{font-size:12px}.stats{gap:7px;margin:11px 0 13px}.stat{padding:10px 12px;border-radius:15px}.stat strong{font-size:22px}.stat span{font-size:10px}.tools{padding:11px;border-radius:18px}.filters{gap:8px}.search{flex:1 1 100%;order:-1}.category-head{padding:14px 15px}.category-title h2{font-size:19px}.criteria{font-size:11px}.table-scroll{display:none}.mobile-cards{display:block}.category{border-radius:18px}.product-summary{max-width:none}}
+@media(min-width:701px){.mobile-cards{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+<img class="logo" src="/assets/home/attrezzature.svg" alt="" width="80" height="80">
+<div class="headline"><h1>Attrezzature</h1><p class="subtitle">Confronti e acquisti sportivi · Profilo Bogdan</p></div>
+<nav class="nav-actions" aria-label="Navigazione">
+<a href="/" title="Torna alla Home"><img src="/assets/ui/home.svg" alt=""><span class="word">Home</span></a>
+<button id="reload" type="button" title="Aggiorna elenco"><img src="/assets/ui/refresh.svg" alt=""><span class="word">Aggiorna</span></button>
+</nav>
+</header>
+<section class="intro">
+<div><strong>La tua lista di acquisti da valutare</strong><p>Modelli, prezzi verificati, caratteristiche tecniche, pro e contro: tutto confrontabile prima di decidere.</p></div>
+</section>
+<div class="stats" aria-live="polite">
+<div class="stat"><strong id="statTotal">—</strong><span>Prodotti in elenco</span></div>
+<div class="stat"><strong id="statShortlist">—</strong><span>In shortlist</span></div>
+<div class="stat"><strong id="statPrices">—</strong><span>Con prezzo registrato</span></div>
+</div>
+<section class="tools" aria-label="Filtri e confronto">
+<div class="tabs" id="categoryTabs" aria-label="Categorie"></div>
+<div class="filters">
+<label class="search"><input id="search" type="search" placeholder="Cerca marca, modello o caratteristica…" aria-label="Cerca attrezzatura"></label>
+<label class="toggle"><input id="onlyShortlist" type="checkbox"> Solo shortlist</label>
+<button class="action" id="compare" type="button" disabled>Confronta selezionati (0)</button>
+</div>
+<div class="filter-bottom"><span id="resultsLabel">Caricamento…</span><span id="updatedLabel">Archivio GitHub</span></div>
+</section>
+<div class="categories" id="categories" aria-live="polite"><p class="empty">Carico l’archivio delle attrezzature…</p></div>
+<p class="footer-note">Le schede vengono aggiornate quando valutiamo insieme nuovi prodotti. I valori non confermati restano indicati come «Da verificare».</p>
+</main>
+<dialog id="compareDialog" aria-labelledby="dialogTitle">
+<div class="dialog-head"><h2 id="dialogTitle">Confronto attrezzature</h2><button id="dialogClose" aria-label="Chiudi confronto" type="button">×</button></div>
+<div class="dialog-body" id="compareContent"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+let data={categories:[],items:[]},category="all",onlyShortlist=false,query="",selected=new Set();
+const esc=value=>String(value==null?"":value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const text=value=>value===null||value===undefined||String(value).trim()===""?"Da verificare":String(value);
+function toast(message){const el=$("toast");el.textContent=message;el.style.display="block";clearTimeout(window.__gearToast);window.__gearToast=setTimeout(()=>el.style.display="none",3200)}
+function safeUrl(value){try{const u=new URL(String(value));return ["http:","https:"].includes(u.protocol)?u.href:null}catch{return null}}
+const fmtPrice=value=>value!==null&&value!==undefined&&Number.isFinite(Number(value))&&Number(value)>=0?new Intl.NumberFormat("it-IT",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Number(value)):"Da verificare";
+const isShortlist=item=>String(item.status||"").toLocaleLowerCase("it").includes("shortlist");
+const statusClass=item=>isShortlist(item)?"shortlist":item.status==="Acquistata"?"acquistata":item.status==="Scartata"?"scartata":"";
+function title(item){return [item.brand,item.model].filter(Boolean).join(" ")}
+function filtered(){const q=query.trim().toLocaleLowerCase("it");return data.items.filter(item=>{
+ if(category!=="all"&&item.category!==category)return false;
+ if(onlyShortlist&&!isShortlist(item))return false;
+ if(!q)return true;
+ return JSON.stringify([item.brand,item.model,item.category,item.status,item.notes,item.specs,item.advantages,item.drawbacks]).toLocaleLowerCase("it").includes(q);
+})}
+function link(item){const url=safeUrl(item.url);return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Apri offerta</a>':""}
+function tag(item){return '<span class="tag '+statusClass(item)+'">'+esc(item.status||"Da valutare")+'</span>'}
+function priority(item){return item.priority?'<div class="priority">Priorità: '+esc(item.priority)+'</div>':""}
+function selectedInput(item){return '<label class="compare-label"><input type="checkbox" class="select-item" data-id="'+esc(item.id)+'" '+(selected.has(item.id)?"checked":"")+'> Confronta</label>'}
+function topPrice(item){return '<span class="price '+(item.priceEur==null?"unknown":"")+'">'+esc(fmtPrice(item.priceEur))+'</span>'}
+function specValue(item,key){return esc(text(item.specs&&item.specs[key]))}
+function productTable(cat,items){
+ const cols=cat.fields||[];
+ const header='<thead><tr><th>Modello</th><th>Prezzo</th>'+cols.map(f=>'<th>'+esc(f.label)+'</th>').join("")+'<th>Stato</th><th>Note / fonte</th></tr></thead>';
+ const body=items.map(item=>'<tr><td><div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div>'+selectedInput(item)+'</td><td>'+topPrice(item)+(item.priceCheckedAt?'<div class="priority">Prezzo al '+esc(item.priceCheckedAt)+'</div>':"")+'</td>'+cols.map(f=>'<td>'+specValue(item,f.key)+'</td>').join("")+'<td>'+tag(item)+priority(item)+'</td><td><div class="product-summary">'+esc(item.notes||"—")+'</div><div class="product-links">'+link(item)+'</div></td></tr>').join("");
+ return '<div class="table-scroll" role="region" aria-label="Tabella '+esc(cat.label)+'" tabindex="0"><table>'+header+'<tbody>'+body+'</tbody></table></div>';
+}
+function productCards(cat,items){
+ return '<div class="mobile-cards">'+items.map(item=>'<article class="product-card"><div class="mobile-card-top"><div><div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div><div style="margin-top:7px">'+tag(item)+'</div></div>'+topPrice(item)+'</div><dl class="mobile-card-details">'+(cat.fields||[]).map(f=>'<div class="spec"><dt>'+esc(f.label)+'</dt><dd>'+specValue(item,f.key)+'</dd></div>').join("")+'</dl><p class="product-notes">'+esc(item.notes||"")+'</p><div class="mobile-card-actions">'+selectedInput(item)+link(item)+'</div></article>').join("")+'</div>';
+}
+function renderTabs(){
+ const tabs=[{id:"all",label:"Tutte",icon:"📋"}].concat(data.categories);
+ $("categoryTabs").innerHTML=tabs.map(cat=>'<button class="tab '+(category===cat.id?"active":"")+'" type="button" data-category="'+esc(cat.id)+'" aria-pressed="'+(category===cat.id)+'">'+esc(cat.icon)+" "+esc(cat.label)+'</button>').join("");
+}
+function render(){
+ renderTabs();
+ $("statTotal").textContent=data.items.length;
+ $("statShortlist").textContent=data.items.filter(isShortlist).length;
+ $("statPrices").textContent=data.items.filter(item=>item.priceEur!==null&&item.priceEur!==undefined).length;
+ const items=filtered();
+ $("resultsLabel").textContent=items.length+' prodotti visualizzati';
+ $("updatedLabel").textContent=data.updated?"Aggiornato: "+data.updated:"Archivio GitHub";
+ $("compare").disabled=selected.size<2;
+ $("compare").textContent="Confronta selezionati ("+selected.size+")";
+ $("categories").innerHTML=data.categories.filter(cat=>category==="all"||category===cat.id).map(cat=>{
+  const rows=items.filter(item=>item.category===cat.id);
+  return '<section class="category" id="cat-'+esc(cat.id)+'"><div class="category-head"><div class="category-title"><span class="emoji" aria-hidden="true">'+esc(cat.icon)+'</span><h2>'+esc(cat.label)+'</h2><span class="count">'+rows.length+'</span></div><p class="subtitle">'+esc(cat.subtitle||"")+'</p>'+(cat.criteria?'<p class="criteria">'+esc(cat.criteria)+'</p>':"")+'</div>'+(rows.length?productTable(cat,rows)+productCards(cat,rows):'<p class="empty">Nessun modello ancora presente con questi filtri.<br>La tabella è pronta per le prossime valutazioni.</p>')+'</section>';
+ }).join("");
+}
+function toggleSelected(id,on){
+ const item=data.items.find(x=>x.id===id);if(!item)return;
+ if(on){
+  const existing=data.items.find(x=>selected.has(x.id));
+  if(existing&&existing.category!==item.category){
+   toast("Confronta prodotti della stessa categoria.");
+   render();return;
+  }
+  selected.add(id);
+ }else selected.delete(id);
+ render();
+}
+function compare(){
+ const items=data.items.filter(item=>selected.has(item.id));if(items.length<2)return;
+ const cat=data.categories.find(c=>c.id===items[0].category);
+ const rows=[
+  ["Prezzo",...items.map(item=>esc(fmtPrice(item.priceEur)))],
+  ["Stato",...items.map(item=>esc(item.status||"Da valutare"))],
+  ...(cat.fields||[]).map(f=>[f.label,...items.map(item=>specValue(item,f.key))]),
+  ["Note",...items.map(item=>esc(item.notes||"—"))]
+ ];
+ $("dialogTitle").textContent="Confronto · "+(cat.label||"Attrezzature");
+ $("compareContent").innerHTML='<div class="table-scroll" style="display:block"><table class="compare-table"><thead><tr><th>Caratteristica</th>'+items.map(item=>'<th>'+esc(title(item))+'</th>').join("")+'</tr></thead><tbody>'+rows.map(row=>'<tr><td><strong>'+esc(row[0])+'</strong></td>'+row.slice(1).map(value=>'<td>'+value+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+ $("compareDialog").showModal();
+}
+async function load(){
+ $("resultsLabel").textContent="Caricamento archivio…";
+ try{
+  const response=await fetch("/attrezzature/catalogo.json",{credentials:"same-origin",cache:"no-store"});
+  if(!response.ok)throw Error("HTTP "+response.status);
+  const loaded=await response.json();
+  if(!Array.isArray(loaded.categories)||!Array.isArray(loaded.items))throw Error("Struttura catalogo non valida");
+  data=loaded;selected.clear();render();
+ }catch(error){$("categories").innerHTML='<div class="category"><p class="empty">Non riesco a caricare l’archivio: '+esc(error.message)+'.<br>Riprova con «Aggiorna».</p></div>';$("resultsLabel").textContent="Archivio non disponibile";}
+}
+$("categoryTabs").addEventListener("click",event=>{const btn=event.target.closest("[data-category]");if(btn){category=btn.dataset.category;selected.clear();render()}});
+$("search").addEventListener("input",event=>{query=event.target.value;render()});
+$("onlyShortlist").addEventListener("change",event=>{onlyShortlist=event.target.checked;render()});
+$("categories").addEventListener("change",event=>{if(event.target.matches(".select-item"))toggleSelected(event.target.dataset.id,event.target.checked)});
+$("compare").addEventListener("click",compare);
+$("dialogClose").addEventListener("click",()=>$("compareDialog").close());
+$("compareDialog").addEventListener("click",event=>{if(event.target===$("compareDialog"))$("compareDialog").close()});
+$("reload").addEventListener("click",load);
+load();
+})();
+</script>
+<script defer src="/shared-nav-icons.js"></script>
+</body>
+</html>
