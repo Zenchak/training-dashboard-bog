@@ -1661,6 +1661,16 @@ function renderDisciplines(){
   return '<div class="card disc" style="--c:'+c.color+'"><div class="top"><span class="name">'+c.name+'</span><span class="ico">'+c.icon+'</span></div><div class="big">'+big+'</div><div class="mini">'+(c.load?'Unità di carico (stima)':z.length+' allenamenti')+'</div></div>';
  }).join("");
 }
+// Le note di sede provvisorie restano nei dati originali: la panoramica mostra un titolo pulito.
+function recentActivityTitle(a){
+ const activityType=String(a.type||"Attività").trim();
+ const location=String(a.location||"")
+  .replace(/\s*\(\s*sede\s+da\s+confermare\s*\)/gi,"")
+  .trim();
+ if(!location||/^(?:da confermare|sede da confermare)$/i.test(location)
+   ||location.toLocaleLowerCase("it")===activityType.toLocaleLowerCase("it"))return activityType;
+ return location+" · "+activityType;
+}
 function renderRecent(){
  const target=document.getElementById("recentActivities");if(!target)return;
  const recent=[...AY].sort((a,b)=>b.date.localeCompare(a.date)||((b.startTime||"").localeCompare(a.startTime||""))||(a.type==="Corsa"?-1:b.type==="Corsa"?1:0)).slice(0,3);
@@ -1670,7 +1680,7 @@ function renderRecent(){
   const pace=a.metric||"—";
   const distance=Number(a.km);
   const meta=date+(Number.isFinite(distance)&&distance>0?' · '+n(distance,2)+' km':'');
-  return '<div class="recent-row"><div class="recent-icon" style="color:'+(COLORS[a.type]||"#168fff")+'">'+icon+'</div><div><div class="recent-name" style="color:'+(COLORS[a.type]||COLORS.Corsa)+'">'+(a.location||a.type)+' · '+a.type+'</div><div class="recent-meta">'+meta+'</div></div><div class="recent-right">'+duration+'<small>'+pace+'</small></div></div>';
+  return '<div class="recent-row"><div class="recent-icon" style="color:'+(COLORS[a.type]||"#168fff")+'">'+icon+'</div><div><div class="recent-name" style="color:'+(COLORS[a.type]||COLORS.Corsa)+'">'+recentActivityTitle(a)+'</div><div class="recent-meta">'+meta+'</div></div><div class="recent-right">'+duration+'<small>'+pace+'</small></div></div>';
  }).join("")||'<p>Nessuna attività per l’anno selezionato.</p>';
 }
 let monthlyOverlayKcal=false,monthlyOverlayWeight=false;
