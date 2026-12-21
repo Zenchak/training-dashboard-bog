@@ -956,6 +956,28 @@
         "Venduta"
       ],
       "notes": "Non disponibile; distinta dall'offerta Happy Bike."
+    },
+    {
+      "id": "garmin-hrm-600",
+      "category": "altro",
+      "brand": "Garmin",
+      "model": "HRM 600",
+      "status": "Da acquistare",
+      "priority": "Da definire",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "https://www.garmin.com/it-IT/p/1473393/",
+      "imageUrl": "https://gagadget.com/media/uploads/hrm600hrscurvepodandstrap.jpg",
+      "mediaSlot": "equipment-wish-hrm600",
+      "specs": {
+        "tipologia": "Fascia cardio",
+        "compatibilita": "Da verificare per i dispositivi usati",
+        "funzioni": "Misurazione frequenza cardiaca",
+        "vantaggio": "Monitoraggio della frequenza cardiaca durante gli allenamenti"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Spostata dalla lista desideri di Allenamenti, mantenendo lo stato «Da acquistare», la scheda prodotto Garmin e l'immagine configurata in Gestione icone."
     }
   ]
 }
