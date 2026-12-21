@@ -100,6 +100,10 @@ dialog::backdrop{background:#10203988}
 @media(max-width:700px){main{padding:14px 12px 45px}.top{gap:9px}.logo{width:59px;height:59px}.nav-actions a,.nav-actions button{min-height:39px;padding:8px}.nav-actions .word{display:none}h1{font-size:26px}.subtitle{font-size:12px}.intro{padding:13px 15px}.intro strong{font-size:15px}.intro p{font-size:12px}.stats{gap:7px;margin:11px 0 13px}.stat{padding:10px 12px;border-radius:15px}.stat strong{font-size:22px}.stat span{font-size:10px}.tools{padding:11px;border-radius:18px}.filters{gap:8px}.search{flex:1 1 100%;order:-1}.category-head{padding:14px 15px}.category-title h2{font-size:19px}.criteria{font-size:11px}.table-scroll{display:none}.mobile-cards{display:block}.category{border-radius:18px}.product-summary{max-width:none}}
 @media(min-width:701px){.mobile-cards{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Immagini facoltative dei prodotti: assegnazioni di Gestione icone rispettate. */
+.gear-thumb{display:block;float:left;width:76px;height:76px;max-width:100%;margin:0 12px 8px 0;object-fit:contain;object-position:center;background:#f4f8fc;border-radius:12px}
+td .gear-thumb{float:none;width:116px;height:90px;margin:0 0 9px}
 </style>
 </head>
 <body>
@@ -162,14 +166,20 @@ function priority(item){return item.priority?'<div class="priority">Priorità: '
 function selectedInput(item){return '<label class="compare-label"><input type="checkbox" class="select-item" data-id="'+esc(item.id)+'" '+(selected.has(item.id)?"checked":"")+'> Confronta</label>'}
 function topPrice(item){return '<span class="price '+(item.priceEur==null?"unknown":"")+'">'+esc(fmtPrice(item.priceEur))+'</span>'}
 function specValue(item,key){return esc(text(item.specs&&item.specs[key]))}
+function productThumb(item){
+ const image=safeUrl(item.imageUrl);
+ if(!image)return "";
+ const slot=/^[a-z0-9-]+$/.test(String(item.mediaSlot||""))?String(item.mediaSlot):"";
+ return '<img class="gear-thumb" src="'+esc(image)+'" '+(slot?'data-media-slot="'+esc(slot)+'" data-default-src="'+esc(image)+'" ':"")+'alt="'+esc(title(item))+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">';
+}
 function productTable(cat,items){
  const cols=cat.fields||[];
  const header='<thead><tr><th>Modello</th><th>Prezzo</th>'+cols.map(f=>'<th>'+esc(f.label)+'</th>').join("")+'<th>Stato</th><th>Note / fonte</th></tr></thead>';
- const body=items.map(item=>'<tr><td><div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div>'+selectedInput(item)+'</td><td>'+topPrice(item)+(item.priceCheckedAt?'<div class="priority">Prezzo al '+esc(item.priceCheckedAt)+'</div>':"")+'</td>'+cols.map(f=>'<td>'+specValue(item,f.key)+'</td>').join("")+'<td>'+tag(item)+priority(item)+'</td><td><div class="product-summary">'+esc(item.notes||"—")+'</div><div class="product-links">'+link(item)+'</div></td></tr>').join("");
+ const body=items.map(item=>'<tr><td>'+productThumb(item)+'<div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div>'+selectedInput(item)+'</td><td>'+topPrice(item)+(item.priceCheckedAt?'<div class="priority">Prezzo al '+esc(item.priceCheckedAt)+'</div>':"")+'</td>'+cols.map(f=>'<td>'+specValue(item,f.key)+'</td>').join("")+'<td>'+tag(item)+priority(item)+'</td><td><div class="product-summary">'+esc(item.notes||"—")+'</div><div class="product-links">'+link(item)+'</div></td></tr>').join("");
  return '<div class="table-scroll" role="region" aria-label="Tabella '+esc(cat.label)+'" tabindex="0"><table>'+header+'<tbody>'+body+'</tbody></table></div>';
 }
 function productCards(cat,items){
- return '<div class="mobile-cards">'+items.map(item=>'<article class="product-card"><div class="mobile-card-top"><div><div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div><div style="margin-top:7px">'+tag(item)+'</div></div>'+topPrice(item)+'</div><dl class="mobile-card-details">'+(cat.fields||[]).map(f=>'<div class="spec"><dt>'+esc(f.label)+'</dt><dd>'+specValue(item,f.key)+'</dd></div>').join("")+'</dl><p class="product-notes">'+esc(item.notes||"")+'</p><div class="mobile-card-actions">'+selectedInput(item)+link(item)+'</div></article>').join("")+'</div>';
+ return '<div class="mobile-cards">'+items.map(item=>'<article class="product-card"><div class="mobile-card-top"><div>'+productThumb(item)+'<div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div><div style="margin-top:7px">'+tag(item)+'</div></div>'+topPrice(item)+'</div><dl class="mobile-card-details">'+(cat.fields||[]).map(f=>'<div class="spec"><dt>'+esc(f.label)+'</dt><dd>'+specValue(item,f.key)+'</dd></div>').join("")+'</dl><p class="product-notes">'+esc(item.notes||"")+'</p><div class="mobile-card-actions">'+selectedInput(item)+link(item)+'</div></article>').join("")+'</div>';
 }
 function renderTabs(){
  const tabs=[{id:"all",label:"Tutte",icon:"📋"}].concat(data.categories);
@@ -189,6 +199,7 @@ function render(){
   const rows=items.filter(item=>item.category===cat.id);
   return '<section class="category" id="cat-'+esc(cat.id)+'"><div class="category-head"><div class="category-title"><span class="emoji" aria-hidden="true">'+esc(cat.icon)+'</span><h2>'+esc(cat.label)+'</h2><span class="count">'+rows.length+'</span></div><p class="subtitle">'+esc(cat.subtitle||"")+'</p>'+(cat.criteria?'<p class="criteria">'+esc(cat.criteria)+'</p>':"")+'</div>'+(rows.length?productTable(cat,rows)+productCards(cat,rows):'<p class="empty">Nessun modello ancora presente con questi filtri.<br>La tabella è pronta per le prossime valutazioni.</p>')+'</section>';
  }).join("");
+ window.ZenchakMedia?.apply?.($("categories"));
 }
 function toggleSelected(id,on){
  const item=data.items.find(x=>x.id===id);if(!item)return;
@@ -233,9 +244,11 @@ $("compare").addEventListener("click",compare);
 $("dialogClose").addEventListener("click",()=>$("compareDialog").close());
 $("compareDialog").addEventListener("click",event=>{if(event.target===$("compareDialog"))$("compareDialog").close()});
 $("reload").addEventListener("click",load);
+window.addEventListener("zenchak-media-loaded",()=>window.ZenchakMedia?.apply?.($("categories")));
 load();
 })();
 </script>
+<script defer src="/media-client.js"></script>
 <script defer src="/shared-nav-icons.js"></script>
 </body>
 </html>
