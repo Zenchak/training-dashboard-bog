@@ -480,7 +480,10 @@
       "drawbacks": [
         "Prova e clip-on da verificare"
       ],
-      "notes": "Priorità 1 provvisoria. Verifica del 20/12; nessun costo finale confermato."
+      "notes": "Priorità 1 provvisoria. Verifica del 20/12; nessun costo finale confermato. Foto ufficiale del modello Mars Dust (non della singola unità).",
+      "imageUrl": "https://images2.giant-bicycles.com/b_white%2Cc_fill%2Cg_auto%2Ch_400%2Cq_90%2Cw_600/p6i7bieumijlmrosqv4z/MY25-TCR-Advanced-1-KOM_Color-B-Mars-Dust_B.jpg",
+      "imageSourceUrl": "https://www.giant-bicycles.com/jp/tcr-advanced-1-kom-2025",
+      "imageCaption": "Foto ufficiale del modello Mars Dust (non della singola unità)."
     },
     {
       "id": "cube-attain-c62-race-2027-granbike",
@@ -514,7 +517,10 @@
         "Peso superiore a 8,5 kg",
         "Tempi disponibilità"
       ],
-      "notes": "Priorità 2; alternativa Valtellina (non riconfermata): https://cubestorevaltellina.com/products/cube-attain-c-62-race-carbon-n-coalchrome"
+      "notes": "Priorità 2; alternativa Valtellina (non riconfermata): https://cubestorevaltellina.com/products/cube-attain-c-62-race-carbon-n-coalchrome Foto del modello pubblicata dal rivenditore.",
+      "imageUrl": "https://www.granbike.com/wp-content/uploads/2026/08/1131300_F1_00-324x198.webp",
+      "imageSourceUrl": "https://www.granbike.com/cube-attain-c62-race-carbonncoalchrome/",
+      "imageCaption": "Foto del modello pubblicata dal rivenditore."
     },
     {
       "id": "cannondale-supersix-evo-disc-2018-buycycle-56219",
@@ -548,7 +554,10 @@
         "Segni di usura",
         "Controllo strutturale indispensabile"
       ],
-      "notes": "Priorità 3; revisione recente dichiarata, non ispezionata."
+      "notes": "Priorità 3; revisione recente dichiarata, non ispezionata. Foto dell'esemplare nell'annuncio.",
+      "imageUrl": "https://d1mgeijqpfaspl.cloudfront.net/uploads/bike/media/2916199/92485567-2dee-4941-90e7-fc64defb45a1.webp?width=770",
+      "imageSourceUrl": "https://buycycle.com/it-it/product/supersix-evo-disc-ultegra-di2-2018-56219",
+      "imageCaption": "Foto dell'esemplare nell'annuncio."
     },
     {
       "id": "radon-r1-105-2026-bike-discount",
@@ -581,7 +590,10 @@
       "drawbacks": [
         "Telaio alluminio"
       ],
-      "notes": "Priorità 4 provvisoria. Prezzo tedesco, non finale."
+      "notes": "Priorità 4 provvisoria. Prezzo tedesco, non finale. Foto del modello pubblicata dal rivenditore.",
+      "imageUrl": "https://www.bike-discount.de/media/c5/11/09/1774592854/STAGEBild_2026_R1_105-d0e4_t0v.avif?ts=1774592854",
+      "imageSourceUrl": "https://www.bike-discount.de/it/radon-r1-105-20168504",
+      "imageCaption": "Foto del modello pubblicata dal rivenditore."
     },
     {
       "id": "cervelo-caledonia-ultegra-di2-2021-buycycle-74442",
@@ -615,7 +627,10 @@
         "Budget eccezionale",
         "Controllo struttura"
       ],
-      "notes": "Priorità 5; condizioni molto buone dichiarate. Da motivare rispetto a una nuova."
+      "notes": "Priorità 5; condizioni molto buone dichiarate. Da motivare rispetto a una nuova. Foto dell'esemplare nell'annuncio.",
+      "imageUrl": "https://d1mgeijqpfaspl.cloudfront.net/uploads/bike/media/2888921/dada8a05-4168-4c78-beb0-731391ffcd92.webp?width=770",
+      "imageSourceUrl": "https://buycycle.com/it-it/product/caledonia-ultegra-di2-disc-2021-74442",
+      "imageCaption": "Foto dell'esemplare nell'annuncio."
     },
     {
       "id": "canyon-endurace-cf7-outlet-m-50053810",
@@ -649,7 +664,10 @@
         "Margine budget 101 €",
         "Cockpit non confermato"
       ],
-      "notes": "Priorità 6; eccezione non ancora giustificata."
+      "notes": "Priorità 6; eccezione non ancora giustificata. Immagine di catalogo Canyon collegata alla scheda outlet; visualizzazione non confermata, non foto dell'esemplare.",
+      "imageUrl": "https://dma.canyon.com/image/upload/w_543%2Cc_fit/b_rgb%3AF2F2F2/f_auto/q_auto/v1777292286/2027_FULL_endurace_cf-7_4427_R129_P02_muaeop",
+      "imageSourceUrl": "https://www.canyon.com/it-it/outlet-biciclette/bici-da-corsa/endurace-cf-7/50053810.html",
+      "imageCaption": "Immagine di catalogo Canyon collegata alla scheda outlet; visualizzazione non confermata, non foto dell'esemplare."
     },
     {
       "id": "canyon-endurace-cf7-outlet-l-50053554",
@@ -683,7 +701,10 @@
         "Margine budget 101 €",
         "Cockpit non confermato"
       ],
-      "notes": "Priorità 6; eccezione non ancora giustificata."
+      "notes": "Priorità 6; eccezione non ancora giustificata. Immagine di catalogo Canyon collegata alla scheda outlet; visualizzazione non confermata, non foto dell'esemplare.",
+      "imageUrl": "https://dma.canyon.com/image/upload/w_543%2Cc_fit/b_rgb%3AF2F2F2/f_auto/q_auto/v1777292286/2027_FULL_endurace_cf-7_4427_R129_P02_muaeop",
+      "imageSourceUrl": "https://www.canyon.com/it-it/outlet-biciclette/bici-da-corsa/endurace-cf-7/50053554.html",
+      "imageCaption": "Immagine di catalogo Canyon collegata alla scheda outlet; visualizzazione non confermata, non foto dell'esemplare."
     },
     {
       "id": "van-rysel-ncr-cf-secondhand-105",
@@ -715,7 +736,10 @@
       "drawbacks": [
         "Scheda singola unità da reperire"
       ],
-      "notes": "Priorità 7; prezzo catalogo, non offerta con stock verificato."
+      "notes": "Priorità 7; prezzo catalogo, non offerta con stock verificato. Foto di riferimento del modello blu 105 12v; non della seconda mano.",
+      "imageUrl": "https://product-cdn-frz.alltricks.com/hd/42/662042/2662042/5355582",
+      "imageSourceUrl": "https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-2782050-velo_de_route_van_rysel_ncr_cf_shimano_105_12v_700mm_bleu",
+      "imageCaption": "Foto di riferimento del modello blu 105 12v; non della seconda mano."
     },
     {
       "id": "van-rysel-ncr-cf-secondhand-rival-axs",
@@ -747,7 +771,10 @@
       "drawbacks": [
         "Scheda singola unità da reperire"
       ],
-      "notes": "Priorità 7; prezzo catalogo, non offerta con stock verificato."
+      "notes": "Priorità 7; prezzo catalogo, non offerta con stock verificato. Foto ufficiale del modello blu Rival AXS; non della seconda mano.",
+      "imageUrl": "https://contents.mediadecathlon.com/p2494071/k%243ac37b339544b1b7fb132792510963d2/sq/velo-de-route-ncr-cf-rival-axs-etap-12-s-bleu.jpg?f=720x720&format=auto",
+      "imageSourceUrl": "https://www.decathlon.fr/p/velo-de-route-ncr-cf-rival-axs-etap-12-s-bleu/_/R-p-339179",
+      "imageCaption": "Foto ufficiale del modello blu Rival AXS; non della seconda mano."
     },
     {
       "id": "merida-scultura-4000-2025-morotti",
@@ -780,7 +807,10 @@
         "Rapporti più duri",
         "Prezzo non riconfermato"
       ],
-      "notes": "Priorità 8; dato storico indicizzato, non prezzo verificato direttamente."
+      "notes": "Priorità 8; dato storico indicizzato, non prezzo verificato direttamente. Foto di riferimento Scultura 4000 2025; colore e allestimento dell'offerta da confermare.",
+      "imageUrl": "https://www.99bikes.co.nz/cdn/shop/files/Merida-Scultura-4000-Road-Race-Bike-Metallic-BlackGunmetal-Grey.jpg?v=1755156640&width=2048",
+      "imageSourceUrl": "https://www.99bikes.co.nz/products/2025-merida-scultura-4000-black-grey",
+      "imageCaption": "Foto di riferimento Scultura 4000 2025; colore e allestimento dell'offerta da confermare."
     },
     {
       "id": "giant-tcr-advanced-disc-2023-subito-670133061",
@@ -813,7 +843,8 @@
         "Da ispezionare",
         "Rapporti da valutare"
       ],
-      "notes": "Priorità 9. Prezzo storico, data puntuale non riconfermata."
+      "notes": "Priorità 9. Prezzo storico, data puntuale non riconfermata. Foto non reperita con corrispondenza affidabile.",
+      "imageCaption": "Foto non reperita con corrispondenza affidabile."
     },
     {
       "id": "specialized-tarmac-disc-sport-zyclora-47041",
@@ -846,7 +877,10 @@
         "Cassetta da valutare",
         "Anno e cockpit ignoti"
       ],
-      "notes": "Priorità 10a; storico del 18/12."
+      "notes": "Priorità 10a; storico del 18/12. Foto ufficiale indicativa del modello Tarmac Disc Sport, anno/colore dell'esemplare non accertati.",
+      "imageUrl": "https://s7d5.scene7.com/is/image/Specialized/90619-63_TAR_SL6-SPORT-DISC_FLORED-METWHTSIL-TARBLK_HERO",
+      "imageSourceUrl": "https://www.specialized.com/jp/ja/mens-tarmac-disc-sport/p/154556",
+      "imageCaption": "Foto ufficiale indicativa del modello Tarmac Disc Sport, anno/colore dell'esemplare non accertati."
     },
     {
       "id": "giant-defy-advanced-pro-1-2022-buycycle-90681",
@@ -879,7 +913,10 @@
       "drawbacks": [
         "Cockpit da verificare"
       ],
-      "notes": "Priorità 10b; storico del 18/12."
+      "notes": "Priorità 10b; storico del 18/12. Foto dell'esemplare nell'annuncio.",
+      "imageUrl": "https://d1mgeijqpfaspl.cloudfront.net/uploads/bike/media/2777581/bca919b4-60eb-4085-b50c-c666485fca61.webp?width=770",
+      "imageSourceUrl": "https://buycycle.com/en-bg/product/defy-advanced-pro-1-2022-90681",
+      "imageCaption": "Foto dell'esemplare nell'annuncio."
     },
     {
       "id": "mendiz-infinit-f9-zyclora-49282",
@@ -911,7 +948,8 @@
       "drawbacks": [
         "Freni e cockpit da confermare"
       ],
-      "notes": "Priorità 10c; storico del 18/12."
+      "notes": "Priorità 10c; storico del 18/12. Foto non reperita con corrispondenza affidabile.",
+      "imageCaption": "Foto non reperita con corrispondenza affidabile."
     },
     {
       "id": "giant-tcr-advanced-2-pc-2025-bikeroom-57800826847607",
@@ -941,7 +979,10 @@
       "drawbacks": [
         "Esaurita"
       ],
-      "notes": "Non disponibile. Conservata solo come storico di prezzo."
+      "notes": "Non disponibile. Conservata solo come storico di prezzo. Foto di riferimento del modello carbon, offerta esaurita.",
+      "imageUrl": "https://www.giantsydney.com.au/cdn/shop/files/giant-tcr-advanced-2-pc-complete-bike-carbon-pre-order.png?v=1721788798&width=1080",
+      "imageSourceUrl": "https://www.giantsydney.com.au/products/giant-tcr-advanced-2-pc-complete-bike-carbon",
+      "imageCaption": "Foto di riferimento del modello carbon, offerta esaurita."
     },
     {
       "id": "giant-tcr-advanced-1-kom-2025-bikeroom-57638913933687",
@@ -971,7 +1012,10 @@
       "drawbacks": [
         "Venduta"
       ],
-      "notes": "Non disponibile; distinta dall'offerta Happy Bike."
+      "notes": "Non disponibile; distinta dall'offerta Happy Bike. Foto ufficiale del modello Mars Dust; offerta venduta.",
+      "imageUrl": "https://images2.giant-bicycles.com/b_white%2Cc_fill%2Cg_auto%2Ch_400%2Cq_90%2Cw_600/p6i7bieumijlmrosqv4z/MY25-TCR-Advanced-1-KOM_Color-B-Mars-Dust_B.jpg",
+      "imageSourceUrl": "https://www.giant-bicycles.com/jp/tcr-advanced-1-kom-2025",
+      "imageCaption": "Foto ufficiale del modello Mars Dust; offerta venduta."
     },
     {
       "id": "garmin-hrm-600",
