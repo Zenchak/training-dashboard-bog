@@ -151,72 +151,6 @@
   ],
   "items": [
     {
-      "id": "saucony-endorphin-pro-5",
-      "category": "scarpe",
-      "brand": "Saucony",
-      "model": "Endorphin Pro 5",
-      "status": "Da valutare",
-      "priority": "Alta",
-      "priceEur": null,
-      "priceCheckedAt": null,
-      "url": "",
-      "specs": {
-        "uso": "Full triathlon e gare di corsa",
-        "comfort": "Da provare",
-        "stack": "Da verificare",
-        "peso": "Da verificare",
-        "regolamento": "Da verificare",
-        "prova": "Non effettuata"
-      },
-      "advantages": [],
-      "drawbacks": [],
-      "notes": "Candidata discussa per una scarpa da gara confortevole; dati tecnici e regolamento da confermare."
-    },
-    {
-      "id": "asics-metaspeed-da-definire",
-      "category": "scarpe",
-      "brand": "ASICS",
-      "model": "METASPEED · versione da definire",
-      "status": "Da valutare",
-      "priority": "Media",
-      "priceEur": null,
-      "priceCheckedAt": null,
-      "url": "",
-      "specs": {
-        "uso": "Triathlon / maratona",
-        "comfort": "Da verificare",
-        "stack": "Da verificare",
-        "peso": "Da verificare",
-        "regolamento": "Da verificare",
-        "prova": "Non effettuata"
-      },
-      "advantages": [],
-      "drawbacks": [],
-      "notes": "Confrontare la versione corretta con alternative più orientate al comfort."
-    },
-    {
-      "id": "asics-noosa-tri-da-definire",
-      "category": "scarpe",
-      "brand": "ASICS",
-      "model": "NOOSA TRI · versione da definire",
-      "status": "Da valutare",
-      "priority": "Media",
-      "priceEur": null,
-      "priceCheckedAt": null,
-      "url": "",
-      "specs": {
-        "uso": "Triathlon, allenamento e gare",
-        "comfort": "Da verificare",
-        "stack": "Da verificare",
-        "peso": "Da verificare",
-        "regolamento": "Da verificare",
-        "prova": "Non effettuata"
-      },
-      "advantages": [],
-      "drawbacks": [],
-      "notes": "Da confrontare con la famiglia METASPEED e le scarpe più confortevoli per le lunghe distanze."
-    },
-    {
       "id": "arena-air-bold-swipe-clear",
       "category": "nuoto",
       "brand": "Arena",
@@ -1038,6 +972,141 @@
       "advantages": [],
       "drawbacks": [],
       "notes": "Spostata dalla lista desideri di Allenamenti, mantenendo lo stato «Da acquistare», la scheda prodotto Garmin e l'immagine configurata in Gestione icone."
+    },
+    {
+      "id": "saucony-endorphin-pro-5",
+      "category": "scarpe",
+      "brand": "Saucony",
+      "model": "Endorphin Pro 5",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "https://www.saucony.com/",
+      "specs": {
+        "uso": "Full triathlon e gare di corsa",
+        "comfort": "Da provare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Finalista per gare di mezza maratona, maratona e Full IRONMAN Vichy 2027. Comfort e calzata da provare; conformità al regolamento gara da verificare. Foto prodotto da associare quando disponibile URL diretto verificato."
+    },
+    {
+      "id": "asics-metaspeed-edge-tokyo",
+      "category": "scarpe",
+      "brand": "ASICS",
+      "model": "METASPEED EDGE TOKYO",
+      "status": "In shortlist",
+      "priority": "Alta",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "https://www.asics.com/it/it-it/metaspeed-edge-tokyo/p/1013A163-400.html",
+      "specs": {
+        "uso": "Mezza maratona, maratona e Full IRONMAN",
+        "comfort": "Da provare",
+        "stack": "39,5 mm tallone / 34,5 mm avampiede (scheda tecnica ASICS)",
+        "peso": "170 g (dato ASICS)",
+        "regolamento": "Da verificare per IRONMAN Vichy 2027",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Finalista. ASICS dichiara drop 5 mm, piastra in carbonio e mescola FF LEAP; valutare comfort e stabilità dopo la bici. Foto diretta da verificare."
+    },
+    {
+      "id": "asics-noosa-tri-17",
+      "category": "scarpe",
+      "brand": "ASICS",
+      "model": "NOOSA TRI 17",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "",
+      "specs": {
+        "uso": "Triathlon sprint/olimpico e possibile Full",
+        "comfort": "Da provare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Alternativa senza focus sulla massima velocità; distinguere dal vecchio paio NOOSA TRI ormai usurato. Foto da verificare."
+    },
+    {
+      "id": "asics-novablast-6",
+      "category": "scarpe",
+      "brand": "ASICS",
+      "model": "NOVABLAST 6",
+      "status": "Acquistata",
+      "priority": "Alta",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "",
+      "imageUrl": "",
+      "specs": {
+        "uso": "Allenamenti di corsa; già possedute",
+        "comfort": "Da provare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Scarpa attualmente in uso. Verificare lo stack e l'ammissibilità prima di impiegarla in gara; non indicarla come legalmente esclusa senza verifica."
+    },
+    {
+      "id": "hoka-rocket-x-3",
+      "category": "scarpe",
+      "brand": "HOKA",
+      "model": "Rocket X 3",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "https://stores.hoka.com/product/2315850/hoka-rocket-x-3",
+      "imageUrl": "",
+      "specs": {
+        "uso": "Maratona e Full IRONMAN",
+        "comfort": "Da provare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Alternativa con piastra in carbonio, mescola PEBA e struttura orientata al supporto, secondo HOKA. Calzata e conformità gara da verificare."
+    },
+    {
+      "id": "asics-noosa-tri-storiche",
+      "category": "scarpe",
+      "brand": "ASICS",
+      "model": "NOOSA TRI (vecchio paio)",
+      "status": "Scartata",
+      "priority": "Bassa",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "",
+      "imageUrl": "",
+      "specs": {
+        "uso": "Storico, precedenti gare e allenamenti",
+        "comfort": "Da provare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Vecchio paio molto usurato, non più da considerare per gare. Versione esatta da confermare."
     }
   ]
 }
