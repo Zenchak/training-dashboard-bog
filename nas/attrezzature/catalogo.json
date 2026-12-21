@@ -993,7 +993,9 @@
       },
       "advantages": [],
       "drawbacks": [],
-      "notes": "Finalista per gare di mezza maratona, maratona e Full IRONMAN Vichy 2027. Comfort e calzata da provare; conformità al regolamento gara da verificare. Foto prodotto da associare quando disponibile URL diretto verificato."
+      "notes": "Finalista per gare di mezza maratona, maratona e Full IRONMAN Vichy 2027. Comfort e calzata da provare; conformità al regolamento gara da verificare. Foto prodotto da associare quando disponibile URL diretto verificato.",
+      "imageUrl": "https://www.misterrunning.com/images/2026-media-06/saucony-endorphin-pro-5-scarpe-da-running-uomo-vizired-black-s101360-1011_A.jpg",
+      "imageSource": "https://www.misterrunning.com/it/saucony-endorphin-pro-5-scarpe-da-running-uomo-fatigue-black-s101360-1002.html"
     },
     {
       "id": "asics-metaspeed-edge-tokyo",
@@ -1015,7 +1017,9 @@
       },
       "advantages": [],
       "drawbacks": [],
-      "notes": "Finalista. ASICS dichiara drop 5 mm, piastra in carbonio e mescola FF LEAP; valutare comfort e stabilità dopo la bici. Foto diretta da verificare."
+      "notes": "Finalista. ASICS dichiara drop 5 mm, piastra in carbonio e mescola FF LEAP; valutare comfort e stabilità dopo la bici. Foto diretta da verificare.",
+      "imageUrl": "https://www.rugby-heaven.co.uk/cdn/shop/files/tawcmk12ig1.jpg?v=1768393394",
+      "imageSource": "https://www.rugby-heaven.co.uk/nl/products/asics-metaspeed-edge-tokyo-unisex-road-running-shoes-red-1013a163-600"
     },
     {
       "id": "asics-noosa-tri-17",
@@ -1049,7 +1053,7 @@
       "priceEur": null,
       "priceCheckedAt": null,
       "url": "",
-      "imageUrl": "",
+      "imageUrl": "https://www.brukas.no/images/thumbs/0066922_asics-novablast-6-herre-47_600.jpeg",
       "specs": {
         "uso": "Allenamenti di corsa; già possedute",
         "comfort": "Da provare",
@@ -1060,7 +1064,8 @@
       },
       "advantages": [],
       "drawbacks": [],
-      "notes": "Scarpa attualmente in uso. Verificare lo stack e l'ammissibilità prima di impiegarla in gara; non indicarla come legalmente esclusa senza verifica."
+      "notes": "Scarpa attualmente in uso. Verificare lo stack e l'ammissibilità prima di impiegarla in gara; non indicarla come legalmente esclusa senza verifica.",
+      "imageSource": "https://www.brukas.no/asics-novablast-6-herre-415-2"
     },
     {
       "id": "hoka-rocket-x-3",
@@ -1072,7 +1077,7 @@
       "priceEur": null,
       "priceCheckedAt": null,
       "url": "https://stores.hoka.com/product/2315850/hoka-rocket-x-3",
-      "imageUrl": "",
+      "imageUrl": "https://gazellesports.com/cdn/shop/files/1168724-SNLG_8.jpg?v=1750705706&width=1445",
       "specs": {
         "uso": "Maratona e Full IRONMAN",
         "comfort": "Da provare",
@@ -1083,7 +1088,8 @@
       },
       "advantages": [],
       "drawbacks": [],
-      "notes": "Alternativa con piastra in carbonio, mescola PEBA e struttura orientata al supporto, secondo HOKA. Calzata e conformità gara da verificare."
+      "notes": "Alternativa con piastra in carbonio, mescola PEBA e struttura orientata al supporto, secondo HOKA. Calzata e conformità gara da verificare.",
+      "imageSource": "https://gazellesports.com/products/rocket-x-3-d-sunlight-neon-hoka-citrus"
     },
     {
       "id": "asics-noosa-tri-storiche",
