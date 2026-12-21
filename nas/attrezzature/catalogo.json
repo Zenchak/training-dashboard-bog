@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-21",
+  "title": "Attrezzature da valutare",
+  "currency": "EUR",
+  "categories": [
+    {
+      "id": "scarpe",
+      "label": "Scarpe",
+      "icon": "👟",
+      "subtitle": "Running, triathlon, maratona",
+      "criteria": "Per il Full di Vichy: privilegiare comfort, stabilità e capacità di arrivare al traguardo; controllare l'ammissibilità in gara.",
+      "fields": [
+        {
+          "key": "uso",
+          "label": "Utilizzo"
+        },
+        {
+          "key": "comfort",
+          "label": "Comfort/fit"
+        },
+        {
+          "key": "stack",
+          "label": "Altezza suola"
+        },
+        {
+          "key": "peso",
+          "label": "Peso"
+        },
+        {
+          "key": "regolamento",
+          "label": "Ammissibilità"
+        },
+        {
+          "key": "prova",
+          "label": "Prova"
+        }
+      ]
+    },
+    {
+      "id": "bici",
+      "label": "Bici",
+      "icon": "🚴",
+      "subtitle": "Strada, triathlon e allenamento",
+      "criteria": "Budget ordinario 2.000 €, fino a 2.300 € solo per occasioni eccezionali. Taglia adatta a 185 cm / cavallo 86 cm; freni a disco idraulici; 2×11 o 2×12; rapporti da salita; prolunghe rimovibili e uso in gare con/senza scia.",
+      "fields": [
+        {
+          "key": "taglia",
+          "label": "Taglia/fit"
+        },
+        {
+          "key": "telaio",
+          "label": "Telaio"
+        },
+        {
+          "key": "trasmissione",
+          "label": "Trasmissione"
+        },
+        {
+          "key": "freni",
+          "label": "Freni"
+        },
+        {
+          "key": "rapporti",
+          "label": "Rapporti"
+        },
+        {
+          "key": "prolunghe",
+          "label": "Prolunghe"
+        },
+        {
+          "key": "peso",
+          "label": "Peso"
+        }
+      ]
+    },
+    {
+      "id": "nuoto",
+      "label": "Nuoto",
+      "icon": "🥽",
+      "subtitle": "Occhialini, tappanaso e accessori",
+      "criteria": "Ricerca di occhialini affidabili anche come backup e di una clip tappanaso; controllare vestibilità, durata dell'antiappannamento e uso in acque libere.",
+      "fields": [
+        {
+          "key": "tipo",
+          "label": "Tipo"
+        },
+        {
+          "key": "lenti",
+          "label": "Lenti"
+        },
+        {
+          "key": "antiappannamento",
+          "label": "Antiappannamento"
+        },
+        {
+          "key": "vestibilita",
+          "label": "Vestibilità"
+        },
+        {
+          "key": "acqueLibere",
+          "label": "Acque libere"
+        }
+      ]
+    },
+    {
+      "id": "altro",
+      "label": "Altro",
+      "icon": "🎒",
+      "subtitle": "Sensori, accessori e dotazioni gara",
+      "criteria": "Attrezzatura sportiva aggiuntiva da confrontare per utilità reale, prezzo e compatibilità.",
+      "fields": [
+        {
+          "key": "tipologia",
+          "label": "Tipologia"
+        },
+        {
+          "key": "compatibilita",
+          "label": "Compatibilità"
+        },
+        {
+          "key": "funzioni",
+          "label": "Funzioni principali"
+        },
+        {
+          "key": "vantaggio",
+          "label": "Vantaggio atteso"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "saucony-endorphin-pro-5",
+      "category": "scarpe",
+      "brand": "Saucony",
+      "model": "Endorphin Pro 5",
+      "status": "Da valutare",
+      "priority": "Alta",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "",
+      "specs": {
+        "uso": "Full triathlon e gare di corsa",
+        "comfort": "Da provare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Candidata discussa per una scarpa da gara confortevole; dati tecnici e regolamento da confermare."
+    },
+    {
+      "id": "asics-metaspeed-da-definire",
+      "category": "scarpe",
+      "brand": "ASICS",
+      "model": "METASPEED · versione da definire",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "",
+      "specs": {
+        "uso": "Triathlon / maratona",
+        "comfort": "Da verificare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Confrontare la versione corretta con alternative più orientate al comfort."
+    },
+    {
+      "id": "asics-noosa-tri-da-definire",
+      "category": "scarpe",
+      "brand": "ASICS",
+      "model": "NOOSA TRI · versione da definire",
+      "status": "Da valutare",
+      "priority": "Media",
+      "priceEur": null,
+      "priceCheckedAt": null,
+      "url": "",
+      "specs": {
+        "uso": "Triathlon, allenamento e gare",
+        "comfort": "Da verificare",
+        "stack": "Da verificare",
+        "peso": "Da verificare",
+        "regolamento": "Da verificare",
+        "prova": "Non effettuata"
+      },
+      "advantages": [],
+      "drawbacks": [],
+      "notes": "Da confrontare con la famiglia METASPEED e le scarpe più confortevoli per le lunghe distanze."
+    }
+  ]
+}
