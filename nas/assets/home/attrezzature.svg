@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+<title id="t">Attrezzature sportive</title><desc id="d">Borsa sportiva con scarpa, ruota e occhialini</desc>
+<defs><linearGradient id="bag" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#57d9fa"/><stop offset="1" stop-color="#4f79ee"/></linearGradient><linearGradient id="front" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b5ecff"/><stop offset="1" stop-color="#7eb8fb"/></linearGradient><linearGradient id="sole" x1="0" x2="1"><stop stop-color="#ffbf59"/><stop offset="1" stop-color="#fa7b63"/></linearGradient><filter id="shadow" x="-35%" y="-35%" width="180%" height="190%"><feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#325794" flood-opacity=".22"/></filter></defs>
+<ellipse cx="64" cy="111" rx="43" ry="8" fill="#4666b3" opacity=".10"/>
+<g filter="url(#shadow)">
+<path d="M37 38c0-16 9-24 26-24s27 9 27 24" fill="none" stroke="#2864bc" stroke-width="9" stroke-linecap="round"/>
+<path d="M37 38c0-16 9-24 26-24s27 9 27 24" fill="none" stroke="#94e9ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="17" y="34" width="94" height="73" rx="19" fill="url(#bag)"/>
+<rect x="23" y="40" width="82" height="59" rx="15" fill="url(#front)"/>
+<path d="M23 52h82v12H23z" fill="#4385de" opacity=".3"/>
+<path d="M25 42h78" fill="none" stroke="#fff" opacity=".6" stroke-width="3" stroke-linecap="round"/>
+<rect x="40" y="46" width="49" height="42" rx="12" fill="#fff" opacity=".8"/>
+<path d="M44 76c8-1 12-6 15-15l8-5 10 10 9 3 2 9c-10 5-27 6-42 2z" fill="url(#sole)" stroke="#d96d3f" stroke-width="2.1"/>
+<path d="M46 80c15 4 32 2 43-2l1 5c-12 5-31 6-44 1z" fill="#fff"/>
+<path d="M60 64l9 5m-6-8 9 5" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(89 84)" filter="url(#shadow)"><circle r="19" fill="#e2f5ff" stroke="#3b8fdf" stroke-width="4"/><circle r="10" fill="none" stroke="#3b8fdf" stroke-width="4"/><path d="M-19 0h38M0-19v38" stroke="#70baf7" stroke-width="2" opacity=".65"/></g>
+<g transform="translate(23 24) rotate(-17)" filter="url(#shadow)"><rect x="-7" y="-2" width="16" height="11" rx="5" fill="#79caf8" stroke="#236cae" stroke-width="2"/><rect x="11" y="-2" width="16" height="11" rx="5" fill="#79caf8" stroke="#236cae" stroke-width="2"/><path d="M9 3h3" stroke="#236cae" stroke-width="3"/><path d="M-10 3h3m34 0h5" stroke="#236cae" stroke-width="3" stroke-linecap="round"/></g>
+</svg>
