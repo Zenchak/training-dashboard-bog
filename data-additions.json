@@ -520,5 +520,22 @@
     "hrAvg": 102,
     "hrMax": 150,
     "note": "Garmin FIT 25464667623: attività forza/pesi con Stefano (default confermato dall'utente), elapsed e timer 1:15:49, FC media 102/max 150, 448 kcal. Sesta seduta registrata; 14 lezioni residue solo se il pacchetto è di 20, da verificare."
+  },
+  {
+    "date": "2026-12-23",
+    "type": "Pesi",
+    "km": null,
+    "duration": "1:32:37",
+    "dplus": null,
+    "location": "Palestra con Stefano (sede da confermare)",
+    "kcal": 640,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "",
+    "garminId": "25486067472",
+    "startTime": "16:51",
+    "hrAvg": 111,
+    "hrMax": 147,
+    "note": "Garmin FIT 25486067472_ACTIVITY.fit: Pesi, 1:32:37 (5557,315 s), 640 kcal, FC media 111/max 147 bpm. Inizio 16:51:06 CET, fine circa 18:23:43 CET. Con Stefano secondo regola abituale dell'utente. Settima seduta registrata; 13 residue solo se il pacchetto è di 20, ancora da verificare."
   }
 ]
