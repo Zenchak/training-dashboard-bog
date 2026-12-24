@@ -537,5 +537,22 @@
     "hrAvg": 111,
     "hrMax": 147,
     "note": "Garmin FIT 25486067472_ACTIVITY.fit: Pesi, 1:32:37 (5557,315 s), 640 kcal, FC media 111/max 147 bpm. Inizio 16:51:06 CET, fine circa 18:23:43 CET. Con Stefano secondo regola abituale dell'utente. Settima seduta registrata; 13 residue solo se il pacchetto è di 20, ancora da verificare."
+  },
+  {
+    "date": "2026-12-24",
+    "type": "Nuoto",
+    "km": 2,
+    "duration": "0:53:36",
+    "dplus": null,
+    "location": "Piscina 25 m (sede da confermare)",
+    "kcal": 668,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Nessuna attrezzatura attribuita",
+    "garminId": "25492085668",
+    "startTime": "11:08",
+    "hrAvg": 137,
+    "hrMax": 168,
+    "note": "Garmin FIT 25492085668: nuoto in piscina 25m, 2000m (80 vasche), elapsed 53:36, timer 52:27, passo complessivo 2:41/100m, 668 kcal, FC media 137/max 168 bpm. Inizio 11:08:13 CET. Nuoto libero o strutturato da confermare."
   }
 ]
