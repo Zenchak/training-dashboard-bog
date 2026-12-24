@@ -554,5 +554,22 @@
     "hrAvg": 137,
     "hrMax": 168,
     "note": "Garmin FIT 25492085668: nuoto in piscina 25m, 2000m (80 vasche), elapsed 53:36, timer 52:27, passo complessivo 2:41/100m, 668 kcal, FC media 137/max 168 bpm. Inizio 11:08:13 CET. Nuoto libero o strutturato da confermare."
+  },
+  {
+    "date": "2026-12-24",
+    "type": "Corsa",
+    "km": 8.3,
+    "duration": "0:44:13",
+    "dplus": 34,
+    "location": "Esterno (località da confermare)",
+    "kcal": 626,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Scarpe non confermate",
+    "garminId": "25496124681",
+    "startTime": "18:00",
+    "hrAvg": 150,
+    "hrMax": 187,
+    "note": "Garmin FIT 25496124681: corsa con intervalli compatibili con Norwegian 4×4, 8,30 km in 44:13, passo medio 5:20/km, 626 kcal, FC media 150/max 187 bpm. Inizio 18:00:01 CET, fine 18:44:14 CET. Garmin registra 14 lap; schema 4×4 da verificare nei dettagli."
   }
 ]
