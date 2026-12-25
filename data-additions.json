@@ -571,5 +571,22 @@
     "hrAvg": 150,
     "hrMax": 187,
     "note": "Garmin FIT 25496124681: Norwegian 4×4 corsa, 8,30 km in 44:13, passo 5:20/km, 626 kcal, FC media 150/max 187 bpm. Ripetute: 3:53/1,00km (3:53/km, FC167); 3:59/1,00km (3:59/km, FC163); 4:00/0,985km (4:04/km, FC161); 4:00/0,970km (4:07/km, FC165). Recuperi 3' tranne ultimo interrotto a 1:56. Scarpe ASICS Novablast 6 confermate."
+  },
+  {
+    "date": "2026-12-25",
+    "type": "Camminata",
+    "km": 9.53,
+    "duration": "1:41:51",
+    "dplus": 240,
+    "location": "Esterno (località da confermare)",
+    "kcal": 690,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Scarpe non confermate",
+    "garminId": "25503393992",
+    "startTime": "15:58",
+    "hrAvg": 98,
+    "hrMax": 147,
+    "note": "Garmin FIT 25503393992: camminata 25/12/2026, 9,53 km in 1:41:51 (10:41/km), dislivello positivo 240 m, 690 kcal, FC media 98/max 147 bpm. Inizio 15:58:28 CET, fine 17:40:19 CET. 10 lap Garmin; scarpe non confermate."
   }
 ]
