@@ -588,5 +588,22 @@
     "hrAvg": 98,
     "hrMax": 147,
     "note": "Garmin FIT 25503393992: camminata 25/12/2026, 9,53 km in 1:41:51 (10:41/km), dislivello positivo 240 m, 690 kcal, FC media 98/max 147 bpm. Inizio 15:58:28 CET, fine 17:40:19 CET. 10 lap Garmin; scarpe ASICS Novablast 6 confermate."
+  },
+  {
+    "date": "2026-12-26",
+    "type": "Corsa",
+    "km": 12.01,
+    "duration": "1:16:58",
+    "dplus": 304,
+    "location": "Esterno (località da confermare)",
+    "kcal": 889,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Scarpe non confermate",
+    "garminId": "25508522022",
+    "startTime": "09:58",
+    "hrAvg": 125,
+    "hrMax": 136,
+    "note": "Garmin FIT 25508522022: corsa 26/12/2026, 12,01 km in 1:16:58 elapsed (timer 1:15:28), passo in movimento 6:17/km, D+304m, 889 kcal, FC media 125/max 136 bpm. Partenza 09:58:36 CET. Scarpe da confermare."
   }
 ]
