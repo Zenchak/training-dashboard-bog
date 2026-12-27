@@ -493,6 +493,7 @@ function renderEgyptExpenseBars(content){
  const totalLabel=document.createElement('span');totalLabel.textContent='Totale viaggio · pagato';
  const totalValue=document.createElement('strong');totalValue.textContent=money(totalPaid);
  total.append(totalLabel,totalValue);section.appendChild(total);
+ const cashNote=document.createElement('details');cashNote.className='expense-detail';const cashTitle=document.createElement('summary');cashTitle.style.cssText='padding:12px 0;font-weight:650;color:#235b9d;cursor:pointer';cashTitle.textContent='Riepilogo cassa contanti ›';const cashBody=document.createElement('div');cashBody.className='expense-detail-body';const cashText=document.createElement('p');cashText.textContent="Due cambi di banconote separati: 40 € → 2.405 EGP e 20 € di Camilla → 1.200 EGP; tre prelievi ATM distinti da estratto ING: 1.200 + 1.200 + 1.500 = 3.900 EGP. Disponibilità cash totale 7.505 EGP; residuo dichiarato 800–900 EGP, quindi uscita effettiva 6.605–6.705 EGP. Uscite cash attribuite 6.185 EGP, differenza 420–520 EGP di piccole uscite non attribuite. Commissioni ATM 7,33 € registrate separatamente.";cashBody.appendChild(cashText);cashNote.append(cashTitle,cashBody);section.appendChild(cashNote);
  if(totalPending>0){const estimate=document.createElement('p');estimate.className='sub';estimate.style.marginTop='8px';estimate.textContent='Da pagare / stimato: '+money(totalPending)+' · Totale previsto: '+money(totalPaid+totalPending);section.appendChild(estimate)}
  content.appendChild(section);
 }
@@ -567,7 +568,7 @@ function openTripDossier(key,card){
  const trip=tripRecords[key],dialog=$('destinationDialog');
  dialog.classList.add('trip-fullscreen');
  $('destinationTitle').textContent=key==='egitto'?'Egitto':'Tanzania e Zanzibar';
- $('destinationCountry').textContent=trip.heading+' · 2 viaggiatori';
+ $('destinationCountry').textContent=trip.heading+' · 2 viaggiatori'+(key==='egitto'?' · Viaggio concluso':'');
  const photo=dialog.querySelector('.detail-photo');photo.replaceChildren();
  const img=card?.querySelector('.wish-photo img');if(img){const copy=img.cloneNode(true);copy.loading='eager';photo.appendChild(copy)}
  const content=$('destinationContent');content.replaceChildren();
@@ -608,9 +609,9 @@ function openTripDossier(key,card){
  if(key==='tanzania')addSection('Safari · programma e logistica',[['Operatore','Suricata Safaris · gruppo camping · 27 gennaio–1 febbraio 2027'],['Parchi','Tarangire, Lago Manyara, Serengeti centrale e cratere di Ngorongoro'],['Acconto','480 USD pagati · inclusi nel prezzo totale di 2.400 USD'],['Saldo','1.920 USD da saldare; scadenza e modalità da verificare'],['Assicurazione','Heymondo Premium acquistata; premio da recuperare'],['Alloggi Arusha','26 gennaio e 1 febbraio inclusi; 24 e 25 gennaio extra da quotare · Safari Homes consigliato da Ayman'],['Trasferimenti','Suricata organizza JRO 24/1, pickup hotel 27/1, rientro hotel 1/2, ARK 2/2 · costi extra da confermare'],['Bagagli','Andata 25 kg stiva; interno 23 kg stiva e 7 kg cabina per persona; ritorno 20 kg stiva']]);
  if(key==='egitto'||key==='tanzania'){
   const sections=[...content.children].filter(el=>el.matches('.egypt-expenses,.egypt-todo,.trip-block'));
-  const labels=['Spese','Da fare','Voli','Bagagli','Itinerario','Alloggi'];
+  const labels=key==='egitto'?['Spese','Voli','Bagagli','Itinerario','Alloggi']:['Spese','Da fare','Voli','Bagagli','Itinerario','Alloggi'];
   const nav=document.createElement('nav');nav.className='egypt-quick-nav';nav.setAttribute('aria-label','Vai alle sezioni del viaggio');
-  sections.slice(0,6).forEach((section,i)=>{section.id='egypt-trip-section-'+i;const button=document.createElement('button');button.type='button';button.textContent=labels[i];button.onclick=()=>section.scrollIntoView({behavior:'smooth',block:'start'});nav.appendChild(button)});
+  sections.slice(0,labels.length).forEach((section,i)=>{section.id='egypt-trip-section-'+i;const button=document.createElement('button');button.type='button';button.textContent=labels[i];button.onclick=()=>section.scrollIntoView({behavior:'smooth',block:'start'});nav.appendChild(button)});
   content.prepend(nav);
  }
  const note=document.createElement('p');note.className='trip-warning';note.textContent='Le distanze terrestri, i tempi di trasferimento, gli scali e le spese senza ricevuta restano da verificare. Non vengono presentati come dati confermati.';content.appendChild(note);
@@ -620,6 +621,7 @@ function openDestination(p,card){
  $('destinationDialog').classList.remove('trip-fullscreen');
  const guide=guideFor(p),dialog=$('destinationDialog');
  const heart=dialog.querySelector('.detail-favorite');const favKey='zenchak.travel.favorites';const getFavs=()=>{try{const x=JSON.parse(localStorage.getItem(favKey)||'[]');return Array.isArray(x)?x:[]}catch{return []}};const updateHeart=()=>{const selected=getFavs().includes(p.id);heart.textContent=selected?'♥':'♡';heart.classList.toggle('active',selected);heart.setAttribute('aria-label',selected?'Rimuovi dai preferiti':'Aggiungi ai preferiti')};updateHeart();heart.onclick=()=>{const previous=getFavs();const next=previous.includes(p.id)?previous.filter(id=>id!==p.id):[...previous,p.id];localStorage.setItem(favKey,JSON.stringify(next));updateHeart();if(activeTravelTab==='mappa')render()};
+ if(p.code==='EG'||tripKey(p)==='egitto'){openTripDossier('egitto',card);return}
  $('destinationTitle').textContent=p.place||'Destinazione';
  $('destinationCountry').textContent=p.country||'';
  const photo=dialog.querySelector('.detail-photo');photo.replaceChildren();
@@ -642,7 +644,7 @@ const countryCodes=["AF","AL","DZ","AD","AO","AG","AR","AM","AU","AT","AZ","BS",
 const countryNames=typeof Intl.DisplayNames==='function'?new Intl.DisplayNames(['it'],{type:'region'}):{of:code=>code};
 const countryFacts={
  JP:['Kyoto, Tokyo, Monte Fuji, Nara','Marzo–maggio e ottobre–novembre','Monte Fuji e pagoda Chureito'],JO:['Petra, Wadi Rum, Mar Morto, Jerash','Marzo–maggio e settembre–novembre','Petra Treasury Jordan'],EG:['Piramidi di Giza, Luxor, Abu Simbel, Nilo','Ottobre–aprile','Pyramids of Giza Egypt'],TZ:['Serengeti, Ngorongoro, Tarangire, Zanzibar','Giugno–ottobre; gennaio–febbraio per Zanzibar','Serengeti Tanzania safari'],IT:['Roma, Venezia, Firenze, Dolomiti','Aprile–giugno e settembre–ottobre','Colosseum Rome Italy'],FR:['Parigi, Mont Saint-Michel, Provenza','Aprile–giugno e settembre–ottobre','Eiffel Tower Paris'],US:['Grand Canyon, New York, Yosemite, Yellowstone','Primavera e autunno; varia per regione','Grand Canyon Arizona'],CN:['Grande Muraglia, Pechino, Xi’an, Guilin','Aprile–maggio e settembre–ottobre','Great Wall of China'],IN:['Taj Mahal, Jaipur, Varanasi, Kerala','Ottobre–marzo','Taj Mahal Agra India'],PE:['Machu Picchu, Cusco, Valle Sacra','Maggio–settembre','Machu Picchu Peru'],GR:['Atene, Meteore, Creta, Santorini','Maggio–giugno e settembre–ottobre','Santorini Greece'],MA:['Marrakech, Fès, Chefchaouen, Sahara','Marzo–maggio e settembre–novembre','Marrakech Morocco'],TH:['Bangkok, Chiang Mai, Krabi, Ayutthaya','Novembre–febbraio in molte regioni','Phi Phi islands Thailand'],IS:['Cascate, costa sud, laguna glaciale, aurora','Giugno–agosto; inverno per aurora','Skogafoss waterfall Iceland'],NO:['Lofoten, Bergen, fiordi, Tromsø','Giugno–agosto; inverno per aurora','Lofoten Norway'],AU:['Sydney, Grande Barriera Corallina, Uluru','Dipende dalla regione; spesso aprile–ottobre','Sydney Opera House Australia'],BR:['Rio de Janeiro, Iguaçu, Amazzonia','Maggio–ottobre in molte regioni','Christ the Redeemer Rio'],MX:['Chichén Itzá, Yucatán, Città del Messico','Novembre–aprile','Chichen Itza Mexico'],TR:['Istanbul, Cappadocia, Efeso','Aprile–giugno e settembre–ottobre','Cappadocia hot air balloons'],ZA:['Cape Town, Kruger, Garden Route','Settembre–novembre o marzo–maggio','Table Mountain Cape Town'],KE:['Masai Mara, Amboseli, costa swahili','Giugno–ottobre','Amboseli Kenya elephants Kilimanjaro'],NZ:['Milford Sound, Queenstown, Rotorua','Dicembre–marzo','Milford Sound New Zealand'],GB:['Londra, Edimburgo, Highlands','Maggio–settembre','Tower Bridge London'],DE:['Berlino, Baviera, castelli del Reno','Maggio–settembre','Neuschwanstein Castle Germany'],ES:['Barcellona, Madrid, Andalusia','Aprile–giugno e settembre–ottobre','Alhambra Granada Spain'],PT:['Lisbona, Porto, Sintra, Algarve','Aprile–giugno e settembre–ottobre','Pena Palace Sintra Portugal'],CH:['Alpi, Lucerna, Zermatt, Interlaken','Giugno–settembre; inverno per sci','Matterhorn Switzerland'],VN:['Baia di Ha Long, Hanoi, Hoi An','Varia per regione; primavera e autunno','Ha Long Bay Vietnam'],LK:['Sigiriya, Kandy, Ella, spiagge','Dipende dal monsone e dalla costa','Sigiriya Sri Lanka'],RU:['Mosca, San Pietroburgo, Lago Bajkal','Maggio–settembre','Saint Basil Cathedral Moscow'],UZ:['Samarcanda, Bukhara, Khiva','Aprile–maggio e settembre–ottobre','Registan Samarkand Uzbekistan'],NP:['Kathmandu, Pokhara, Himalaya','Marzo–maggio e ottobre–novembre','Mount Everest Nepal'],ID:['Bali, Borobudur, Komodo','Maggio–settembre','Borobudur Indonesia'],KH:['Angkor Wat, Phnom Penh','Novembre–febbraio','Angkor Wat Cambodia'],AE:['Dubai, Abu Dhabi, deserto','Novembre–marzo','Sheikh Zayed Grand Mosque Abu Dhabi'],OM:['Muscat, Nizwa, Wahiba Sands, Wadi Shab','Ottobre–aprile','Sultan Qaboos Grand Mosque Muscat'],CA:['Banff, Vancouver, Québec, Niagara','Giugno–settembre; autunno per foliage','Moraine Lake Banff Canada']};
-function countryPlace(code){const name=code==='CN'?'Cina':countryNames.of(code),f=countryFacts[code];return {id:'world-'+code,place:name,country:name,code,status:'desiderio',notes:f?'Tra i luoghi simbolo: '+f[0]+'.':'Scopri i paesaggi, il patrimonio culturale e le principali attrazioni del paese.',bestTime:f?f[1]:'Da valutare in base alle regioni e al clima locale',highlights:f?f[0]:'Attrazioni e itinerario da approfondire',photoTerm:f?f[2]:name+' famous landmark landscape tourism'}}
+function countryPlace(code){const name=code==='CN'?'Cina':countryNames.of(code),f=countryFacts[code];return {id:'world-'+code,place:name,country:name,code,status:code==='EG'?'visitato':'desiderio',notes:f?'Tra i luoghi simbolo: '+f[0]+'.':'Scopri i paesaggi, il patrimonio culturale e le principali attrazioni del paese.',bestTime:f?f[1]:'Da valutare in base alle regioni e al clima locale',highlights:f?f[0]:'Attrazioni e itinerario da approfondire',photoTerm:f?f[2]:name+' famous landmark landscape tourism'}}
 const allCountries=countryCodes.map(code=>{try{return countryPlace(code)}catch{return {id:'world-'+code,place:code,country:code,code,status:'desiderio',notes:'',bestTime:'Da definire',highlights:'Da scoprire'}}}).sort((a,b)=>String(a.place).localeCompare(String(b.place),'it'));
 let countrySearch='';
 
@@ -654,7 +656,7 @@ async function refreshTravelMedia(){try{const r=await fetch('/api/media/',{crede
 paintTabIcons();refreshTravelMedia();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshTravelMedia()});
 let activeTravelTab='futuri';
-const plannedTrips=[{key:'egitto',name:'Egitto',date:'6–15 novembre 2026',description:'Cairo, Luxor, crociera sul Nilo, Assuan · itinerario e spese'},{key:'tanzania',name:'Tanzania e Zanzibar',date:'23 gennaio – 12 febbraio 2027',description:'Safari Suricata, voli, Zanzibar · itinerario e spese'}];
+const plannedTrips=[{key:'tanzania',name:'Tanzania e Zanzibar',date:'23 gennaio – 12 febbraio 2027',description:'Safari Suricata, voli, Zanzibar · itinerario e spese'}];
 function tripKey(p){const name=(p.place+' '+p.country).toLowerCase();return /egitto|egypt/.test(name)?'egitto':/tanzania|zanzibar|serengeti|arusha/.test(name)?'tanzania':null}
 function showTravelTab(tab){activeTravelTab=tab;document.querySelectorAll('.travel-tabs button').forEach(b=>{b.classList.toggle('active',b.dataset.tab===tab);b.setAttribute('aria-pressed',String(b.dataset.tab===tab))});document.getElementById('futureSection').classList.toggle('travel-hidden',tab!=='futuri');document.querySelector('.map-panel').classList.toggle('travel-hidden',tab!=='mappa');document.querySelector('.wishlist-panel').classList.toggle('travel-hidden',tab==='futuri');document.getElementById('listHeading').textContent=tab==='mappa'?'Preferiti sulla mappa':'Paesi da scoprire';document.getElementById('countrySearchWrap').style.display=tab==='elenco'?'block':'none';render();if(tab==='mappa')setTimeout(()=>map.invalidateSize(),80)}
 document.querySelectorAll('.travel-tabs button').forEach(b=>b.onclick=()=>showTravelTab(b.dataset.tab));document.getElementById('countrySearch').oninput=e=>{countrySearch=e.target.value.trim().toLocaleLowerCase('it');if(activeTravelTab==='elenco')render()};
@@ -672,7 +674,7 @@ function refreshCountryOverlays(){
  countryOutlines.clearLayers();
  if(!worldCountryShapes)return;
  const favorites=selectedCountryCodes(storedTravelIds('zenchak.travel.favorites'));
- const visited=selectedCountryCodes(storedTravelIds('zenchak.travel.visited'));
+ const visited=selectedCountryCodes(storedTravelIds('zenchak.travel.visited'));for(const p of allCountries)if(p.status==='visitato')visited.add(p.code.toLowerCase());
  const byName=new Map();
  for(const p of allCountries){const code=p.code.toLowerCase();const english=normalizeCountryName(englishCountryNames.of(p.code));byName.set(english,code);if(outlineAliases[code])byName.set(outlineAliases[code],code)}
  for(const feature of worldCountryShapes.features||[]){
@@ -699,8 +701,9 @@ card.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target=
 const visited=card.querySelector('.visited');
 const visitedKey='zenchak.travel.visited';
 const readVisited=()=>{try{const v=JSON.parse(localStorage.getItem(visitedKey)||'[]');return Array.isArray(v)?v:[]}catch{return []}};
-const updateVisited=()=>{const yes=readVisited().includes(p.id);visited.classList.toggle('active',yes);visited.textContent=yes?'✓ Visto':'✓';visited.setAttribute('aria-pressed',String(yes));visited.title=yes?'Già visitato':'Segna come visto'};
+const updateVisited=()=>{const yes=p.status==='visitato'||readVisited().includes(p.id);visited.classList.toggle('active',yes);visited.textContent=yes?'✓ Visto':'✓';visited.setAttribute('aria-pressed',String(yes));visited.title=yes?'Già visitato':'Segna come visto'};
 updateVisited();
+if(p.status==='visitato'){visited.disabled=true;visited.title='Viaggio concluso';}
 visited.onclick=e=>{e.stopPropagation();const list=readVisited();const next=list.includes(p.id)?list.filter(id=>id!==p.id):[...list,p.id];localStorage.setItem(visitedKey,JSON.stringify(next));updateVisited();refreshCountryOverlays()};
 const fav=card.querySelector('.favorite');
 const favKey='zenchak.travel.favorites';
