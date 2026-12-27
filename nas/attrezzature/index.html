@@ -104,6 +104,71 @@ dialog::backdrop{background:#10203988}
 /* Immagini facoltative dei prodotti: assegnazioni di Gestione icone rispettate. */
 .gear-thumb{display:block;float:left;width:76px;height:76px;max-width:100%;margin:0 12px 8px 0;object-fit:contain;object-position:center;background:#f4f8fc;border-radius:12px}
 td .gear-thumb{float:none;width:116px;height:90px;margin:0 0 9px}
+
+/* Bici: due mercati distinti, schede compatte e confronto a due senza scroll laterale. */
+.bike-group{border-top:1px solid var(--line);padding-top:2px}
+.bike-group:first-of-type{border-top:0}
+.bike-group-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 20px 10px}
+.bike-group-head h3{margin:0;font-size:17px;letter-spacing:-.02em}
+.bike-group-head .group-count{font-size:12px;color:#60758d;white-space:nowrap}
+.bike-group-head p{margin:3px 0 0;font-size:12px;color:#657b94}
+.bike-filter-nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.bike-filter-nav a{background:#eaf4ff;color:#1768ae;border-radius:12px;padding:9px 13px;font-size:13px;font-weight:750;text-decoration:none}
+.bike-card{padding:14px 15px;border-bottom:1px solid #e7eef6}
+.bike-card:last-child{border-bottom:0}
+.bike-card.is-selected{background:#f0f7ff;box-shadow:inset 3px 0 #297bd4}
+.bike-card-top{display:grid;grid-template-columns:94px minmax(0,1fr);gap:12px;align-items:start}
+.bike-card-top.no-photo{grid-template-columns:minmax(0,1fr)}
+.bike-card-top .gear-thumb{float:none;width:94px;height:86px;margin:0;object-fit:contain}
+.bike-card h4{margin:0;font-size:16px;line-height:1.26;overflow-wrap:anywhere}
+.bike-card .brand{font-size:12px}
+.bike-card .price{font-size:19px;white-space:normal;display:inline-block;margin:4px 0}
+.bike-kicker{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:3px}
+.bike-rank{color:#1768ae;font-size:11px;font-weight:800}
+.bike-offer{font-size:12px;color:#60758d;margin:9px 0 0;overflow-wrap:anywhere}
+.bike-card .spec dt{font-size:11px}.bike-card .spec dd{font-size:13px}
+.bike-card .mobile-card-details{gap:7px;margin:10px 0}
+.bike-card details{border-top:1px solid #e7eef6;margin-top:10px}
+.bike-card summary,.bike-comparison summary,.bike-criteria summary{padding:12px 0;min-height:44px;font-weight:750;color:#2866a2;cursor:pointer;font-size:13px}
+.bike-card .mobile-card-actions{gap:8px;align-items:stretch}
+.bike-card .mobile-card-actions a,.bike-card .compare-label{min-height:44px;display:flex;align-items:center;justify-content:center;padding:9px 12px;border-radius:11px;font-size:13px;flex:1}
+.bike-card .compare-label{margin:0;background:#f2f7fc;border:1px solid #dae7f6;color:#285d8a}
+.bike-card .compare-label input{width:20px;height:20px;margin:0 6px 0 0}
+.bike-card .compare-label:has(input:checked){background:#dceeff;border-color:#79b5ee;color:#165c9f}
+.bike-bar{display:none}
+.bike-comparison{color:var(--ink);font-size:14px}
+.bike-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bike-compare-product{border:1px solid var(--line);border-radius:14px;background:#f7fbff;padding:11px;min-width:0;overflow-wrap:anywhere}
+.bike-compare-product .gear-thumb{float:none;width:100%;height:100px;margin:0 0 8px;object-fit:contain}
+.bike-compare-product h3{font-size:15px;line-height:1.3;margin:0 0 6px}
+.bike-compare-product .price{font-size:19px;white-space:normal}
+.bike-compare-product a{display:inline-flex;align-items:center;min-height:44px;font-weight:750;font-size:13px}
+.bike-compare-row{padding:11px 0;border-bottom:1px solid #e5edf5}
+.bike-compare-row h4{font-size:12px;color:#617893;margin:0 0 7px;font-weight:750}
+.bike-compare-value{padding:9px 10px;background:#f5f8fc;border-radius:9px;min-width:0;overflow-wrap:anywhere;line-height:1.35;font-size:13px}
+.bike-comparison details{margin-top:8px}
+.bike-criteria .criteria{margin:0 0 8px}
+#compareDialog.bike-dialog{max-width:min(96vw,780px)}
+#compareDialog.bike-dialog .dialog-body{overflow-y:auto;overflow-x:hidden}
+@media(max-width:700px){
+ .bike-group-head{padding:13px 15px 9px}
+ .bike-group-head h3{font-size:16px}
+ .bike-filter-nav a{min-height:44px;display:inline-flex;align-items:center}
+ .bike-card .mobile-card-actions a,.bike-card .compare-label{font-size:13px}
+ .bike-bar:not([hidden]){position:fixed;display:flex;z-index:20;bottom:0;left:0;right:0;align-items:center;gap:9px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:white;border-top:1px solid #d6e5f4;box-shadow:0 -4px 20px #16365318}
+ .bike-bar .action{min-height:46px;flex:1;font-size:14px}
+ .bike-bar .clear{border:1px solid #dce8f4;border-radius:12px;background:#f5f9fe;min-height:46px;padding:9px 14px;font-weight:700;color:#285d8a}
+ body.bike-selecting main{padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}
+ .search input{font-size:16px}
+ #compareDialog.bike-dialog{margin:auto 0 0;width:100%;max-width:100%;max-height:92dvh;border-radius:20px 20px 0 0}
+ #compareDialog.bike-dialog .dialog-head{padding:13px 15px}
+ #compareDialog.bike-dialog .dialog-head button{min-width:44px;min-height:44px}
+ #compareDialog.bike-dialog .dialog-body{max-height:calc(92dvh - 74px);padding:12px 13px calc(16px + env(safe-area-inset-bottom,0px))}
+ .bike-compare-product{padding:9px}.bike-compare-product .gear-thumb{height:83px}
+ .bike-compare-product h3{font-size:14px}.bike-compare-product .price{font-size:17px}
+ .bike-compare-value{font-size:13px;padding:8px}
+}
+
 </style>
 </head>
 <body>
@@ -140,6 +205,7 @@ td .gear-thumb{float:none;width:116px;height:90px;margin:0 0 9px}
 <div class="dialog-head"><h2 id="dialogTitle">Confronto attrezzature</h2><button id="dialogClose" aria-label="Chiudi confronto" type="button">×</button></div>
 <div class="dialog-body" id="compareContent"></div>
 </dialog>
+<div class="bike-bar" id="bikeCompareBar" hidden><button class="clear" id="bikeClear" type="button">Azzera</button><button class="action" id="bikeCompare" type="button" disabled>Seleziona 2 bici</button></div>
 <div id="toast" role="status"></div>
 <script>
 (function(){
@@ -181,6 +247,67 @@ function productTable(cat,items){
 function productCards(cat,items){
  return '<div class="mobile-cards">'+items.map(item=>'<article class="product-card"><div class="mobile-card-top"><div>'+productThumb(item)+'<div class="brand">'+esc(item.brand||"")+'</div><div class="product-name">'+esc(item.model||"")+'</div><div style="margin-top:7px">'+tag(item)+'</div></div>'+topPrice(item)+'</div><dl class="mobile-card-details">'+(cat.fields||[]).map(f=>'<div class="spec"><dt>'+esc(f.label)+'</dt><dd>'+specValue(item,f.key)+'</dd></div>').join("")+'</dl><p class="product-notes">'+esc(item.notes||"")+'</p><div class="mobile-card-actions">'+selectedInput(item)+link(item)+'</div></article>').join("")+'</div>';
 }
+
+const bikePrimaryFields=["taglia","trasmissione","rapporti","prolunghe"];
+function bikeMarket(item){
+ const offer=String(item.specs?.offerta||"").trim().toLocaleLowerCase("it");
+ const label=offer.split(/[·|–]/)[0].trim();
+ if(/ricondizion|refurbished|reconditioned|revisione certificata/.test(label))return "retail";
+ if(/^(nuov[aoe]|new\b|outlet\b)/.test(label))return "retail";
+ if(/^(usat[aoe]|used\b|second[ -]?hand|seconda mano|pre-owned)/.test(label))return "used";
+ return "unknown";
+}
+function bikePrice(item){
+ const v=item.priceEur;
+ const p=v!==null&&v!==undefined&&Number.isFinite(Number(v))&&Number(v)>=0?new Intl.NumberFormat("it-IT",{style:"currency",currency:"EUR",minimumFractionDigits:0,maximumFractionDigits:2}).format(Number(v)):"Da verificare";
+ return '<span class="price '+(v==null?"unknown":"")+'">'+esc(p)+'</span>';
+}
+function bikeRank(item){
+ const v=String(item.specs?.classifica||"").trim();
+ return /^\d+$/.test(v)?"#"+v:v==="Riserva"?"Riserva":v==="Storico"?"Storico":"";
+}
+function rankOrder(item){
+ if(item.status==="Scartata")return 10000;
+ const v=String(item.specs?.classifica||"").trim();
+ return /^\d+$/.test(v)?Number(v):v==="Riserva"?1000:500;
+}
+function bikeSpecs(cat,item,keys){
+ return '<dl class="mobile-card-details">'+keys.map(key=>{const f=(cat.fields||[]).find(x=>x.key===key);return f?'<div class="spec"><dt>'+esc(f.label)+'</dt><dd>'+specValue(item,key)+'</dd></div>':""}).join("")+'</dl>';
+}
+function bikeCards(cat,items){
+ return '<div class="mobile-cards">'+items.map(item=>{
+ const thumb=productThumb(item),rank=bikeRank(item),other=(cat.fields||[]).map(f=>f.key).filter(k=>!bikePrimaryFields.includes(k)&&k!=="offerta"&&k!=="classifica"&&k!=="totale");
+ const offer=String(item.specs?.offerta||"");
+ return '<article class="bike-card '+(selected.has(item.id)?"is-selected":"")+'" data-bike-id="'+esc(item.id)+'"><div class="bike-card-top '+(thumb?"":"no-photo")+'">'+thumb+'<div><div class="brand">'+esc(item.brand||"")+'</div><h4>'+esc(item.model||"")+'</h4>'+bikePrice(item)+'<div class="bike-kicker">'+(rank?'<span class="bike-rank">'+esc(rank)+'</span>':"")+tag(item)+'</div></div></div><p class="bike-offer">'+esc(text(offer))+(item.priceCheckedAt?' · prezzo al '+esc(item.priceCheckedAt):"")+'</p><p class="bike-offer"><strong>Totale:</strong> '+specValue(item,"totale")+'</p>'+bikeSpecs(cat,item,bikePrimaryFields)+'<div class="mobile-card-actions">'+selectedInput(item)+link(item)+'</div><details><summary>Dettagli e condizioni</summary>'+bikeSpecs(cat,item,other)+'<p class="product-notes">'+esc(item.notes||"")+'</p>'+(item.imageCaption?'<p class="small-note">'+esc(item.imageCaption)+'</p>':"")+'</details></article>';
+ }).join("")+'</div>';
+}
+const bikeMarkets=[{id:"used",label:"Usato",subtitle:"Annunci e seconda mano, anche da marketplace"},{id:"retail",label:"Nuovo e ricondizionato",subtitle:"Nuove, outlet e ricondizionate dichiarate"},{id:"unknown",label:"Tipo da verificare",subtitle:"Offerte il cui stato non è documentato"}];
+function bikeGroups(cat,rows){
+ const grouped=bikeMarkets.map(g=>({...g,rows:rows.filter(i=>bikeMarket(i)===g.id).sort((a,b)=>rankOrder(a)-rankOrder(b))})).filter(g=>g.id!=="unknown"||g.rows.length);
+ return grouped.map(g=>'<section class="bike-group" id="bike-'+g.id+'" aria-labelledby="heading-bike-'+g.id+'"><div class="bike-group-head"><div><h3 id="heading-bike-'+g.id+'">'+esc(g.label)+'</h3><p>'+esc(g.subtitle)+'</p></div><span class="group-count">'+g.rows.length+' offerte</span></div>'+(g.rows.length?productTable(cat,g.rows)+bikeCards(cat,g.rows):'<p class="empty">Nessuna offerta con questi filtri.</p>')+'</section>').join("");
+}
+function bikeNav(rows){
+ return '<nav class="bike-filter-nav" aria-label="Tipi di offerta bici">'+bikeMarkets.filter(g=>g.id!=="unknown"||rows.some(i=>bikeMarket(i)===g.id)).map(g=>'<a href="#bike-'+g.id+'">'+esc(g.label)+' · '+rows.filter(i=>bikeMarket(i)===g.id).length+'</a>').join("")+'</nav>';
+}
+function updateSelection(){
+ $("compare").disabled=selected.size<2;
+ $("compare").textContent="Confronta selezionati ("+selected.size+")";
+ const bikeSelected=data.items.filter(i=>i.category==="bici"&&selected.has(i.id)).length;
+ const active=bikeSelected>0;
+ $("bikeCompareBar").hidden=!active;
+ document.body.classList.toggle("bike-selecting",active);
+ $("bikeCompare").disabled=bikeSelected<2;
+ $("bikeCompare").textContent=bikeSelected<2?"Seleziona un’altra bici (1/2)":"Confronta le 2 bici";
+ $("categories").querySelectorAll(".select-item").forEach(el=>{el.checked=selected.has(el.dataset.id);});
+ $("categories").querySelectorAll("[data-bike-id]").forEach(el=>el.classList.toggle("is-selected",selected.has(el.dataset.bikeId)));
+}
+function bikeComparison(cat,items){
+ const fields=cat.fields||[], main=["totale","taglia","impostazione","trasmissione","rapporti","freni","prolunghe","disponibilita"];
+ const row=(label,values)=>'<section class="bike-compare-row"><h4>'+esc(label)+'</h4><div class="bike-pair">'+values.map(v=>'<div class="bike-compare-value">'+v+'</div>').join("")+'</div></section>';
+ const fieldRow=k=>{const f=fields.find(x=>x.key===k);return f?row(f.label,items.map(i=>specValue(i,k))):""};
+ return '<div class="bike-comparison"><div class="bike-pair">'+items.map(i=>'<article class="bike-compare-product">'+productThumb(i)+'<h3>'+esc(title(i))+'</h3>'+bikePrice(i)+'<div class="bike-kicker">'+(bikeRank(i)?'<span class="bike-rank">'+esc(bikeRank(i))+'</span>':"")+tag(i)+'</div><p class="bike-offer">'+specValue(i,"offerta")+(i.priceCheckedAt?' · '+esc(i.priceCheckedAt):"")+'</p>'+link(i)+'</article>').join("")+'</div>'+main.map(fieldRow).join("")+'<details><summary>Altre specifiche, pro e contro</summary>'+fields.filter(f=>!main.includes(f.key)&&f.key!=="offerta"&&f.key!=="classifica").map(f=>fieldRow(f.key)).join("")+row("Vantaggi",items.map(i=>esc((i.advantages||[]).join(" · ")||"Da verificare")))+row("Svantaggi",items.map(i=>esc((i.drawbacks||[]).join(" · ")||"Da verificare")))+row("Note",items.map(i=>esc(i.notes||"—")))+row("Foto",items.map(i=>esc(i.imageCaption||"—")))+'</details></div>';
+}
+
 function renderTabs(){
  const tabs=[{id:"all",label:"Tutte",icon:"📋"}].concat(data.categories);
  $("categoryTabs").innerHTML=tabs.map(cat=>'<button class="tab '+(category===cat.id?"active":"")+'" type="button" data-category="'+esc(cat.id)+'" aria-pressed="'+(category===cat.id)+'">'+esc(cat.icon)+" "+esc(cat.label)+'</button>').join("");
@@ -193,12 +320,12 @@ function render(){
  const items=filtered();
  $("resultsLabel").textContent=items.length+' prodotti visualizzati';
  $("updatedLabel").textContent=data.updated?"Aggiornato: "+data.updated:"Archivio GitHub";
- $("compare").disabled=selected.size<2;
- $("compare").textContent="Confronta selezionati ("+selected.size+")";
  $("categories").innerHTML=data.categories.filter(cat=>category==="all"||category===cat.id).map(cat=>{
   const rows=items.filter(item=>item.category===cat.id);
+  if(cat.id==="bici")return '<section class="category" id="cat-bici"><div class="category-head"><div class="category-title"><span class="emoji" aria-hidden="true">'+esc(cat.icon)+'</span><h2>Bici</h2><span class="count">'+rows.length+'</span></div><p class="subtitle">'+esc(cat.subtitle||"")+'</p>'+bikeNav(rows)+(cat.criteria?'<details class="bike-criteria"><summary>Requisiti e criteri di scelta</summary><p class="criteria">'+esc(cat.criteria)+'</p></details>':"")+'</div>'+bikeGroups(cat,rows)+'</section>';
   return '<section class="category" id="cat-'+esc(cat.id)+'"><div class="category-head"><div class="category-title"><span class="emoji" aria-hidden="true">'+esc(cat.icon)+'</span><h2>'+esc(cat.label)+'</h2><span class="count">'+rows.length+'</span></div><p class="subtitle">'+esc(cat.subtitle||"")+'</p>'+(cat.criteria?'<p class="criteria">'+esc(cat.criteria)+'</p>':"")+'</div>'+(rows.length?productTable(cat,rows)+productCards(cat,rows):'<p class="empty">Nessun modello ancora presente con questi filtri.<br>La tabella è pronta per le prossime valutazioni.</p>')+'</section>';
  }).join("");
+ updateSelection();
  window.ZenchakMedia?.apply?.($("categories"));
 }
 function toggleSelected(id,on){
@@ -207,15 +334,18 @@ function toggleSelected(id,on){
   const existing=data.items.find(x=>selected.has(x.id));
   if(existing&&existing.category!==item.category){
    toast("Confronta prodotti della stessa categoria.");
-   render();return;
+   updateSelection();return;
   }
+  if(item.category==="bici"&&selected.size>=2&&!selected.has(id)){toast("Puoi confrontare due bici alla volta. Deselezionane una.");updateSelection();return;}
   selected.add(id);
  }else selected.delete(id);
- render();
+ updateSelection();
 }
 function compare(){
  const items=data.items.filter(item=>selected.has(item.id));if(items.length<2)return;
  const cat=data.categories.find(c=>c.id===items[0].category);
+ $("compareDialog").classList.toggle("bike-dialog",cat.id==="bici");
+ if(cat.id==="bici"){$("dialogTitle").textContent="Confronto bici";$("compareContent").innerHTML=bikeComparison(cat,items);$("compareDialog").showModal();$("compareContent").scrollTop=0;window.ZenchakMedia?.apply?.($("compareContent"));return;}
  const rows=[
   ["Prezzo",...items.map(item=>esc(fmtPrice(item.priceEur)))],
   ["Stato",...items.map(item=>esc(item.status||"Da valutare"))],
@@ -241,6 +371,8 @@ $("search").addEventListener("input",event=>{query=event.target.value;render()})
 $("onlyShortlist").addEventListener("change",event=>{onlyShortlist=event.target.checked;render()});
 $("categories").addEventListener("change",event=>{if(event.target.matches(".select-item"))toggleSelected(event.target.dataset.id,event.target.checked)});
 $("compare").addEventListener("click",compare);
+$("bikeCompare").addEventListener("click",compare);
+$("bikeClear").addEventListener("click",()=>{selected.clear();updateSelection()});
 $("dialogClose").addEventListener("click",()=>$("compareDialog").close());
 $("compareDialog").addEventListener("click",event=>{if(event.target===$("compareDialog"))$("compareDialog").close()});
 $("reload").addEventListener("click",load);
