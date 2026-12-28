@@ -612,7 +612,7 @@
     "km": null,
     "duration": "1:23:12",
     "dplus": null,
-    "location": "Palestra (con Stefano da confermare)",
+    "location": "Palestra con Stefano (sede da confermare)",
     "kcal": 529,
     "kcalSource": "Garmin FIT session.total_calories",
     "equipmentId": null,
@@ -621,6 +621,6 @@
     "startTime": "16:32",
     "hrAvg": 105,
     "hrMax": 153,
-    "note": "Garmin FIT 25534796589: pesi 28/12/2026, 1:23:12 (4991,638 s), 529 kcal, FC media 105/max 153 bpm. Inizio 16:32:03 CET, fine 17:55:15 CET. Seduta con Stefano presunta dalla consuetudine, da confermare; ottava seduta se confermata (12 residue solo nell'ipotesi pacchetto da 20)."
+    "note": "Garmin FIT 25534796589: pesi con Stefano (confermato), 28/12/2026, 1:23:12, 529 kcal, FC media 105/max 153 bpm. Inizio 16:32:03 CET, fine 17:55:15 CET. Ottava seduta registrata; 12 residue solo se il pacchetto è di 20, ancora da verificare."
   }
 ]
