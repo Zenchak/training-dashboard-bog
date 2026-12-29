@@ -93,11 +93,11 @@ document.addEventListener('DOMContentLoaded',()=>{
   let current='Bici';
   function draw(){
    const i=sportIndex[current],plot=document.getElementById('vichyPlot');
-   const pts=checks.filter(x=>x.v&&x.d<'2027-08-15');
+   const pts=[{d:'2026-12-29',v:[maxBefore('Nuoto'),maxBefore('Bici'),maxBefore('Corsa')],baseline:true},...checks.filter(x=>x.v&&x.d<'2027-08-15')];
    const max=Math.max(1,...pts.map(x=>x.v[i]),...pts.map(x=>real(current,x.d)||0));
    const y=v=>195-v/max*158,x=j=>52+j*(570/Math.max(1,pts.length-1));
    const target=pts.map((p,j)=>x(j)+','+y(p.v[i])).join(' ');
-   const observed=pts.map((p,j)=>({x:x(j),y:real(current,p.d)})).filter(p=>p.y!==null);
+   const observed=pts.map((p,j)=>({x:x(j),y:p.baseline?maxBefore(current):real(current,p.d)})).filter(p=>p.y!==null);
    const actual=observed.map(p=>p.x+','+y(p.y)).join(' ');
    let svg='';
    for(let q=0;q<5;q++){let v=max*q/4,yy=y(v);svg+='<line x1="52" x2="625" y1="'+yy+'" y2="'+yy+'" stroke="#2b475e" stroke-dasharray="3 5"/><text x="42" y="'+(yy+4)+'" text-anchor="end">'+v.toFixed(v<10?1:0)+'</text>';}
@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    document.getElementById('vichyMilestones').innerHTML=checks.map(c=>{
     const goal=c.v?c.v[i]+' km '+current.toLowerCase():'Mantenimento / recupero';
     const value=real(current,c.d), passed=c.d<=today;
-    const label=!passed?'In programma':value===null?'Da verificare':value>=c.v[i]?'Distanza raggiunta':'Parziale · '+value.toFixed(2).replace('.',',')+' km';
+    const label=!passed?'In programma':!c.v?'Mantenimento':value===null?'Da verificare':value>=c.v[i]?'Distanza raggiunta':'Parziale · '+value.toFixed(2).replace('.',',')+' km';
     const cls=!passed?'pending':value!==null&&c.v&&value>=c.v[i]?'':'review';
     return '<article class="vichy-ms"><div class="when">'+esc(fmt(c.d))+'</div><strong>'+esc(c.name)+'</strong><div class="goal">'+esc(goal)+'</div><span class="status '+cls+'">'+esc(label)+'</span></article>';
    }).join('');
