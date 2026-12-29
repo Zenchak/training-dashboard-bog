@@ -622,5 +622,22 @@
     "hrAvg": 105,
     "hrMax": 153,
     "note": "Garmin FIT 25534796589: pesi con Stefano (confermato), 28/12/2026, 1:23:12, 529 kcal, FC media 105/max 153 bpm. Inizio 16:32:03 CET, fine 17:55:15 CET. Ottava seduta registrata; 12 residue solo se il pacchetto è di 20, ancora da verificare."
+  },
+  {
+    "date": "2026-12-29",
+    "type": "Corsa",
+    "km": 7.04,
+    "duration": "0:43:41",
+    "dplus": null,
+    "location": "Esterno (località da confermare)",
+    "kcal": 540,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Scarpe Bogdan da confermare",
+    "garminId": "25547594632",
+    "startTime": "18:45",
+    "hrAvg": 136,
+    "hrMax": 161,
+    "note": "Garmin FIT 25547594632: corsa con Camilla 29/12/2026, 7,04 km in 43:41, passo medio 6:12/km, 540 kcal, FC media 136/max 161 bpm (dati Garmin Bogdan). Allenamento strutturato: 10' riscaldamento, 5×3' corsa con 4×2' recupero attivo, defaticamento 5:41. Ripetute: 517m (5:49/km), 550m (5:27/km), 568m (5:17/km), 570m (5:16/km), 587m (5:07/km). Partenza 18:45:28 CET, fine 19:29:09 CET. Scarpe Bogdan da confermare; Camilla prova Hoka nuove (confermato piano prima dell'uscita)."
   }
 ]
