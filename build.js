@@ -135,7 +135,7 @@ html=html.replace(/<button\b[^>]*\bid="trainingRefresh"[^>]*>[\s\S]*?<\/button>/
 const vichyWidgetPath=path.join(__dirname,'nas','vichy-widget.html');
 if(fs.existsSync(vichyWidgetPath)){
  const widget=fs.readFileSync(vichyWidgetPath,'utf8');
- const marker='<div id="trainingDiary" class="section-title">';
+ const marker='<nav class="sport-filters" id="sportFilters" aria-label="Filtra allenamenti per sport"></nav>';
  if(!html.includes(marker))throw new Error('Vichy insertion point missing');
  html=html.replace(marker,widget+'\n'+marker);
 }
