@@ -130,6 +130,16 @@ html=html.replace(/<button\b[^>]*\bid="trainingRefresh"[^>]*>[\s\S]*?<\/button>/
 // avoiding an external GitHub fetch that could overwrite fresh training data.
 
 
+// VICHY_WIDGET_20261229: reusable responsive section in Allenamenti.
+// Source lives separately to keep the large legacy index.html untouched.
+const vichyWidgetPath=path.join(__dirname,'nas','vichy-widget.html');
+if(fs.existsSync(vichyWidgetPath)){
+ const widget=fs.readFileSync(vichyWidgetPath,'utf8');
+ const marker='<div id="trainingDiary" class="section-title">';
+ if(!html.includes(marker))throw new Error('Vichy insertion point missing');
+ html=html.replace(marker,widget+'\n'+marker);
+}
+
 // INLINE_ACTIVITY_MERGE_20261019
 // index.html contains its OWN inline const A=[...]; it never loads data.js.
 // Inject records BEFORE A.forEach() derives year/month/pace. Records appended
