@@ -1,0 +1,120 @@
+
+<style>
+.vichy-hub{margin:20px 0 24px;color:#e9f4ff;background:radial-gradient(circle at 95% 0,rgba(52,211,153,.18),transparent 40%),linear-gradient(145deg,#102b41,#0a172b 70%);border:1px solid rgba(133,198,236,.26);box-shadow:0 18px 45px rgba(0,0,0,.17);border-radius:24px;padding:22px;overflow:hidden}
+.vichy-hub *{box-sizing:border-box}
+.vichy-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.vichy-eyebrow{font-size:11px;letter-spacing:.14em;color:#72dbc1;font-weight:850;text-transform:uppercase}
+.vichy-heading h2{color:#fff;font-size:clamp(23px,3.8vw,33px);letter-spacing:-.03em;margin:7px 0 7px}
+.vichy-subtitle{color:#abc4d8;font-size:13px;line-height:1.55}
+.vichy-pill{background:rgba(78,206,171,.13);color:#85e6cb;border:1px solid rgba(78,206,171,.35);padding:8px 11px;border-radius:20px;font-size:11px;font-weight:800;white-space:nowrap}
+.vichy-hero{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;margin:17px 0}
+.vichy-count,.vichy-next{border:1px solid rgba(147,201,245,.16);border-radius:17px;padding:17px;background:rgba(5,16,30,.46)}
+.vichy-count .num{font-size:clamp(42px,8vw,72px);line-height:1;letter-spacing:-.06em;font-weight:900;color:#fff;font-variant-numeric:tabular-nums}
+.vichy-count .num span{font-size:16px;letter-spacing:0;font-weight:650;color:#abc4d8}
+.vichy-small{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#99b7ce;font-weight:800;margin:0 0 10px}
+.vichy-next strong{display:block;color:#fff;font-size:20px;line-height:1.3}
+.vichy-next .date{font-size:13px;color:#70dfc2;margin:7px 0}
+.vichy-track{height:8px;background:#244056;border-radius:12px;overflow:hidden;margin:13px 0 6px}
+.vichy-track-fill{height:100%;width:0;background:linear-gradient(90deg,#4fd8a4,#45b3e8);border-radius:12px}
+.vichy-row{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:10px 0}
+.vichy-row h3{font-size:16px;margin:0;color:#e9f4ff}
+.vichy-sports{display:flex;gap:5px;flex-wrap:wrap}
+.vichy-sport{border:1px solid #33536d;background:#112940;color:#aac0d5;border-radius:10px;padding:8px 11px;font-size:12px;font-weight:800;cursor:pointer}
+.vichy-sport[aria-pressed=true]{color:#052336;background:#8de2ef;border-color:#8de2ef}
+.vichy-plot{background:rgba(4,17,31,.46);border:1px solid rgba(124,175,219,.13);border-radius:16px;padding:9px 10px}
+.vichy-plot svg{display:block;width:100%;height:auto;max-height:265px}
+.vichy-plot text{fill:#9db6c9;font:12px system-ui,sans-serif}
+.vichy-chart-legend{display:flex;align-items:center;gap:13px;font-size:11px;color:#abc4d8;padding:8px 6px 2px;flex-wrap:wrap}
+.vichy-chart-legend i{display:inline-block;width:17px;height:3px;vertical-align:middle;border-radius:2px;margin-right:5px}
+.vichy-chart-legend .actual{background:#80e7c7}.vichy-chart-legend .target{background:#73abf8}
+.vichy-milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}
+.vichy-ms{border:1px solid #2a465d;background:rgba(7,24,40,.75);border-radius:13px;padding:12px;min-width:0}
+.vichy-ms .when{font-size:11px;color:#89acbf;font-weight:700}
+.vichy-ms strong{display:block;font-size:13px;color:#fff;margin:6px 0;line-height:1.32}
+.vichy-ms .goal{font-size:11px;color:#a6bdd0;line-height:1.45}
+.vichy-ms .status{display:inline-block;font-size:10px;font-weight:800;color:#8ce4c7;margin-top:9px}
+.vichy-ms .status.pending{color:#b4c6d9}.vichy-ms .status.review{color:#f3cb8b}
+.vichy-footer{display:flex;align-items:center;gap:10px;justify-content:space-between;color:#91aec3;font-size:11px;line-height:1.5;margin-top:13px}
+.vichy-footer a{color:#92e4df;font-weight:800}
+@media(max-width:680px){.vichy-hub{padding:16px;margin:14px 0 22px;border-radius:19px}.vichy-hero{grid-template-columns:1fr 1fr;gap:8px}.vichy-count,.vichy-next{padding:12px}.vichy-count .num{font-size:46px}.vichy-next strong{font-size:15px}.vichy-heading{flex-wrap:wrap}.vichy-pill{padding:6px 9px}.vichy-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}.vichy-ms{padding:10px}.vichy-sport{padding:8px 10px}.vichy-footer{flex-direction:column;align-items:flex-start}}
+@media(max-width:360px){.vichy-hero{grid-template-columns:1fr}.vichy-milestones{grid-template-columns:1fr}}
+</style>
+<section class="vichy-hub" id="roadToVichy" aria-label="Road to Vichy 2027: conto alla rovescia e preparazione">
+ <div class="vichy-heading"><div><div class="vichy-eyebrow">◉ ROAD TO IRONMAN</div><h2>Vichy 2027 🏊 🚴 🏃</h2><p class="vichy-subtitle">Il viaggio verso il tuo primo Full, un checkpoint alla volta.</p></div><span class="vichy-pill">22 AGO 2027</span></div>
+ <div class="vichy-hero">
+   <div class="vichy-count"><p class="vichy-small">Countdown gara</p><div class="num" id="vichyDays">— <span>giorni</span></div><div class="vichy-track"><div class="vichy-track-fill" id="vichyProgress"></div></div><div class="vichy-subtitle" id="vichyPercent"></div></div>
+   <div class="vichy-next"><p class="vichy-small">Prossimo checkpoint</p><strong id="vichyNextTitle">—</strong><div class="date" id="vichyNextDate"></div><div class="vichy-subtitle" id="vichyNextDesc"></div></div>
+ </div>
+ <div class="vichy-row"><h3>Obiettivo vs reale</h3><div class="vichy-sports" role="group" aria-label="Disciplina"><button type="button" class="vichy-sport" data-vichy-sport="Nuoto" aria-pressed="false">🏊 Nuoto</button><button type="button" class="vichy-sport" data-vichy-sport="Bici" aria-pressed="true">🚴 Bici</button><button type="button" class="vichy-sport" data-vichy-sport="Corsa" aria-pressed="false">🏃 Corsa</button></div></div>
+ <div class="vichy-plot"><svg id="vichyPlot" viewBox="0 0 650 240" role="img" aria-label="Grafico della distanza allenata rispetto ai checkpoint"></svg><div class="vichy-chart-legend"><span><i class="target"></i>Obiettivo di distanza</span><span><i class="actual"></i>Risultato registrato</span><span>Massimo su singola seduta · km</span></div></div>
+ <div class="vichy-row" style="margin-top:19px"><h3>Milestones</h3><span style="font-size:11px;color:#9eb7ca">Tocca una disciplina nel grafico</span></div>
+ <div class="vichy-milestones" id="vichyMilestones"></div>
+ <div class="vichy-footer"><span>I risultati vengono ricavati dagli allenamenti presenti nell'Hub. I target sono orientativi: non misurano da soli la prontezza al Full.</span><a href="https://docs.google.com/spreadsheets/d/1U6YjND7PR7YqJV_yCxoC4ecgHAz7Yw5V4tKI7lqq_AQ/edit#gid=77312027" target="_blank" rel="noopener">Apri piano completo ↗</a></div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const shell=document.getElementById('roadToVichy');if(!shell)return;
+  const race='2027-08-22', start='2026-12-29';
+  const checks=[
+   {d:'2027-02-15',name:'Ripresa post viaggio',desc:'Ripartenza graduale, senza recuperare gli allenamenti persi',v:null},
+   {d:'2027-03-14',name:'Base aerobica',desc:'Ritrovare la continuità',v:[2.5,60,12]},
+   {d:'2027-04-17',name:'MilanoTRI Olimpico',desc:'Test completo di nuoto, bici, corsa e transizioni',v:[1.5,40,10]},
+   {d:'2027-05-16',name:'Endurance I',desc:'Prima crescita del volume; brick 60+5 km',v:[3,100,16]},
+   {d:'2027-06-13',name:'Endurance II',desc:'Lungo bici e nutrizione; brick 90+8 km',v:[3.5,130,18]},
+   {d:'2027-07-11',name:'Simulazione lunga',desc:'Nuoto 3,8 km e brick 110+10 km',v:[3.8,150,22]},
+   {d:'2027-08-01',name:'Picco specifico',desc:'Ultimi lunghi, poi progressiva riduzione',v:[3.8,160,24]},
+   {d:'2027-08-15',name:'Taper',desc:'Meno volume, stessa naturalezza di movimento',v:[2,60,10]},
+   {d:'2027-08-22',name:'IRONMAN Vichy',desc:'3,8 km nuoto + 180 km bici + 42,2 km corsa',v:[3.8,180,42.2]}
+  ];
+  const floor=s=>new Date(s+'T12:00:00');const days=(a,b)=>Math.round((floor(b)-floor(a))/86400000);
+  const localToday=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+  const today=localToday(), remaining=Math.max(0,days(today,race));
+  document.getElementById('vichyDays').innerHTML=remaining+' <span>giorni</span>';
+  const total=days(start,race),gone=Math.max(0,Math.min(total,days(start,today))),pct=Math.round(gone/total*100);
+  document.getElementById('vichyProgress').style.width=pct+'%';
+  document.getElementById('vichyPercent').textContent=pct+'% del calendario trascorso · il progresso sportivo è distinto';
+  const next=checks.find(x=>x.d>=today)||checks.at(-1),fmt=d=>new Intl.DateTimeFormat('it-IT',{day:'numeric',month:'short',year:'numeric'}).format(floor(d));
+  document.getElementById('vichyNextTitle').textContent=next.name;
+  document.getElementById('vichyNextDate').textContent=fmt(next.d)+' · '+Math.max(0,days(today,next.d))+' giorni';
+  document.getElementById('vichyNextDesc').textContent=next.desc;
+  const sportIndex={Nuoto:0,Bici:1,Corsa:2};
+  const activities=typeof A!=='undefined'?A:[];
+  // Every checkpoint compares the planned single-session distance to the largest
+  // matching workout in the 45 days BEFORE the checkpoint. Future points stay blank.
+  const real=(sport,end)=>{
+   if(end>today)return null;
+   const lower=new Date(floor(end));lower.setDate(lower.getDate()-44);
+   const from=lower.getFullYear()+'-'+String(lower.getMonth()+1).padStart(2,'0')+'-'+String(lower.getDate()).padStart(2,'0');
+   const values=activities.filter(a=>a.date>=from&&a.date<=end&&(a.type===sport||(sport==='Corsa'&&a.type==='Trail'))).map(a=>Number(a.km)||0).filter(Boolean);
+   return values.length?Math.max(...values):null;
+  };
+  const maxBefore=sp=>Math.max(0,...activities.filter(a=>a.date<='2026-12-29'&&(a.type===sp||(sp==='Corsa'&&a.type==='Trail'))).map(a=>Number(a.km)||0));
+  const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','"':'&quot;'}[ch]));
+  let current='Bici';
+  function draw(){
+   const i=sportIndex[current],plot=document.getElementById('vichyPlot');
+   const pts=checks.filter(x=>x.v&&x.d<'2027-08-15');
+   const max=Math.max(1,...pts.map(x=>x.v[i]),...pts.map(x=>real(current,x.d)||0));
+   const y=v=>195-v/max*158,x=j=>52+j*(570/Math.max(1,pts.length-1));
+   const target=pts.map((p,j)=>x(j)+','+y(p.v[i])).join(' ');
+   const observed=pts.map((p,j)=>({x:x(j),y:real(current,p.d)})).filter(p=>p.y!==null);
+   const actual=observed.map(p=>p.x+','+y(p.y)).join(' ');
+   let svg='';
+   for(let q=0;q<5;q++){let v=max*q/4,yy=y(v);svg+='<line x1="52" x2="625" y1="'+yy+'" y2="'+yy+'" stroke="#2b475e" stroke-dasharray="3 5"/><text x="42" y="'+(yy+4)+'" text-anchor="end">'+v.toFixed(v<10?1:0)+'</text>';}
+   svg+='<polyline fill="none" stroke="#73abf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="'+target+'"/>';
+   pts.forEach((p,j)=>{svg+='<circle cx="'+x(j)+'" cy="'+y(p.v[i])+'" r="4.3" fill="#73abf8"/><text x="'+x(j)+'" y="221" text-anchor="middle">'+p.d.slice(5,7)+'/'+p.d.slice(8,10)+'</text>';});
+   if(observed.length)svg+='<polyline fill="none" stroke="#80e7c7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="'+actual+'"/>'+observed.map(p=>'<circle cx="'+p.x+'" cy="'+y(p.y)+'" r="5" fill="#80e7c7"/>').join('');
+   else svg+='<text x="330" y="114" text-anchor="middle" fill="#a2c6d4">I risultati dei checkpoint appariranno con i prossimi allenamenti</text>';
+   plot.innerHTML=svg;
+   document.getElementById('vichyMilestones').innerHTML=checks.map(c=>{
+    const goal=c.v?c.v[i]+' km '+current.toLowerCase():'Mantenimento / recupero';
+    const value=real(current,c.d), passed=c.d<=today;
+    const label=!passed?'In programma':value===null?'Da verificare':value>=c.v[i]?'Distanza raggiunta':'Parziale · '+value.toFixed(2).replace('.',',')+' km';
+    const cls=!passed?'pending':value!==null&&c.v&&value>=c.v[i]?'':'review';
+    return '<article class="vichy-ms"><div class="when">'+esc(fmt(c.d))+'</div><strong>'+esc(c.name)+'</strong><div class="goal">'+esc(goal)+'</div><span class="status '+cls+'">'+esc(label)+'</span></article>';
+   }).join('');
+  }
+  shell.querySelectorAll('[data-vichy-sport]').forEach(b=>b.addEventListener('click',()=>{current=b.dataset.vichySport;shell.querySelectorAll('[data-vichy-sport]').forEach(n=>n.setAttribute('aria-pressed',String(n===b)));draw();}));
+  draw();
+});
+</script>
