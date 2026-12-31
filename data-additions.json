@@ -673,5 +673,22 @@
     "hrAvg": 114,
     "hrMax": 136,
     "note": "Garmin FIT 25564836251: nuoto in piscina 31/12/2026, 2.000 m in 80 vasche da 25 m. Tempo totale 1:04:20, timer 1:03:09 (3:09/100 m), 517 kcal totali, FC media 114/max 136 bpm. Inizio 10:41:08 CET, fine 11:45:28 CET. Sessione effettuata dopo palestra della mattina; seduta dedicata a esercizi di tecnica di nuoto (confermato dall'utente)."
+  },
+  {
+    "date": "2026-12-31",
+    "type": "Corsa",
+    "km": 10.14,
+    "duration": "0:54:47",
+    "dplus": 60,
+    "location": "Esterno (località da confermare)",
+    "kcal": 744,
+    "kcalSource": "Garmin FIT session.total_calories",
+    "equipmentId": null,
+    "equipmentAttribution": "Scarpe da confermare",
+    "garminId": "25568465624",
+    "startTime": "15:25",
+    "hrAvg": 155,
+    "hrMax": 179,
+    "note": "Garmin FIT 25568465624: corsa 31/12/2026, 10,14 km in 54:47 trascorsi (48:58 timer/in movimento; 4:50/km di corsa, 5:24/km sui tempi trascorsi), D+ 60m/D- 45m, 744 kcal totali, FC media 155/max 179 bpm. Inizio 15:25:56 CET, fine 16:20:43 CET. 11 lap Garmin; 3°-5° km a ~4:19-4:20/km, poi circa 1 km a 4:29 e 1 km a 4:33. Il sesto giro contiene una pausa registrata. Scarpe da confermare."
   }
 ]
