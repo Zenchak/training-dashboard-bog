@@ -540,6 +540,7 @@ function renderTanzaniaExpenses(content){
     const name=document.createElement('span');name.textContent=activity;
     const cost=document.createElement('span');cost.style.cssText='text-align:right;flex:none';const pair=document.createElement('strong');pair.textContent=(price*2).toLocaleString('it-IT')+' USD';const single=document.createElement('span');single.style.display='block';single.textContent=price+' USD/persona';cost.append(pair,single);row.append(name,cost);proposals.appendChild(row);
    }
+   const cultural=document.createElement('p');cultural.textContent='Mto wa Mbu · tour culturale in bicicletta e pranzo locale — preventivo da chiedere a Suricata; opzione da valutare, non ancora prenotata.';proposals.appendChild(cultural);
    const note=document.createElement('p');note.textContent='Consiglio di Ayman: Materuni + Arusha City Tour = 340 USD per due. Tour privati, preventivi non accettati né pagati; non sommati alle spese del viaggio.';proposals.appendChild(note);section.appendChild(proposals);
   }
   if(label==='Safari'){
@@ -563,7 +564,7 @@ function renderTanzaniaTodo(content){
  ['Nuovi voli di ritorno · prioritario','Cercare Zanzibar → Milano, arrivo 12, 13 o al massimo 14 febbraio; 2 persone, bagagli da stiva, compagnia con servizi a bordo, preferibilmente uno scalo. Budget di riferimento 954 €. Non ancora acquistati.'],
  ['Visti Tanzania · domande inviate','Entrambe le pratiche ricevute il 2/1/2027; 48,11 € a testa, totale 96,22 € (pagamenti autorizzati). Attendere approvazione indicativamente entro il 12/1 e scaricare i due visti; controllare su https://visa.immigration.go.tz/checkapplicationstatus.'],
  ['Alloggi Arusha · 24 e 25 gennaio','Ayman conferma che 26 gennaio e 1 febbraio sono già inclusi nel safari. Preventivo Safari Homes: 120 USD totali per due persone per le due notti extra; conferma prenotazione e fattura aggiornata ancora da ricevere.'],
- ['Attività Arusha · 25 e 26 gennaio','Proposte Suricata: Materuni cascate e caffè 140 USD a persona, Kilimangiaro Machame day hike 275 USD a persona, Arusha City Tour 30 USD a persona. Tour privati per due; confrontare alternative Viator/GetYourGuide e scegliere, non ancora prenotati.'],
+ ['Attività Arusha · 25 e 26 gennaio','Proposte Suricata: Materuni cascate e caffè 140 USD a persona, Kilimangiaro Machame day hike 275 USD a persona, Arusha City Tour 30 USD a persona. Tour privati per due; chiedere anche preventivo per Mto wa Mbu (tour culturale in bici e pranzo locale), non quotato da Ayman. Confrontare alternative Viator/GetYourGuide e scegliere, non ancora prenotati.'],
  ['Saldo safari','1.920 USD saldo safari; con le due notti extra proposte il saldo previsto è 2.040 USD all’arrivo, salvo supplementi e fattura definitiva.'],
  ['Assicurazione obbligatoria di ingresso','Verificare conferma di acquisto e documenti dell’assicurazione obbligatoria Zanzibar; Heymondo Premium già acquistata separatamente. Aggiornare le date se cambia la data di ritorno.'],
  ['Bagagli e franchigie','Ricontrollare i limiti sui biglietti e includere i bagagli da stiva nel nuovo volo di ritorno.'],
