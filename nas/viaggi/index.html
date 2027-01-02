@@ -532,6 +532,16 @@ function renderTanzaniaExpenses(content){
   }
   const amount=document.createElement('strong');amount.className='egypt-expense-value';amount.textContent=value===null?'Da definire':currency==='€'?new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(value):value.toLocaleString('it-IT')+' USD'+(label==='Arusha · pernottamenti'?' · prev.':'');
   line.append(name,track,amount);section.appendChild(line);
+  if(label==='Arusha · attività'){
+   const proposals=document.createElement('div');proposals.className='expense-detail-body';proposals.style.cssText='padding:8px 9px;margin:2px 0 12px;border-radius:8px;background:#e5eef9';
+   const heading=document.createElement('strong');heading.textContent='Proposte Suricata · 25 e 26 gennaio';proposals.appendChild(heading);
+   for(const [activity,price] of [['Cascate Materuni e tour del caffè',140],['Kilimangiaro · trekking Machame (giornaliero)',275],['Arusha City Tour',30]]){
+    const row=document.createElement('div');row.style.cssText='display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #cbd9e9';
+    const name=document.createElement('span');name.textContent=activity;
+    const cost=document.createElement('span');cost.style.cssText='text-align:right;flex:none';const pair=document.createElement('strong');pair.textContent=(price*2).toLocaleString('it-IT')+' USD';const single=document.createElement('span');single.style.display='block';single.textContent=price+' USD/persona';cost.append(pair,single);row.append(name,cost);proposals.appendChild(row);
+   }
+   const note=document.createElement('p');note.textContent='Consiglio di Ayman: Materuni + Arusha City Tour = 340 USD per due. Tour privati, preventivi non accettati né pagati; non sommati alle spese del viaggio.';proposals.appendChild(note);section.appendChild(proposals);
+  }
   if(label==='Safari'){
    const legend=document.createElement('div');legend.className='expense-legend';legend.style.cssText='display:flex;flex-wrap:wrap;gap:6px 14px;margin:3px 0 12px;line-height:1.35';
    for(const [style,labelText] of [['egypt-expense-solid','480 USD pagati · 20%'],['egypt-expense-dashed','1.920 USD da pagare · 80%']]){
