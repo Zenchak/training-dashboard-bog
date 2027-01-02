@@ -517,9 +517,26 @@ function renderTanzaniaExpenses(content){
   const line=document.createElement('div');line.className='egypt-expense-row';
   const name=document.createElement('span');name.className='egypt-expense-name';name.textContent=label;
   const track=document.createElement('div');track.className='egypt-expense-track';
-  const fill=document.createElement('div');fill.className='egypt-expense-fill';fill.style.width=Math.min(100,value/max*100)+'%';track.appendChild(fill);
+  if(label==='Safari'){
+   const paid=480,pending=value-paid;
+   const solid=document.createElement('span');solid.className='egypt-expense-solid';solid.style.width=(paid/value*100)+'%';solid.title='Acconto pagato: 480 USD (20%)';
+   const dashed=document.createElement('span');dashed.className='egypt-expense-dashed';dashed.style.width=(pending/value*100)+'%';dashed.title='Saldo da pagare: 1.920 USD (80%)';
+   track.setAttribute('role','img');track.setAttribute('aria-label','Safari: 480 USD pagati, 1.920 USD da pagare, totale 2.400 USD');
+   track.append(solid,dashed);
+  }else{
+   const fill=document.createElement('div');fill.className='egypt-expense-fill';fill.style.width=Math.min(100,value/max*100)+'%';track.appendChild(fill);
+  }
   const amount=document.createElement('strong');amount.className='egypt-expense-value';amount.textContent=currency==='€'?new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(value):'2.400 USD';
   line.append(name,track,amount);section.appendChild(line);
+  if(label==='Safari'){
+   const legend=document.createElement('div');legend.className='expense-legend';legend.style.cssText='display:flex;flex-wrap:wrap;gap:6px 14px;margin:3px 0 12px;line-height:1.35';
+   for(const [style,labelText] of [['egypt-expense-solid','480 USD pagati · 20%'],['egypt-expense-dashed','1.920 USD da pagare · 80%']]){
+    const item=document.createElement('span');item.style.cssText='display:inline-flex;align-items:center;gap:5px';
+    const swatch=document.createElement('span');swatch.className=style;swatch.style.cssText='width:18px;height:10px;border-radius:3px;flex:none';swatch.setAttribute('aria-hidden','true');
+    item.append(swatch,document.createTextNode(labelText));legend.appendChild(item);
+   }
+   section.appendChild(legend);
+  }
  });
  const total=document.createElement('div');total.className='egypt-expense-total';const label=document.createElement('span');label.textContent='Voli + visti pagati (lordo)';const val=document.createElement('strong');val.textContent='2.439,21 €';total.append(label,val);section.appendChild(total);
  const note=document.createElement('p');note.className='sub';note.textContent='Safari: 2.400 USD totali, di cui 480 USD di acconto pagato e 1.920 USD da saldare. Visti: due pagamenti autorizzati di 48,11 € il 2/1/2027; approvazione in attesa. I 954 € Oman Air sono ancora inclusi nella spesa lorda (rimborso da autorizzare); volo sostitutivo non acquistato. Valute non sommate. Assicurazione acquistata (premio da recuperare); hotel e attività da quantificare.';section.appendChild(note);
